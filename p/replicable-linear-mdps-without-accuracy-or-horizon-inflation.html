@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Replicable Linear MDPs Without Accuracy or Horizon Inflation</title>
+<meta name="citation_title" content="Replicable Linear MDPs Without Accuracy or Horizon Inflation">
+<meta name="citation_author" content="Pahan Dewasurendra">
+<meta name="citation_author_institution" content="Johns Hopkins University">
+<meta name="citation_publication_date" content="2026/12/21">
+<meta name="citation_online_date" content="2026/12/21">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/pdf/replicable-linear-mdps-without-accuracy-or-horizon-inflation.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/replicable-linear-mdps-without-accuracy-or-horizon-inflation.html">
+<meta name="citation_technical_report_institution" content="Johns Hopkins University">
+<meta name="description" content="Replicable learning requires two executions on independent data and shared internal randomness to return exactly the same output. For linear Markov decision processes, the first provable methods obtain this stability by replicating regression parameters, at a cost of eighth-order accuracy and very h">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25467738">
+<link rel="canonical" href="https://andotheror.github.io/p/replicable-linear-mdps-without-accuracy-or-horizon-inflation.html">
+<meta name="DC.title" content="Replicable Linear MDPs Without Accuracy or Horizon Inflation">
+<meta name="DC.creator" content="Pahan Dewasurendra">
+<meta name="DC.date" content="2026-12-21">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Replicable Linear MDPs Without Accuracy or Horizon Inflation">
+<meta property="og:url" content="https://andotheror.github.io/p/replicable-linear-mdps-without-accuracy-or-horizon-inflation.html">
+<meta property="og:description" content="Replicable learning requires two executions on independent data and shared internal randomness to return exactly the same output. For linear Markov decision processes, the first provable methods obtain this stability by replicating regression parameters, at a cost of eighth-order accuracy and very h">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25467738">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Replicable Linear MDPs Without Accuracy or Horizon Inflation", "name": "Replicable Linear MDPs Without Accuracy or Horizon Inflation", "abstract": "Replicable learning requires two executions on independent data and shared internal randomness to return exactly the same output. For linear Markov decision processes, the first provable methods obtain this stability by replicating regression parameters, at a cost of eighth-order accuracy and very high horizon dependence. We show that this loss is not intrinsic. For discounted linear transition models with $K$ anchor state-action pairs, we give a polynomial-time, exactly $\\rho$-replicable policy estimator using $\\widetilde O\\!\\left(\\frac{K^2}{\\rho^2(1-\\gamma)^3\\varepsilon^2}\\right)$ simulator calls in the worst case and one fewer factor of $1/\\rho$ in expectation for $0\u003c\\varepsilon\\le1$. We use an average of monotone value iterates as a reference while decoding the final greedy policy. A discounted variance invariant reduces the nominal inner sample budget from quadratic to linear in the effective horizon. A multiscale replicable Bernstein estimate preserves this gain. Matching lower bounds up to logarithms hold for both costs, even under adaptive simulator queries, for $T=(1-\\gamma)^{-1}\\ge4$ and $\\varepsilon\\le cT$ in the stated lower-bound regime. A secondary compiler treats signed interpolation.", "inLanguage": "en", "datePublished": "2026-12-21", "author": {"@type": "Person", "name": "Pahan Dewasurendra", "affiliation": {"@type": "Organization", "name": "Johns Hopkins University"}}, "url": "https://andotheror.github.io/p/replicable-linear-mdps-without-accuracy-or-horizon-inflation.html", "mainEntityOfPage": "https://andotheror.github.io/p/replicable-linear-mdps-without-accuracy-or-horizon-inflation.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/pdf/replicable-linear-mdps-without-accuracy-or-horizon-inflation.pdf", "encodingFormat": "application/pdf"}, "identifier": "https://doi.org/10.5281/zenodo.25467738", "sameAs": ["https://doi.org/10.5281/zenodo.25467738"]}</script>
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>Replicable Linear MDPs Without Accuracy or Horizon Inflation</h1>
+<h2>Abstract</h2>
+<p class="abs">Replicable learning requires two executions on independent data and shared internal randomness to return exactly the same output. For linear Markov decision processes, the first provable methods obtain this stability by replicating regression parameters, at a cost of eighth-order accuracy and very high horizon dependence. We show that this loss is not intrinsic. For discounted linear transition models with $K$ anchor state-action pairs, we give a polynomial-time, exactly $\rho$-replicable policy estimator using $\widetilde O\!\left(\frac{K^2}{\rho^2(1-\gamma)^3\varepsilon^2}\right)$ simulator calls in the worst case and one fewer factor of $1/\rho$ in expectation for $0&lt;\varepsilon\le1$. We use an average of monotone value iterates as a reference while decoding the final greedy policy. A discounted variance invariant reduces the nominal inner sample budget from quadratic to linear in the effective horizon. A multiscale replicable Bernstein estimate preserves this gain. Matching lower bounds up to logarithms hold for both costs, even under adaptive simulator queries, for $T=(1-\gamma)^{-1}\ge4$ and $\varepsilon\le cT$ in the stated lower-bound regime. A secondary compiler treats signed interpolation.</p>
+
+<p class="meta"><a href="https://andotheror.github.io/pdf/replicable-linear-mdps-without-accuracy-or-horizon-inflation.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25467738">doi:10.5281/zenodo.25467738</a></p>
+</body></html>

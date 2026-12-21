@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Log-Free Expected Regret for m-Set Bandits</title>
+<meta name="citation_title" content="Log-Free Expected Regret for m-Set Bandits">
+<meta name="citation_author" content="Pahan Dewasurendra">
+<meta name="citation_author_institution" content="Johns Hopkins University">
+<meta name="citation_publication_date" content="2026/12/21">
+<meta name="citation_online_date" content="2026/12/21">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/pdf/log-free-expected-regret-for-m-set-bandits.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/log-free-expected-regret-for-m-set-bandits.html">
+<meta name="citation_technical_report_institution" content="Johns Hopkins University">
+<meta name="description" content="In an adversarial $m$-set bandit, a learner chooses $m$ of $d$ items and observes only their aggregate loss. The action set has size $\binom dm$, and a prior efficient high-probability guarantee under action-normalized losses is $\widetilde O(\sqrt{d\min\{m,d-m\}T})$. Its leading term contains $\log">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25467755">
+<link rel="canonical" href="https://andotheror.github.io/p/log-free-expected-regret-for-m-set-bandits.html">
+<meta name="DC.title" content="Log-Free Expected Regret for m-Set Bandits">
+<meta name="DC.creator" content="Pahan Dewasurendra">
+<meta name="DC.date" content="2026-12-21">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Log-Free Expected Regret for m-Set Bandits">
+<meta property="og:url" content="https://andotheror.github.io/p/log-free-expected-regret-for-m-set-bandits.html">
+<meta property="og:description" content="In an adversarial $m$-set bandit, a learner chooses $m$ of $d$ items and observes only their aggregate loss. The action set has size $\binom dm$, and a prior efficient high-probability guarantee under action-normalized losses is $\widetilde O(\sqrt{d\min\{m,d-m\}T})$. Its leading term contains $\log">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25467755">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Log-Free Expected Regret for m-Set Bandits", "name": "Log-Free Expected Regret for m-Set Bandits", "abstract": "In an adversarial $m$-set bandit, a learner chooses $m$ of $d$ items and observes only their aggregate loss. The action set has size $\\binom dm$, and a prior efficient high-probability guarantee under action-normalized losses is $\\widetilde O(\\sqrt{d\\min\\{m,d-m\\}T})$. Its leading term contains $\\log\\binom dm$, inherited from action-level entropy. We remove this factor for expected regret. Our polynomial-time algorithm runs FTRL directly on the hypersimplex using the complement-symmetric Tsallis potential $-4\\sum_i\\sqrt{q_i(1-q_i)}$. It samples the unique maximum-entropy $m$-set law with the chosen marginals and uses a centered covariance estimator. A recent effective-resistance inequality for weighted fixed-size sampling controls both the estimator's local energy and its largest dual step. These two controls yield a new fixed-rank Tsallis stability lemma. Against fixed loss sequences, the resulting regret bound is $\\mathbb{E} R_T\\le 48\\sqrt{d\\min\\{m,d-m\\}T}.$ The same rate holds for expected pseudo-regret against adaptive non-anticipating adversaries. An adaptation of a recent shared-noise construction gives the matching minimax rate $\\Theta(\\min\\{T,\\sqrt{d\\min(m,d-m)T}\\})$ for all horizons and cardinalities. This separates the expected pseudo-regret guarantee from known adaptive high-probability bounds.", "inLanguage": "en", "datePublished": "2026-12-21", "author": {"@type": "Person", "name": "Pahan Dewasurendra", "affiliation": {"@type": "Organization", "name": "Johns Hopkins University"}}, "url": "https://andotheror.github.io/p/log-free-expected-regret-for-m-set-bandits.html", "mainEntityOfPage": "https://andotheror.github.io/p/log-free-expected-regret-for-m-set-bandits.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/pdf/log-free-expected-regret-for-m-set-bandits.pdf", "encodingFormat": "application/pdf"}, "identifier": "https://doi.org/10.5281/zenodo.25467755", "sameAs": ["https://doi.org/10.5281/zenodo.25467755"]}</script>
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>Log-Free Expected Regret for m-Set Bandits</h1>
+<h2>Abstract</h2>
+<p class="abs">In an adversarial $m$-set bandit, a learner chooses $m$ of $d$ items and observes only their aggregate loss. The action set has size $\binom dm$, and a prior efficient high-probability guarantee under action-normalized losses is $\widetilde O(\sqrt{d\min\{m,d-m\}T})$. Its leading term contains $\log\binom dm$, inherited from action-level entropy. We remove this factor for expected regret. Our polynomial-time algorithm runs FTRL directly on the hypersimplex using the complement-symmetric Tsallis potential $-4\sum_i\sqrt{q_i(1-q_i)}$. It samples the unique maximum-entropy $m$-set law with the chosen marginals and uses a centered covariance estimator. A recent effective-resistance inequality for weighted fixed-size sampling controls both the estimator&#x27;s local energy and its largest dual step. These two controls yield a new fixed-rank Tsallis stability lemma. Against fixed loss sequences, the resulting regret bound is $\mathbb{E} R_T\le 48\sqrt{d\min\{m,d-m\}T}.$ The same rate holds for expected pseudo-regret against adaptive non-anticipating adversaries. An adaptation of a recent shared-noise construction gives the matching minimax rate $\Theta(\min\{T,\sqrt{d\min(m,d-m)T}\})$ for all horizons and cardinalities. This separates the expected pseudo-regret guarantee from known adaptive high-probability bounds.</p>
+
+<p class="meta"><a href="https://andotheror.github.io/pdf/log-free-expected-regret-for-m-set-bandits.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25467755">doi:10.5281/zenodo.25467755</a></p>
+</body></html>
