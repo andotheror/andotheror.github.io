@@ -36,7 +36,7 @@ hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
 code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
 <p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
 <h1>Which Rewards Are Private in a Bandit? Sharp Regret Separations Between Views and Tables</h1>
-<p class="meta">2026-12-22</p>
+<p class="meta">Dec 22, 2026</p>
 <h2>Abstract</h2>
 <p class="abs">A bandit observes one scalar reward per round. Should a privacy test hold that scalar fixed when the action changes, or hold fixed a table specifying how the user would respond to each action? We show that the choice changes minimax regret. With $K$ arms and zero privacy parameters, joint privacy on fixed scalar inputs permits optimal $\Theta(\sqrt{KT})$ regret for $K\le T$. Joint privacy on tables forces linear regret even with two arms. When all actions are released, the two tests agree under pure privacy. Under $(0,\delta)$ privacy on scalar inputs the sharp rate is $\min\{T,\sqrt{KT\log(1/\delta)}\}$ for $0&lt;\delta\le(2T)^{-6}$. We also characterize the full interpolation in $\varepsilon$ for arbitrary $K$. For linear contextual bandits the fixed-input joint test permits nearly nonprivate regret even at $\varepsilon=0$ and polynomially small $\delta$. The distinction arises because a fixed input cannot respond to fresh action randomization. Our lower bound controls the cost of transferring a privacy inequality from fixed inputs to action-dependent observations.</p>
 <h2>Research question</h2><p>How do bandit regret bounds change when privacy protects the reward observed on a round versus the rewards of all possible actions?</p>

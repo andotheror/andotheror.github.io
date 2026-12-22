@@ -36,7 +36,7 @@ hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
 code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
 <p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
 <h1>How Many Clean Inputs Does Robust Learning Need?</h1>
-<p class="meta">2026-12-22</p>
+<p class="meta">Dec 22, 2026</p>
 <h2>Abstract</h2>
 <p class="abs">A learner receives a labeled sample after an adversary replaces an $\eta$ fraction of the examples, including their inputs. An independent clean unlabeled sample makes the optimal randomized prediction error $\eta$ attainable up to additive $\varepsilon$. We reduce the clean reference requirement for an empirical risk oracle algorithm from quartic to quadratic in $1/\varepsilon$ up to logarithms, keeping the labeled requirement quadratic. Our reduction streams the reference data through an online classifier and certifies success without knowing a single clean label. For finite classes with unrestricted computation we obtain a sharp joint sample law. For $0&lt;\varepsilon\le c\eta$ and sufficiently small $\eta$, the worst-case requirement for each file separately is of order $\eta[d\log(1/\eta)+\log(1/\delta)]/\varepsilon^2$ for VC dimension $d$ and failure probability $\delta$. This includes two distinct lower bounds. Even unlimited corrupted data cannot replace the clean inputs, and even knowing the exact distribution cannot remove the logarithm in the labeled requirement.</p>
 <h2>Research question</h2><p>How many trusted but unlabeled examples are needed to learn from a training set whose features and labels may both have been corrupted?</p>

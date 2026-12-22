@@ -36,7 +36,7 @@ hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
 code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
 <p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
 <h1>Private Bellman Backups with Additive Privacy Cost in Linear Markov Decision Processes</h1>
-<p class="meta">2026-12-22</p>
+<p class="meta">Dec 22, 2026</p>
 <h2>Abstract</h2>
 <p class="abs">We study joint differential privacy for episodic linear Markov decision processes. For feature dimension $d$, horizon $H$ and $K$ episodes, we obtain a polynomial-time high-probability regret bound with leading term $\widetilde O(d\sqrt{H^3K})$ and additive privacy cost $\widetilde O(d^{5/2}H^3/\varepsilon)$ for inverse-polynomial privacy slack. Under pure privacy the additive cost is $\widetilde O(d^4H^4/\varepsilon)$. Both bounds also have a polynomial startup cost independent of privacy and logarithmic in $K$. The learner reuses all previous transitions in private backward passes. It fixes weights at collection using both variance estimates and a leverage cap. Nested value bounds keep the original variance estimates valid for later targets. A private test limits the number of backward passes, and each pass uses a released metric that controls every past record. This gives a privacy penalty with only logarithmic growth in the number of episodes while preserving the minimax leading term. We also prove a dimension- and horizon-dependent privacy lower bound and match it up to logarithms for a family of absorbing MDPs with arbitrary success probabilities.</p>
 <h2>Research question</h2><p>How much extra regret does protecting each participant’s trajectory cost in reinforcement learning with linear transition structure?</p>
