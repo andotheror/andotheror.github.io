@@ -2,20 +2,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>List Prediction Across Adaptive Tasks: Exponents and a Non-Gaussian Transition</title>
 <meta name="citation_title" content="List Prediction Across Adaptive Tasks: Exponents and a Non-Gaussian Transition">
-<meta name="citation_author" content="Pahan Dewasurendra">
-<meta name="citation_author_institution" content="Johns Hopkins University">
 <meta name="citation_publication_date" content="2026/12/21">
 <meta name="citation_online_date" content="2026/12/21">
 <meta name="citation_pdf_url" content="https://andotheror.github.io/pdf/the-list-spectrum-of-product-classes.pdf">
 <meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/the-list-spectrum-of-product-classes.html">
-<meta name="citation_technical_report_institution" content="Johns Hopkins University">
 <meta name="description" content="How large must a list of joint predictions be to cover the correct labels across many classification tasks when later tasks can depend on earlier outcomes?">
 <meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
 <meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
 <meta name="citation_doi" content="10.5281/zenodo.25467760">
 <link rel="canonical" href="https://andotheror.github.io/p/the-list-spectrum-of-product-classes.html">
 <meta name="DC.title" content="List Prediction Across Adaptive Tasks: Exponents and a Non-Gaussian Transition">
-<meta name="DC.creator" content="Pahan Dewasurendra">
 <meta name="DC.date" content="2026-12-21">
 <meta name="DC.type" content="Text">
 <meta name="DC.format" content="application/pdf">
@@ -25,7 +21,7 @@
 <meta property="og:url" content="https://andotheror.github.io/p/the-list-spectrum-of-product-classes.html">
 <meta property="og:description" content="How large must a list of joint predictions be to cover the correct labels across many classification tasks when later tasks can depend on earlier outcomes?">
 <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25467760">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "List Prediction Across Adaptive Tasks: Exponents and a Non-Gaussian Transition", "name": "List Prediction Across Adaptive Tasks: Exponents and a Non-Gaussian Transition", "abstract": "How many guesses suffice to predict a tuple of test labels when each classification task comes with a fixed training budget? In finite games the critical exponential list rate is the maximum conditional entropy of the label given the training data and test input. Allowing each new target to depend on all earlier outcomes preserves both the success exponent below this rate and the error exponent above it. At the critical rate, adaptation changes the answer. We derive the exact transition under positive variance and exhibit a two-input example where limiting success falls from one half to $1/(1+\\sqrt3)$. A causal prediction rule and a blockwise adversary bound the value even though later observations can reveal earlier labels. A polynomial-size dynamic program attains the adaptive limits for explicit finite task laws, with output time polynomial in the allowed list size and input size including the number of tasks. With a fixed number of tasks and a growing training sample, let $k_j$ be the least realizable PAC list sizes and $M=\\prod_j k_j\u003c\\infty$. For list budget $L$, the minimax error tends to $(1-L/M)_+$. A direct pseudo-cube argument gives this lower bound at every sample size.", "inLanguage": "en", "datePublished": "2026-12-21", "author": {"@type": "Person", "name": "Pahan Dewasurendra", "affiliation": {"@type": "Organization", "name": "Johns Hopkins University"}}, "url": "https://andotheror.github.io/p/the-list-spectrum-of-product-classes.html", "mainEntityOfPage": "https://andotheror.github.io/p/the-list-spectrum-of-product-classes.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/pdf/the-list-spectrum-of-product-classes.pdf", "encodingFormat": "application/pdf"}, "keywords": ["list learning", "adaptive tasks", "direct products", "conditional entropy", "error exponents"], "identifier": "https://doi.org/10.5281/zenodo.25467760", "sameAs": ["https://doi.org/10.5281/zenodo.25467760"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "List Prediction Across Adaptive Tasks: Exponents and a Non-Gaussian Transition", "name": "List Prediction Across Adaptive Tasks: Exponents and a Non-Gaussian Transition", "abstract": "How many guesses suffice to predict a tuple of test labels when each classification task comes with a fixed training budget? In finite games the critical exponential list rate is the maximum conditional entropy of the label given the training data and test input. Allowing each new target to depend on all earlier outcomes preserves both the success exponent below this rate and the error exponent above it. At the critical rate, adaptation changes the answer. We derive the exact transition under positive variance and exhibit a two-input example where limiting success falls from one half to $1/(1+\\sqrt3)$. A causal prediction rule and a blockwise adversary bound the value even though later observations can reveal earlier labels. A polynomial-size dynamic program attains the adaptive limits for explicit finite task laws, with output time polynomial in the allowed list size and input size including the number of tasks. With a fixed number of tasks and a growing training sample, let $k_j$ be the least realizable PAC list sizes and $M=\\prod_j k_j\u003c\\infty$. For list budget $L$, the minimax error tends to $(1-L/M)_+$. A direct pseudo-cube argument gives this lower bound at every sample size.", "inLanguage": "en", "datePublished": "2026-12-21", "url": "https://andotheror.github.io/p/the-list-spectrum-of-product-classes.html", "mainEntityOfPage": "https://andotheror.github.io/p/the-list-spectrum-of-product-classes.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/pdf/the-list-spectrum-of-product-classes.pdf", "encodingFormat": "application/pdf"}, "keywords": ["list learning", "adaptive tasks", "direct products", "conditional entropy", "error exponents"], "identifier": "https://doi.org/10.5281/zenodo.25467760", "sameAs": ["https://doi.org/10.5281/zenodo.25467760"]}</script>
 <meta name="citation_keywords" content="list learning;adaptive tasks;direct products;conditional entropy;error exponents">
 <script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
@@ -33,7 +29,6 @@
 font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
 h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
 a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
-.citation_author{font-size:1.2em;margin:.4em 0}
 .abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
 .kw{font-size:.88em;color:#444;font-style:italic}
 ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
@@ -41,8 +36,7 @@ hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
 code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
 <p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
 <h1>List Prediction Across Adaptive Tasks: Exponents and a Non-Gaussian Transition</h1>
-<p class="citation_author">Pahan Dewasurendra</p>
-<p class="meta">Preprint &middot; 2026-12-21</p>
+<p class="meta">2026-08-13</p>
 <h2>Abstract</h2>
 <p class="abs">How many guesses suffice to predict a tuple of test labels when each classification task comes with a fixed training budget? In finite games the critical exponential list rate is the maximum conditional entropy of the label given the training data and test input. Allowing each new target to depend on all earlier outcomes preserves both the success exponent below this rate and the error exponent above it. At the critical rate, adaptation changes the answer. We derive the exact transition under positive variance and exhibit a two-input example where limiting success falls from one half to $1/(1+\sqrt3)$. A causal prediction rule and a blockwise adversary bound the value even though later observations can reveal earlier labels. A polynomial-size dynamic program attains the adaptive limits for explicit finite task laws, with output time polynomial in the allowed list size and input size including the number of tasks. With a fixed number of tasks and a growing training sample, let $k_j$ be the least realizable PAC list sizes and $M=\prod_j k_j&lt;\infty$. For list budget $L$, the minimax error tends to $(1-L/M)_+$. A direct pseudo-cube argument gives this lower bound at every sample size.</p>
 <h2>Research question</h2><p>How large must a list of joint predictions be to cover the correct labels across many classification tasks when later tasks can depend on earlier outcomes?</p>
