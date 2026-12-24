@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Optimal Nonadaptive Matrix Learning from Lists and Unions of Affine Spaces</title>
+<meta name="citation_title" content="Optimal Nonadaptive Matrix Learning from Lists and Unions of Affine Spaces">
+<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_online_date" content="2026/12/24">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/p/optimal-nonadaptive-matrix-learning-from-lists-and-unions-of-affine-spaces.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/optimal-nonadaptive-matrix-learning-from-lists-and-unions-of-affine-spaces.html">
+<meta name="description" content="Given access to an unknown matrix through products with it and its transpose, how many queries suffice to select a near-best approximation from $N$ known matrices? We prove that the worst-case complexity of $(1+\epsilon)$-relative Frobenius approximation at constant confidence is $\Theta(\sqrt{\log ">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<link rel="canonical" href="https://andotheror.github.io/p/optimal-nonadaptive-matrix-learning-from-lists-and-unions-of-affine-spaces.html">
+<meta name="DC.title" content="Optimal Nonadaptive Matrix Learning from Lists and Unions of Affine Spaces">
+<meta name="DC.date" content="2026-12-24">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Optimal Nonadaptive Matrix Learning from Lists and Unions of Affine Spaces">
+<meta property="og:url" content="https://andotheror.github.io/p/optimal-nonadaptive-matrix-learning-from-lists-and-unions-of-affine-spaces.html">
+<meta property="og:description" content="Given access to an unknown matrix through products with it and its transpose, how many queries suffice to select a near-best approximation from $N$ known matrices? We prove that the worst-case complexity of $(1+\epsilon)$-relative Frobenius approximation at constant confidence is $\Theta(\sqrt{\log ">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Optimal Nonadaptive Matrix Learning from Lists and Unions of Affine Spaces", "name": "Optimal Nonadaptive Matrix Learning from Lists and Unions of Affine Spaces", "abstract": "Given access to an unknown matrix through products with it and its transpose, how many queries suffice to select a near-best approximation from $N$ known matrices? We prove that the worst-case complexity of $(1+\\epsilon)$-relative Frobenius approximation at constant confidence is $\\Theta(\\sqrt{\\log N}/\\epsilon)$ for small $\\epsilon$. All queries can be independent random sign vectors fixed before any responses, and the lower bound allows adaptive real queries. The main difficulty is producing an accurate starting estimate without knowing the error scale. Minimizing a one-sided sketched loss can leave an arbitrarily large error, but we show that only a low-rank part of that error can be large. Independent two-sided sketches recover this part well enough to control the operator norm of the remainder. A truncated inner-product estimate then compares all candidates using the same final sketch. The matching converse uses a separated family of spectrally flat matrices in Gaussian noise. For a union of $M$ affine spaces of dimension at most $q$, the optimal cost is $\\Theta(\\sqrt{q/\\epsilon}+\\sqrt{\\log M}/\\epsilon)$ at constant confidence for $M\\ge2$. We also obtain scale-free relative guarantees for compact polynomial models.", "inLanguage": "en", "datePublished": "2026-12-24", "url": "https://andotheror.github.io/p/optimal-nonadaptive-matrix-learning-from-lists-and-unions-of-affine-spaces.html", "mainEntityOfPage": "https://andotheror.github.io/p/optimal-nonadaptive-matrix-learning-from-lists-and-unions-of-affine-spaces.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/optimal-nonadaptive-matrix-learning-from-lists-and-unions-of-affine-spaces.pdf", "encodingFormat": "application/pdf"}, "keywords": ["matrix learning", "matrix-vector products", "model selection", "affine spaces"], "sameAs": ["https://github.com/andotheror/nonadaptive-matrix-list-selection"]}</script>
+<meta name="citation_keywords" content="matrix learning;matrix-vector products;model selection;affine spaces">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>Optimal Nonadaptive Matrix Learning from Lists and Unions of Affine Spaces</h1>
+<p class="meta">Dec 24, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Given access to an unknown matrix through products with it and its transpose, how many queries suffice to select a near-best approximation from $N$ known matrices? We prove that the worst-case complexity of $(1+\epsilon)$-relative Frobenius approximation at constant confidence is $\Theta(\sqrt{\log N}/\epsilon)$ for small $\epsilon$. All queries can be independent random sign vectors fixed before any responses, and the lower bound allows adaptive real queries. The main difficulty is producing an accurate starting estimate without knowing the error scale. Minimizing a one-sided sketched loss can leave an arbitrarily large error, but we show that only a low-rank part of that error can be large. Independent two-sided sketches recover this part well enough to control the operator norm of the remainder. A truncated inner-product estimate then compares all candidates using the same final sketch. The matching converse uses a separated family of spectrally flat matrices in Gaussian noise. For a union of $M$ affine spaces of dimension at most $q$, the optimal cost is $\Theta(\sqrt{q/\epsilon}+\sqrt{\log M}/\epsilon)$ at constant confidence for $M\ge2$. We also obtain scale-free relative guarantees for compact polynomial models.</p>
+
+<p class="kw">Keywords: matrix learning, matrix-vector products, model selection, affine spaces</p>
+<p class="meta"><a href="https://andotheror.github.io/p/optimal-nonadaptive-matrix-learning-from-lists-and-unions-of-affine-spaces.pdf">Full text (PDF)</a> &middot; <a href="https://github.com/andotheror/nonadaptive-matrix-list-selection">GitHub repository</a></p>
+</body></html>

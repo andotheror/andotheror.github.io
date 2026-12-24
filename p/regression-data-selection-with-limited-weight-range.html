@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Regression Data Selection with Limited Weight Range</title>
+<meta name="citation_title" content="Regression Data Selection with Limited Weight Range">
+<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_online_date" content="2026/12/24">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/p/regression-data-selection-with-limited-weight-range.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/regression-data-selection-with-limited-weight-range.html">
+<meta name="description" content="How much does reweighting help when training least squares on a small subset of the data? Suppose the maximum statistical leverage of $N$ rows is at most $\mu d/N$, where $d$ is the number of features. We show that the sample budget for relative excess $\epsilon$ is of order $d\max(1,\mu/D)/\epsilon">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<link rel="canonical" href="https://andotheror.github.io/p/regression-data-selection-with-limited-weight-range.html">
+<meta name="DC.title" content="Regression Data Selection with Limited Weight Range">
+<meta name="DC.date" content="2026-12-24">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Regression Data Selection with Limited Weight Range">
+<meta property="og:url" content="https://andotheror.github.io/p/regression-data-selection-with-limited-weight-range.html">
+<meta property="og:description" content="How much does reweighting help when training least squares on a small subset of the data? Suppose the maximum statistical leverage of $N$ rows is at most $\mu d/N$, where $d$ is the number of features. We show that the sample budget for relative excess $\epsilon$ is of order $d\max(1,\mu/D)/\epsilon">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Regression Data Selection with Limited Weight Range", "name": "Regression Data Selection with Limited Weight Range", "abstract": "How much does reweighting help when training least squares on a small subset of the data? Suppose the maximum statistical leverage of $N$ rows is at most $\\mu d/N$, where $d$ is the number of features. We show that the sample budget for relative excess $\\epsilon$ is of order $d\\max(1,\\mu/D)/\\epsilon$ when the largest positive weight is at most $D$ times the smallest. This worst-case law holds uniformly over output dimensions for all sufficiently small $\\epsilon$. The upper bound is attainable in expectation without seeing labels, while the lower bound allows full access. When the selector sees all labels and $n\\ge C\\max(dm,\\mu d/D)$ for $m$ outputs, the sharp excess is instead of order $\\mu d/(Dn)$ even for $D>\\mu$. With access to labels this same upper bound is achievable in deterministic polynomial time on rational inputs. For equal weights we can select exactly the prescribed number of distinct rows. We also obtain an excess ratio of order $d/(n-d+1)$ for unrestricted weights at every budget $n\\ge d$. The proofs combine matrix discrepancy, a lift controlling all residual correlations and partial interpolation by volume sampling.", "inLanguage": "en", "datePublished": "2026-12-24", "url": "https://andotheror.github.io/p/regression-data-selection-with-limited-weight-range.html", "mainEntityOfPage": "https://andotheror.github.io/p/regression-data-selection-with-limited-weight-range.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/regression-data-selection-with-limited-weight-range.pdf", "encodingFormat": "application/pdf"}, "keywords": ["least squares", "data selection", "leverage scores", "volume sampling"], "sameAs": ["https://github.com/andotheror/regression-selection-weight-range"]}</script>
+<meta name="citation_keywords" content="least squares;data selection;leverage scores;volume sampling">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>Regression Data Selection with Limited Weight Range</h1>
+<p class="meta">Dec 24, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">How much does reweighting help when training least squares on a small subset of the data? Suppose the maximum statistical leverage of $N$ rows is at most $\mu d/N$, where $d$ is the number of features. We show that the sample budget for relative excess $\epsilon$ is of order $d\max(1,\mu/D)/\epsilon$ when the largest positive weight is at most $D$ times the smallest. This worst-case law holds uniformly over output dimensions for all sufficiently small $\epsilon$. The upper bound is attainable in expectation without seeing labels, while the lower bound allows full access. When the selector sees all labels and $n\ge C\max(dm,\mu d/D)$ for $m$ outputs, the sharp excess is instead of order $\mu d/(Dn)$ even for $D&gt;\mu$. With access to labels this same upper bound is achievable in deterministic polynomial time on rational inputs. For equal weights we can select exactly the prescribed number of distinct rows. We also obtain an excess ratio of order $d/(n-d+1)$ for unrestricted weights at every budget $n\ge d$. The proofs combine matrix discrepancy, a lift controlling all residual correlations and partial interpolation by volume sampling.</p>
+
+<p class="kw">Keywords: least squares, data selection, leverage scores, volume sampling</p>
+<p class="meta"><a href="https://andotheror.github.io/p/regression-data-selection-with-limited-weight-range.pdf">Full text (PDF)</a> &middot; <a href="https://github.com/andotheror/regression-selection-weight-range">GitHub repository</a></p>
+</body></html>
