@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estimating Optimal Values from Power Balls to the Cube</title>
+<meta name="citation_title" content="Estimating Optimal Values from Power Balls to the Cube">
+<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_online_date" content="2026/12/24">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/p/estimating-optimal-values-from-power-balls-to-the-cube.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/estimating-optimal-values-from-power-balls-to-the-cube.html">
+<meta name="description" content="An unknown vector is measured through noisy linear queries in the unit $\ell_q$ ball. We seek only the largest attainable mean, the dual norm $\|\theta\|_p$ with $1/p+1/q=1$. Uniformly over $q$ bounded away from two on the upper side, including the cube endpoint, we prove constant-confidence sample ">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<link rel="canonical" href="https://andotheror.github.io/p/estimating-optimal-values-from-power-balls-to-the-cube.html">
+<meta name="DC.title" content="Estimating Optimal Values from Power Balls to the Cube">
+<meta name="DC.date" content="2026-12-24">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Estimating Optimal Values from Power Balls to the Cube">
+<meta property="og:url" content="https://andotheror.github.io/p/estimating-optimal-values-from-power-balls-to-the-cube.html">
+<meta property="og:description" content="An unknown vector is measured through noisy linear queries in the unit $\ell_q$ ball. We seek only the largest attainable mean, the dual norm $\|\theta\|_p$ with $1/p+1/q=1$. Uniformly over $q$ bounded away from two on the upper side, including the cube endpoint, we prove constant-confidence sample ">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Estimating Optimal Values from Power Balls to the Cube", "name": "Estimating Optimal Values from Power Balls to the Cube", "abstract": "An unknown vector is measured through noisy linear queries in the unit $\\ell_q$ ball. We seek only the largest attainable mean, the dual norm $\\|\\theta\\|_p$ with $1/p+1/q=1$. Uniformly over $q$ bounded away from two on the upper side, including the cube endpoint, we prove constant-confidence sample complexity of order $d^{2/p}/(\\epsilon^2\\min\\{q,\\log(ed)\\})$. This closes the polynomial gap for finite $q$ and identifies how the cube's logarithmic saving emerges. A randomized design fixed in advance suffices for unbounded parameters. In contrast, a deterministic design requires order $d^2/(\\epsilon^2\\log(ed))$ measurements. The lower bound also gives sharp dense-zone rates for estimating non-even norms of sparse Gaussian means. The randomized procedure measures all coordinates coarsely, telescopes differences of thresholded powers on smaller subsets and applies Fourier inversion only at the finest resolution. For the adaptive lower bound we interpolate between product priors, matching just enough moments for the query budget to control the sensitivity of the entire transcript.", "inLanguage": "en", "datePublished": "2026-12-24", "url": "https://andotheror.github.io/p/estimating-optimal-values-from-power-balls-to-the-cube.html", "mainEntityOfPage": "https://andotheror.github.io/p/estimating-optimal-values-from-power-balls-to-the-cube.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/estimating-optimal-values-from-power-balls-to-the-cube.pdf", "encodingFormat": "application/pdf"}, "keywords": ["linear bandits", "optimal value estimation", "power norms", "sparse normal means"], "sameAs": ["https://github.com/andotheror/optimal-value-power-balls"]}</script>
+<meta name="citation_keywords" content="linear bandits;optimal value estimation;power norms;sparse normal means">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>Estimating Optimal Values from Power Balls to the Cube</h1>
+<p class="meta">Dec 24, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">An unknown vector is measured through noisy linear queries in the unit $\ell_q$ ball. We seek only the largest attainable mean, the dual norm $\|\theta\|_p$ with $1/p+1/q=1$. Uniformly over $q$ bounded away from two on the upper side, including the cube endpoint, we prove constant-confidence sample complexity of order $d^{2/p}/(\epsilon^2\min\{q,\log(ed)\})$. This closes the polynomial gap for finite $q$ and identifies how the cube&#x27;s logarithmic saving emerges. A randomized design fixed in advance suffices for unbounded parameters. In contrast, a deterministic design requires order $d^2/(\epsilon^2\log(ed))$ measurements. The lower bound also gives sharp dense-zone rates for estimating non-even norms of sparse Gaussian means. The randomized procedure measures all coordinates coarsely, telescopes differences of thresholded powers on smaller subsets and applies Fourier inversion only at the finest resolution. For the adaptive lower bound we interpolate between product priors, matching just enough moments for the query budget to control the sensitivity of the entire transcript.</p>
+
+<p class="kw">Keywords: linear bandits, optimal value estimation, power norms, sparse normal means</p>
+<p class="meta"><a href="https://andotheror.github.io/p/estimating-optimal-values-from-power-balls-to-the-cube.pdf">Full text (PDF)</a> &middot; <a href="https://github.com/andotheror/optimal-value-power-balls">GitHub repository</a></p>
+</body></html>

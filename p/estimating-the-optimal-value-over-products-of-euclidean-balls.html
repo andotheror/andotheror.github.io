@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estimating the Optimal Value over Products of Euclidean Balls</title>
+<meta name="citation_title" content="Estimating the Optimal Value over Products of Euclidean Balls">
+<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_online_date" content="2026/12/24">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/p/estimating-the-optimal-value-over-products-of-euclidean-balls.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/estimating-the-optimal-value-over-products-of-euclidean-balls.html">
+<meta name="description" content="We characterize the number of noisy linear measurements required to estimate the optimal value over a Cartesian product of Euclidean balls. For $m$ blocks of dimension $k$ the fixed-confidence complexity is of order $m^2(k+\log(em))/(\epsilon^2\log^2(em))$. This closes a polynomial gap in the bounds">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<link rel="canonical" href="https://andotheror.github.io/p/estimating-the-optimal-value-over-products-of-euclidean-balls.html">
+<meta name="DC.title" content="Estimating the Optimal Value over Products of Euclidean Balls">
+<meta name="DC.date" content="2026-12-24">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Estimating the Optimal Value over Products of Euclidean Balls">
+<meta property="og:url" content="https://andotheror.github.io/p/estimating-the-optimal-value-over-products-of-euclidean-balls.html">
+<meta property="og:description" content="We characterize the number of noisy linear measurements required to estimate the optimal value over a Cartesian product of Euclidean balls. For $m$ blocks of dimension $k$ the fixed-confidence complexity is of order $m^2(k+\log(em))/(\epsilon^2\log^2(em))$. This closes a polynomial gap in the bounds">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Estimating the Optimal Value over Products of Euclidean Balls", "name": "Estimating the Optimal Value over Products of Euclidean Balls", "abstract": "We characterize the number of noisy linear measurements required to estimate the optimal value over a Cartesian product of Euclidean balls. For $m$ blocks of dimension $k$ the fixed-confidence complexity is of order $m^2(k+\\log(em))/(\\epsilon^2\\log^2(em))$. This closes a polynomial gap in the bounds of Meisami and identifies a transition at logarithmic block dimension. We give the sharp rate also for unequal block sizes. Two rounds suffice. Fixing all measurements randomly in advance adds a term of order $mk\\log(emk)/\\epsilon^2$, revealing exactly when adaptivity matters. A deterministic design costs order $m^2k(1+\\sqrt{k/\\log(em)})/(\\epsilon^2\\log(em))$, separating the values of randomization and adaptivity. A Gaussian probe turns a block norm into a variance parameter. A polynomial in the Laplace transform estimates the small norms, while a separate directional measurement controls the risk at arbitrarily large parameters. For the lower bound we match moments of Gaussian scales and control the likelihood of the entire adaptive experiment by analytic continuation.", "inLanguage": "en", "datePublished": "2026-12-24", "url": "https://andotheror.github.io/p/estimating-the-optimal-value-over-products-of-euclidean-balls.html", "mainEntityOfPage": "https://andotheror.github.io/p/estimating-the-optimal-value-over-products-of-euclidean-balls.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/estimating-the-optimal-value-over-products-of-euclidean-balls.pdf", "encodingFormat": "application/pdf"}, "keywords": ["linear bandits", "optimal value estimation", "products of balls", "adaptive sensing"], "sameAs": ["https://github.com/andotheror/optimal-value-products-of-balls"]}</script>
+<meta name="citation_keywords" content="linear bandits;optimal value estimation;products of balls;adaptive sensing">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>Estimating the Optimal Value over Products of Euclidean Balls</h1>
+<p class="meta">Dec 24, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">We characterize the number of noisy linear measurements required to estimate the optimal value over a Cartesian product of Euclidean balls. For $m$ blocks of dimension $k$ the fixed-confidence complexity is of order $m^2(k+\log(em))/(\epsilon^2\log^2(em))$. This closes a polynomial gap in the bounds of Meisami and identifies a transition at logarithmic block dimension. We give the sharp rate also for unequal block sizes. Two rounds suffice. Fixing all measurements randomly in advance adds a term of order $mk\log(emk)/\epsilon^2$, revealing exactly when adaptivity matters. A deterministic design costs order $m^2k(1+\sqrt{k/\log(em)})/(\epsilon^2\log(em))$, separating the values of randomization and adaptivity. A Gaussian probe turns a block norm into a variance parameter. A polynomial in the Laplace transform estimates the small norms, while a separate directional measurement controls the risk at arbitrarily large parameters. For the lower bound we match moments of Gaussian scales and control the likelihood of the entire adaptive experiment by analytic continuation.</p>
+
+<p class="kw">Keywords: linear bandits, optimal value estimation, products of balls, adaptive sensing</p>
+<p class="meta"><a href="https://andotheror.github.io/p/estimating-the-optimal-value-over-products-of-euclidean-balls.pdf">Full text (PDF)</a> &middot; <a href="https://github.com/andotheror/optimal-value-products-of-balls">GitHub repository</a></p>
+</body></html>
