@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When More Bits Make Interaction Useful: Sharp Rates for Distributed Mean Estimation</title>
+<meta name="citation_title" content="When More Bits Make Interaction Useful: Sharp Rates for Distributed Mean Estimation">
+<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_online_date" content="2026/12/24">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/p/when-more-bits-make-interaction-useful-sharp-rates-for-distributed-mean-estimation.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/when-more-bits-make-interaction-useful-sharp-rates-for-distributed-mean-estimation.html">
+<meta name="description" content="Interaction is unnecessary for order-optimal one-bit mean estimation with bounded variance. We prove that increasing the message size can reverse this conclusion. Each client observes one independent scalar and sends $b$ bits, the mean lies in $[-R,R]$ and the variance is at most one. Write $J=\log(">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25622118">
+<link rel="canonical" href="https://andotheror.github.io/p/when-more-bits-make-interaction-useful-sharp-rates-for-distributed-mean-estimation.html">
+<meta name="DC.title" content="When More Bits Make Interaction Useful: Sharp Rates for Distributed Mean Estimation">
+<meta name="DC.date" content="2026-12-24">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="When More Bits Make Interaction Useful: Sharp Rates for Distributed Mean Estimation">
+<meta property="og:url" content="https://andotheror.github.io/p/when-more-bits-make-interaction-useful-sharp-rates-for-distributed-mean-estimation.html">
+<meta property="og:description" content="Interaction is unnecessary for order-optimal one-bit mean estimation with bounded variance. We prove that increasing the message size can reverse this conclusion. Each client observes one independent scalar and sends $b$ bits, the mean lies in $[-R,R]$ and the variance is at most one. Write $J=\log(">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25622118">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "When More Bits Make Interaction Useful: Sharp Rates for Distributed Mean Estimation", "name": "When More Bits Make Interaction Useful: Sharp Rates for Distributed Mean Estimation", "abstract": "Interaction is unnecessary for order-optimal one-bit mean estimation with bounded variance. We prove that increasing the message size can reverse this conclusion. Each client observes one independent scalar and sends $b$ bits, the mean lies in $[-R,R]$ and the variance is at most one. Write $J=\\log(1/\\varepsilon)$ for target error $\\varepsilon$. Beyond a common localization cost, two batches attain the optimal sequential sample complexity of order $\\varepsilon^{-2}(1+J/2^b)$ at constant confidence. Noninteractive protocols incur an additional term of order $\\varepsilon^{-2}\\min\\{J,\\log(2R)\\}/b$. Thus at $R=1/\\varepsilon$ and $b$ near $\\log_2 J$, one round of feedback saves a factor of order $J/\\log J$. The proof separates the number of possible messages from the information they carry about a random digit of the location. Both rates hold at arbitrary high confidence.", "inLanguage": "en", "datePublished": "2026-12-24", "url": "https://andotheror.github.io/p/when-more-bits-make-interaction-useful-sharp-rates-for-distributed-mean-estimation.html", "mainEntityOfPage": "https://andotheror.github.io/p/when-more-bits-make-interaction-useful-sharp-rates-for-distributed-mean-estimation.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/when-more-bits-make-interaction-useful-sharp-rates-for-distributed-mean-estimation.pdf", "encodingFormat": "application/pdf"}, "keywords": ["communication complexity", "distributed mean estimation", "interactive protocols", "bounded variance"], "identifier": "https://doi.org/10.5281/zenodo.25622118", "sameAs": ["https://doi.org/10.5281/zenodo.25622118", "https://github.com/andotheror/distributed-mean-estimation-interaction"]}</script>
+<meta name="citation_keywords" content="communication complexity;distributed mean estimation;interactive protocols;bounded variance">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>When More Bits Make Interaction Useful: Sharp Rates for Distributed Mean Estimation</h1>
+<p class="meta">December 24, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Interaction is unnecessary for order-optimal one-bit mean estimation with bounded variance. We prove that increasing the message size can reverse this conclusion. Each client observes one independent scalar and sends $b$ bits, the mean lies in $[-R,R]$ and the variance is at most one. Write $J=\log(1/\varepsilon)$ for target error $\varepsilon$. Beyond a common localization cost, two batches attain the optimal sequential sample complexity of order $\varepsilon^{-2}(1+J/2^b)$ at constant confidence. Noninteractive protocols incur an additional term of order $\varepsilon^{-2}\min\{J,\log(2R)\}/b$. Thus at $R=1/\varepsilon$ and $b$ near $\log_2 J$, one round of feedback saves a factor of order $J/\log J$. The proof separates the number of possible messages from the information they carry about a random digit of the location. Both rates hold at arbitrary high confidence.</p>
+
+<p class="kw">Keywords: communication complexity, distributed mean estimation, interactive protocols, bounded variance</p>
+<p class="meta"><a href="https://andotheror.github.io/p/when-more-bits-make-interaction-useful-sharp-rates-for-distributed-mean-estimation.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25622118">doi:10.5281/zenodo.25622118</a> &middot; <a href="https://github.com/andotheror/distributed-mean-estimation-interaction">GitHub repository</a></p>
+</body></html>
