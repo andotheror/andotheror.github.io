@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pass@k with an Imperfect Grader: The Quadratic Cost of False Positives</title>
+<meta name="citation_title" content="Pass@k with an Imperfect Grader: The Quadratic Cost of False Positives">
+<meta name="citation_publication_date" content="2026/12/25">
+<meta name="citation_online_date" content="2026/12/25">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/p/pass-k-with-an-imperfect-grader-the-quadratic-cost-of-false-positives.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/pass-k-with-an-imperfect-grader-the-quadratic-cost-of-false-positives.html">
+<meta name="description" content="How many graded attempts are needed to estimate pass@k when the grader accepts some failures?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25649200">
+<link rel="canonical" href="https://andotheror.github.io/p/pass-k-with-an-imperfect-grader-the-quadratic-cost-of-false-positives.html">
+<meta name="DC.title" content="Pass@k with an Imperfect Grader: The Quadratic Cost of False Positives">
+<meta name="DC.date" content="2026-12-25">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Pass@k with an Imperfect Grader: The Quadratic Cost of False Positives">
+<meta property="og:url" content="https://andotheror.github.io/p/pass-k-with-an-imperfect-grader-the-quadratic-cost-of-false-positives.html">
+<meta property="og:description" content="How many graded attempts are needed to estimate pass@k when the grader accepts some failures?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25649200">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Pass@k with an Imperfect Grader: The Quadratic Cost of False Positives", "name": "Pass@k with an Imperfect Grader: The Quadratic Cost of False Positives", "abstract": "Pass@$k$ and the attack success rate under repeated sampling ask whether at least one of $k$ attempts succeeds. Success is often decided by an automatic grader that sometimes accepts a failure. These errors accumulate. A grader that accepts one failure in a hundred reports pass@$100$ of 63% for a model that never succeeds. We study when the true value can be recovered from $n$ graded attempts on each of $m$ tasks, with an arbitrary distribution of task difficulty. The answer depends on the false-positive rate $f$ through $s=k\\sqrt{v/n}$, where $v$ is close to $f$ for accurate graders. An explicit unbiased correction has error at most $e^{s^2/2}/\\sqrt m$, and for bounded $s$ this is the rate of a perfect grader. For larger $s$, once tasks receive more than about $\\log m$ false positives each, consistent estimation is possible exactly when $s$ is of smaller order than $(\\log m)^{3/2}$. Up to logarithmic factors in the number of tasks, about $fk^2$ attempts per task are therefore necessary and sufficient, instead of the $k$ attempts that define the metric. If $f$ is not known, about $fk^2$ human labels are also needed to calibrate the grader, and no number of graded attempts can replace them. If errors in repeated gradings are independent, regrading each accepted attempt a logarithmic number of times and taking the majority removes both costs. Experiments on 22 public banks of model responses show the size of the effect.", "inLanguage": "en", "datePublished": "2026-12-25", "url": "https://andotheror.github.io/p/pass-k-with-an-imperfect-grader-the-quadratic-cost-of-false-positives.html", "mainEntityOfPage": "https://andotheror.github.io/p/pass-k-with-an-imperfect-grader-the-quadratic-cost-of-false-positives.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/pass-k-with-an-imperfect-grader-the-quadratic-cost-of-false-positives.pdf", "encodingFormat": "application/pdf"}, "keywords": ["pass@k", "LLM evaluation", "imperfect grader", "false positives", "LLM-as-a-judge", "repeated sampling", "minimax estimation"], "identifier": "https://doi.org/10.5281/zenodo.25649200", "sameAs": ["https://doi.org/10.5281/zenodo.25649200", "https://github.com/andotheror/passk-imperfect-grader"]}</script>
+<meta name="citation_keywords" content="pass@k;LLM evaluation;imperfect grader;false positives;LLM-as-a-judge;repeated sampling;minimax estimation">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>Pass@k with an Imperfect Grader: The Quadratic Cost of False Positives</h1>
+<p class="meta">December 25, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Pass@$k$ and the attack success rate under repeated sampling ask whether at least one of $k$ attempts succeeds. Success is often decided by an automatic grader that sometimes accepts a failure. These errors accumulate. A grader that accepts one failure in a hundred reports pass@$100$ of 63% for a model that never succeeds. We study when the true value can be recovered from $n$ graded attempts on each of $m$ tasks, with an arbitrary distribution of task difficulty. The answer depends on the false-positive rate $f$ through $s=k\sqrt{v/n}$, where $v$ is close to $f$ for accurate graders. An explicit unbiased correction has error at most $e^{s^2/2}/\sqrt m$, and for bounded $s$ this is the rate of a perfect grader. For larger $s$, once tasks receive more than about $\log m$ false positives each, consistent estimation is possible exactly when $s$ is of smaller order than $(\log m)^{3/2}$. Up to logarithmic factors in the number of tasks, about $fk^2$ attempts per task are therefore necessary and sufficient, instead of the $k$ attempts that define the metric. If $f$ is not known, about $fk^2$ human labels are also needed to calibrate the grader, and no number of graded attempts can replace them. If errors in repeated gradings are independent, regrading each accepted attempt a logarithmic number of times and taking the majority removes both costs. Experiments on 22 public banks of model responses show the size of the effect.</p>
+
+<p class="kw">Keywords: pass@k, LLM evaluation, imperfect grader, false positives, LLM-as-a-judge, repeated sampling, minimax estimation</p>
+<p class="meta"><a href="https://andotheror.github.io/p/pass-k-with-an-imperfect-grader-the-quadratic-cost-of-false-positives.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25649200">doi:10.5281/zenodo.25649200</a> &middot; <a href="https://github.com/andotheror/passk-imperfect-grader">GitHub repository</a></p>
+</body></html>
