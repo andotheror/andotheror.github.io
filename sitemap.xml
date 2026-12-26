@@ -2,21 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://andotheror.github.io/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://andotheror.github.io/p/efficient-optimal-regret-with-few-expert-subscriptions.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/sharp-dynamic-portfolio-regret-in-every-dimension.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://andotheror.github.io/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/three-outcomes-force-the-full-logarithmic-price-of-smoothed-dirichlet-forecasting.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/the-exact-cost-of-feedback-rounds-in-kernel-optimization.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/the-minimax-cost-of-replicating-linear-bandit-actions.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://andotheror.github.io/p/when-does-interaction-help-distributed-mean-estimation-a-sharp-communication-phase-diagram.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/the-minimax-cost-of-replicating-linear-bandit-actions.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/the-exact-cost-of-feedback-rounds-in-kernel-optimization.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://andotheror.github.io/p/one-cell-determines-the-cost-of-replicable-mean-estimation.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/one-bit-or-many-the-price-of-fixing-a-reporting-channel-in-locally-private-contextual-bandits.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/private-online-logistic-regression-by-perturbing-the-cumulative-loss.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/optimal-nonadaptive-matrix-learning-from-lists-and-unions-of-affine-spaces.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/sharp-dynamic-portfolio-regret-in-every-dimension.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/replicable-covariance-estimation-under-relative-matrix-losses.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-price-of-unknown-rarity-and-separation-in-heavy-coin-search.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://andotheror.github.io/p/unknown-scale-restores-the-value-of-interaction-in-one-bit-mean-estimation.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/three-outcomes-force-the-full-logarithmic-price-of-smoothed-dirichlet-forecasting.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-optimal-allocation-of-error-in-replicable-linear-decisions.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-universal-price-of-best-arm-identification.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/one-bit-or-many-the-price-of-fixing-a-reporting-channel-in-locally-private-contextual-bandits.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-cost-of-revealing-the-seed-in-replicable-gaussian-estimation.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/regression-data-selection-with-limited-weight-range.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-confidence-cost-of-pairwise-distribution-learning.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/private-online-logistic-regression-by-perturbing-the-cumulative-loss.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://andotheror.github.io/p/learning-unknown-partitions-in-three-and-four-rounds.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://andotheror.github.io/p/when-the-reference-is-hidden-sharp-regret-for-divergence-smoothed-online-learning.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-price-of-oracle-depth-in-online-learning-from-linear-to-strongly-convex-losses.html</loc><lastmod>2026-12-24</lastmod></url>
@@ -25,22 +28,19 @@
   <url><loc>https://andotheror.github.io/p/when-to-stop-eliminating-in-replicable-bandits.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/pure-relative-structured-matrix-learning-with-square-root-matvecs.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/regression-data-selection-with-limited-weight-range.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/estimating-optimal-values-from-power-balls-to-the-cube.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/feedback-changes-the-cost-of-replicable-gaussian-mean-estimation.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/optimal-nonadaptive-matrix-learning-from-lists-and-unions-of-affine-spaces.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/hidden-sample-counts-make-interaction-valuable-in-local-mean-estimation.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/optimal-model-selection-from-expected-bandit-regret-alone.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/fast-swap-agnostic-regression.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/pooled-exploration-closes-the-distributed-linear-bandit-gap.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/replicable-covariance-estimation-under-relative-matrix-losses.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/estimating-the-optimal-value-over-products-of-euclidean-balls.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-communication-cost-of-replicable-mean-estimation.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/when-a-second-round-helps-in-matrix-norm-estimation.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/nonadaptive-list-replicability-for-coin-bias-estimation.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/sharp-rates-for-replicable-distribution-estimation.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/two-dimensions-govern-agnostic-multiclass-transduction.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-minimax-price-of-discontinuities-in-online-optimization.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/when-a-second-round-helps-in-matrix-norm-estimation.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-privacy-cost-of-rare-observations-in-distributed-mean-estimation.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-sample-complexity-of-learning-from-label-proportions-and-a-sharp-threshold-at-twice-the-vc-dimension.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/optimal-replicable-mean-testing-under-a-covariance-bound.html</loc><lastmod>2026-12-24</lastmod></url>
@@ -51,8 +51,8 @@
   <url><loc>https://andotheror.github.io/p/private-bellman-backups-with-additive-privacy-cost-in-linear-markov-decision-processes.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-dimension-price-of-private-linear-bandits.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-price-of-private-online-confidence-in-linear-bandits.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/estimating-the-best-linear-value-with-arbitrary-adaptive-measurements.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/which-rewards-are-private-in-a-bandit-sharp-regret-separations-between-views-and-tables.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/estimating-the-best-linear-value-with-arbitrary-adaptive-measurements.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/realized-multiclass-u-calibration-uniform-regret-and-a-three-label-separation.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-logarithmic-price-of-bandit-feedback-binary-policies-and-agnostic-apple-tasting.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://andotheror.github.io/p/replicable-linear-mdps-without-accuracy-or-horizon-inflation.html</loc><lastmod>2026-12-24</lastmod></url>
