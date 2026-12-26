@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Sample Complexity of Multicalibration Beyond Average Error</title>
+<meta name="citation_title" content="The Sample Complexity of Multicalibration Beyond Average Error">
+<meta name="citation_publication_date" content="2026/12/25">
+<meta name="citation_online_date" content="2026/12/25">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/p/the-sample-complexity-of-multicalibration-beyond-average-error.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/the-sample-complexity-of-multicalibration-beyond-average-error.html">
+<meta name="description" content="How many samples are needed to learn a multicalibrated predictor when large biases on single level sets are penalized more strongly?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25645809">
+<link rel="canonical" href="https://andotheror.github.io/p/the-sample-complexity-of-multicalibration-beyond-average-error.html">
+<meta name="DC.title" content="The Sample Complexity of Multicalibration Beyond Average Error">
+<meta name="DC.date" content="2026-12-25">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Sample Complexity of Multicalibration Beyond Average Error">
+<meta property="og:url" content="https://andotheror.github.io/p/the-sample-complexity-of-multicalibration-beyond-average-error.html">
+<meta property="og:description" content="How many samples are needed to learn a multicalibrated predictor when large biases on single level sets are penalized more strongly?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25645809">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "The Sample Complexity of Multicalibration Beyond Average Error", "name": "The Sample Complexity of Multicalibration Beyond Average Error", "abstract": "A predictor is multicalibrated if its predictions are unbiased on each of its level sets, simultaneously for all groups in a family. The error is usually averaged over the level sets. The weighted $L_p$ error instead penalizes level sets with a large bias, and more so for large $p$. Recent work determined the sample complexity for $1\\le p\\le2$, and left the case $p>2$ open. We determine it for all $p$. For $p$-th root error at most $\\delta$ and families of polynomial size, the number of samples is $\\delta^{-3}$ for $1\\le p\\le3$ and $\\delta^{-(4-3/p)}$ for $p\\ge3$, up to logarithmic factors. In the limit $p=\\infty$, where every level set must have small bias, it is $\\delta^{-4}$. The previous upper bound was $\\delta^{-(p+1)}$, which is unbounded in $p$. The learner makes the forecasts unbiased on all dyadic intervals at the same time. It then merges level sets until each one has enough mass for its width, and moves the predictions in the remaining sparse regions into the dense ones. The change at $p=3$ is real. For larger $p$ rare contexts determine the difficulty, because they can neither be resolved nor be hidden at a small cost.", "inLanguage": "en", "datePublished": "2026-12-25", "url": "https://andotheror.github.io/p/the-sample-complexity-of-multicalibration-beyond-average-error.html", "mainEntityOfPage": "https://andotheror.github.io/p/the-sample-complexity-of-multicalibration-beyond-average-error.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/the-sample-complexity-of-multicalibration-beyond-average-error.pdf", "encodingFormat": "application/pdf"}, "keywords": ["multicalibration", "sample complexity", "Lp calibration error", "swap multicalibration", "algorithmic fairness"], "identifier": "https://doi.org/10.5281/zenodo.25645809", "sameAs": ["https://doi.org/10.5281/zenodo.25645809", "https://github.com/andotheror/lp-multicalibration-sample-complexity"]}</script>
+<meta name="citation_keywords" content="multicalibration;sample complexity;Lp calibration error;swap multicalibration;algorithmic fairness">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>The Sample Complexity of Multicalibration Beyond Average Error</h1>
+<p class="meta">December 25, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">A predictor is multicalibrated if its predictions are unbiased on each of its level sets, simultaneously for all groups in a family. The error is usually averaged over the level sets. The weighted $L_p$ error instead penalizes level sets with a large bias, and more so for large $p$. Recent work determined the sample complexity for $1\le p\le2$, and left the case $p&gt;2$ open. We determine it for all $p$. For $p$-th root error at most $\delta$ and families of polynomial size, the number of samples is $\delta^{-3}$ for $1\le p\le3$ and $\delta^{-(4-3/p)}$ for $p\ge3$, up to logarithmic factors. In the limit $p=\infty$, where every level set must have small bias, it is $\delta^{-4}$. The previous upper bound was $\delta^{-(p+1)}$, which is unbounded in $p$. The learner makes the forecasts unbiased on all dyadic intervals at the same time. It then merges level sets until each one has enough mass for its width, and moves the predictions in the remaining sparse regions into the dense ones. The change at $p=3$ is real. For larger $p$ rare contexts determine the difficulty, because they can neither be resolved nor be hidden at a small cost.</p>
+
+<p class="kw">Keywords: multicalibration, sample complexity, Lp calibration error, swap multicalibration, algorithmic fairness</p>
+<p class="meta"><a href="https://andotheror.github.io/p/the-sample-complexity-of-multicalibration-beyond-average-error.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25645809">doi:10.5281/zenodo.25645809</a> &middot; <a href="https://github.com/andotheror/lp-multicalibration-sample-complexity">GitHub repository</a></p>
+</body></html>
