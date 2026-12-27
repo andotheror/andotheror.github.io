@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Are M Guesses Worth? The Sharp Minimax Risk of List Estimation</title>
+<meta name="citation_title" content="What Are M Guesses Worth? The Sharp Minimax Risk of List Estimation">
+<meta name="citation_publication_date" content="2026/12/27">
+<meta name="citation_online_date" content="2026/12/27">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.html">
+<meta name="description" content="If a system proposes M candidate estimates and a selector picks the best one, how much data can the extra guesses replace?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25687841">
+<link rel="canonical" href="https://andotheror.github.io/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.html">
+<meta name="DC.title" content="What Are M Guesses Worth? The Sharp Minimax Risk of List Estimation">
+<meta name="DC.date" content="2026-12-27">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What Are M Guesses Worth? The Sharp Minimax Risk of List Estimation">
+<meta property="og:url" content="https://andotheror.github.io/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.html">
+<meta property="og:description" content="If a system proposes M candidate estimates and a selector picks the best one, how much data can the extra guesses replace?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25687841">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "What Are M Guesses Worth? The Sharp Minimax Risk of List Estimation", "name": "What Are M Guesses Worth? The Sharp Minimax Risk of List Estimation", "abstract": "A system proposes $M$ candidate estimates and a selector picks one. How much can the extra guesses replace data? For a signal of smoothness $s$ observed with $n$ units of precision, we determine the minimax squared error of the best of $M$ estimates up to a factor $1+o(1)$, for all $M$ from one to $\\exp(n^{A})$. The answer depends on $\\log M$ relative to $n^{1/(2s+1)}$. It is a single explicit curve that starts at Pinsker's constant for one estimate and ends at the entropy of the smoothness class, where the data no longer matter. We then replace the ideal selector by one that only has $\\kappa n$ units of additional data, and again find the sharp curve. Each nat of $\\log M$ first gains $\\frac{2\\kappa}{(1+\\kappa)n}$, and a moderate list already gives most of the possible gain. One list is optimal for all smoothness levels and both kinds of selectors. We also study how to draw the guesses. In $m$ dimensions about $e^{0.123m}$ independent posterior draws are needed before the best one is as good as the posterior mean. Draws with a smaller variance are optimal, and they can be made by adding noise to a posterior draw and denoising it. Simulations and an experiment with images of digits agree with this.", "inLanguage": "en", "datePublished": "2026-12-27", "url": "https://andotheror.github.io/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.html", "mainEntityOfPage": "https://andotheror.github.io/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.pdf", "encodingFormat": "application/pdf"}, "keywords": ["list estimation", "multiple hypotheses", "minimax risk", "best-of-m", "oracle selection", "high-dimensional mean estimation", "rate-distortion"], "identifier": "https://doi.org/10.5281/zenodo.25687841", "sameAs": ["https://doi.org/10.5281/zenodo.25687841", "https://github.com/andotheror/list-estimation-m-guesses"]}</script>
+<meta name="citation_keywords" content="list estimation;multiple hypotheses;minimax risk;best-of-m;oracle selection;high-dimensional mean estimation;rate-distortion">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>What Are M Guesses Worth? The Sharp Minimax Risk of List Estimation</h1>
+<p class="meta">December 27, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">A system proposes $M$ candidate estimates and a selector picks one. How much can the extra guesses replace data? For a signal of smoothness $s$ observed with $n$ units of precision, we determine the minimax squared error of the best of $M$ estimates up to a factor $1+o(1)$, for all $M$ from one to $\exp(n^{A})$. The answer depends on $\log M$ relative to $n^{1/(2s+1)}$. It is a single explicit curve that starts at Pinsker&#x27;s constant for one estimate and ends at the entropy of the smoothness class, where the data no longer matter. We then replace the ideal selector by one that only has $\kappa n$ units of additional data, and again find the sharp curve. Each nat of $\log M$ first gains $\frac{2\kappa}{(1+\kappa)n}$, and a moderate list already gives most of the possible gain. One list is optimal for all smoothness levels and both kinds of selectors. We also study how to draw the guesses. In $m$ dimensions about $e^{0.123m}$ independent posterior draws are needed before the best one is as good as the posterior mean. Draws with a smaller variance are optimal, and they can be made by adding noise to a posterior draw and denoising it. Simulations and an experiment with images of digits agree with this.</p>
+
+<p class="kw">Keywords: list estimation, multiple hypotheses, minimax risk, best-of-m, oracle selection, high-dimensional mean estimation, rate-distortion</p>
+<p class="meta"><a href="https://andotheror.github.io/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25687841">doi:10.5281/zenodo.25687841</a> &middot; <a href="https://github.com/andotheror/list-estimation-m-guesses">GitHub repository</a></p>
+</body></html>
