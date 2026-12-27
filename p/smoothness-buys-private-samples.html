@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smoothness Buys Private Samples</title>
+<meta name="citation_title" content="Smoothness Buys Private Samples">
+<meta name="citation_publication_date" content="2026/12/26">
+<meta name="citation_online_date" content="2026/12/26">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/p/smoothness-buys-private-samples.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/smoothness-buys-private-samples.html">
+<meta name="description" content="How large a local privacy budget is needed to release m samples whose joint law is close to m independent draws from a secret distribution P?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25673893">
+<link rel="canonical" href="https://andotheror.github.io/p/smoothness-buys-private-samples.html">
+<meta name="DC.title" content="Smoothness Buys Private Samples">
+<meta name="DC.date" content="2026-12-26">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Smoothness Buys Private Samples">
+<meta property="og:url" content="https://andotheror.github.io/p/smoothness-buys-private-samples.html">
+<meta property="og:description" content="How large a local privacy budget is needed to release m samples whose joint law is close to m independent draws from a secret distribution P?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25673893">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Smoothness Buys Private Samples", "name": "Smoothness Buys Private Samples", "abstract": "A user holds a distribution $P$ and wants to release $m$ samples whose joint law is close to $P^{m}$, while $P$ itself is protected by local differential privacy. Repeating a private sampler $m$ times costs a privacy budget $\\varepsilon$ that is linear in $m$. We show that once the released samples may depend on each other, the budget is governed by metric entropy. For every class with bounded density ratios it is of order $ms_m^2$, where $s_m$ is the critical radius at which the entropy of the class equals $ms_m^2$. For $\\beta$-smooth densities in dimension $d$ it is of order $m^{d/(2\\beta+d)}$. The number of samples that a budget $\\varepsilon$ can buy thus grows from $\\varepsilon$ to $\\varepsilon^{1+2\\beta/d}$, and it is the smoothness of $P$ that pays. On an alphabet of size $k\\le m$ the budget is $\\frac{k-1}2\\log\\frac m{k-1}$ up to an additive $O(k)$, uniformly in $k$ and $m$. For Gaussians with unknown mean in a ball of radius $R$ in $\\mathbb R^d$ it is $\\frac d2\\log(1+\\frac{mR^2}d)$ up to $O(d)$, and the optimal sampler is explicit. All lower bounds hold for approximate privacy as well. Dependence thus helps under approximate privacy too, which was recently asked. If the accuracy may be relaxed by a constant factor, approximate privacy saves at most an additive constant over pure privacy. The upper bounds come from a sampler that releases true samples unless they are too unlikely under a fixed universal law. A version based on Polya urns is efficient and adapts to unknown smoothness. For a thousand samples from a class of Lipschitz densities its guaranteed budget is $75$, while we prove that every independent sampler of the same accuracy needs more than $870$, and more than $460$ at $\\delta=10^{-5}$.", "inLanguage": "en", "datePublished": "2026-12-26", "url": "https://andotheror.github.io/p/smoothness-buys-private-samples.html", "mainEntityOfPage": "https://andotheror.github.io/p/smoothness-buys-private-samples.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/smoothness-buys-private-samples.pdf", "encodingFormat": "application/pdf"}, "keywords": ["local differential privacy", "private sampling", "synthetic data", "metric entropy", "normalized maximum likelihood", "universal coding", "density estimation"], "identifier": "https://doi.org/10.5281/zenodo.25673893", "sameAs": ["https://doi.org/10.5281/zenodo.25673893", "https://github.com/andotheror/dependent-locally-private-samples"]}</script>
+<meta name="citation_keywords" content="local differential privacy;private sampling;synthetic data;metric entropy;normalized maximum likelihood;universal coding;density estimation">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>Smoothness Buys Private Samples</h1>
+<p class="meta">December 26, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">A user holds a distribution $P$ and wants to release $m$ samples whose joint law is close to $P^{m}$, while $P$ itself is protected by local differential privacy. Repeating a private sampler $m$ times costs a privacy budget $\varepsilon$ that is linear in $m$. We show that once the released samples may depend on each other, the budget is governed by metric entropy. For every class with bounded density ratios it is of order $ms_m^2$, where $s_m$ is the critical radius at which the entropy of the class equals $ms_m^2$. For $\beta$-smooth densities in dimension $d$ it is of order $m^{d/(2\beta+d)}$. The number of samples that a budget $\varepsilon$ can buy thus grows from $\varepsilon$ to $\varepsilon^{1+2\beta/d}$, and it is the smoothness of $P$ that pays. On an alphabet of size $k\le m$ the budget is $\frac{k-1}2\log\frac m{k-1}$ up to an additive $O(k)$, uniformly in $k$ and $m$. For Gaussians with unknown mean in a ball of radius $R$ in $\mathbb R^d$ it is $\frac d2\log(1+\frac{mR^2}d)$ up to $O(d)$, and the optimal sampler is explicit. All lower bounds hold for approximate privacy as well. Dependence thus helps under approximate privacy too, which was recently asked. If the accuracy may be relaxed by a constant factor, approximate privacy saves at most an additive constant over pure privacy. The upper bounds come from a sampler that releases true samples unless they are too unlikely under a fixed universal law. A version based on Polya urns is efficient and adapts to unknown smoothness. For a thousand samples from a class of Lipschitz densities its guaranteed budget is $75$, while we prove that every independent sampler of the same accuracy needs more than $870$, and more than $460$ at $\delta=10^{-5}$.</p>
+
+<p class="kw">Keywords: local differential privacy, private sampling, synthetic data, metric entropy, normalized maximum likelihood, universal coding, density estimation</p>
+<p class="meta"><a href="https://andotheror.github.io/p/smoothness-buys-private-samples.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25673893">doi:10.5281/zenodo.25673893</a> &middot; <a href="https://github.com/andotheror/dependent-locally-private-samples">GitHub repository</a></p>
+</body></html>
