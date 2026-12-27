@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Exact Temperature of Exponential-Weight Aggregation</title>
+<meta name="citation_title" content="The Exact Temperature of Exponential-Weight Aggregation">
+<meta name="citation_publication_date" content="2026/12/27">
+<meta name="citation_online_date" content="2026/12/27">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/p/the-exact-temperature-of-exponential-weight-aggregation.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/the-exact-temperature-of-exponential-weight-aggregation.html">
+<meta name="description" content="At which temperature does aggregation with exponential weights become optimal for bounded regression?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25694298">
+<link rel="canonical" href="https://andotheror.github.io/p/the-exact-temperature-of-exponential-weight-aggregation.html">
+<meta name="DC.title" content="The Exact Temperature of Exponential-Weight Aggregation">
+<meta name="DC.date" content="2026-12-27">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Exact Temperature of Exponential-Weight Aggregation">
+<meta property="og:url" content="https://andotheror.github.io/p/the-exact-temperature-of-exponential-weight-aggregation.html">
+<meta property="og:description" content="At which temperature does aggregation with exponential weights become optimal for bounded regression?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25694298">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "The Exact Temperature of Exponential-Weight Aggregation", "name": "The Exact Temperature of Exponential-Weight Aggregation", "abstract": "The aggregate with exponential weights (AEW) averages a finite set of predictors with Gibbs weights at a temperature $T$. For bounded squared loss with random design, it was recently shown to have the optimal expected excess risk if $T\\ge4b^2$, where labels and predictions lie in $[0,b]$. We show that this constant is exact and describe what happens next to it. For every fixed $T\u003c4b^2$ there are two experts for which the expected excess risk is of order $b^2/\\sqrt n$ instead of $b^2/n$. For two experts and $T=4b^2(1-\\tau)$ we determine the worst expected excess risk up to constants for all $n$ and all $\\tau\\le\\frac14$. It has the order $b^2\\big(\\frac1n+\\tau^4e^{-1/(2\\tau)}/\\sqrt n\\big)$, and the constant of the second term tends to $8/\\sqrt{2\\pi e}$ as $\\tau\\to0$. So the optimal rate survives if and only if the relative distance of $T$ from $4b^2$ is at most $1/(\\log n-8\\log\\log n-O(1))$. This also shows that slightly smaller temperatures are harmless at realistic sample sizes. The threshold $4b^2$ is the same for every fixed prior with full support, for data-dependent temperatures with a ceiling, and for the deterministic tilting inequality behind the upper bound. The proof compares the cost of choosing the wrong expert with the gain from averaging by means of a local limit theorem that holds for all distributions of the losses, including lattice distributions.", "inLanguage": "en", "datePublished": "2026-12-27", "url": "https://andotheror.github.io/p/the-exact-temperature-of-exponential-weight-aggregation.html", "mainEntityOfPage": "https://andotheror.github.io/p/the-exact-temperature-of-exponential-weight-aggregation.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/the-exact-temperature-of-exponential-weight-aggregation.pdf", "encodingFormat": "application/pdf"}, "keywords": ["exponential weights", "aggregation", "model selection", "random design regression", "excess risk", "temperature threshold", "local limit theorem", "lower bounds"], "identifier": "https://doi.org/10.5281/zenodo.25694298", "sameAs": ["https://doi.org/10.5281/zenodo.25694298", "https://github.com/andotheror/exact-temperature-exponential-weight-aggregation"]}</script>
+<meta name="citation_keywords" content="exponential weights;aggregation;model selection;random design regression;excess risk;temperature threshold;local limit theorem;lower bounds">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>The Exact Temperature of Exponential-Weight Aggregation</h1>
+<p class="meta">August 12, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">The aggregate with exponential weights (AEW) averages a finite set of predictors with Gibbs weights at a temperature $T$. For bounded squared loss with random design, it was recently shown to have the optimal expected excess risk if $T\ge4b^2$, where labels and predictions lie in $[0,b]$. We show that this constant is exact and describe what happens next to it. For every fixed $T&lt;4b^2$ there are two experts for which the expected excess risk is of order $b^2/\sqrt n$ instead of $b^2/n$. For two experts and $T=4b^2(1-\tau)$ we determine the worst expected excess risk up to constants for all $n$ and all $\tau\le\frac14$. It has the order $b^2\big(\frac1n+\tau^4e^{-1/(2\tau)}/\sqrt n\big)$, and the constant of the second term tends to $8/\sqrt{2\pi e}$ as $\tau\to0$. So the optimal rate survives if and only if the relative distance of $T$ from $4b^2$ is at most $1/(\log n-8\log\log n-O(1))$. This also shows that slightly smaller temperatures are harmless at realistic sample sizes. The threshold $4b^2$ is the same for every fixed prior with full support, for data-dependent temperatures with a ceiling, and for the deterministic tilting inequality behind the upper bound. The proof compares the cost of choosing the wrong expert with the gain from averaging by means of a local limit theorem that holds for all distributions of the losses, including lattice distributions.</p>
+
+<p class="kw">Keywords: exponential weights, aggregation, model selection, random design regression, excess risk, temperature threshold, local limit theorem, lower bounds</p>
+<p class="meta"><a href="https://andotheror.github.io/p/the-exact-temperature-of-exponential-weight-aggregation.pdf">Full text (PDF)</a> &middot; <a href="https://andotheror.github.io/pdf/the-exact-temperature-of-exponential-weight-aggregation-supplement.pdf">Supplement (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25694298">doi:10.5281/zenodo.25694298</a> &middot; <a href="https://github.com/andotheror/exact-temperature-exponential-weight-aggregation">GitHub repository</a></p>
+</body></html>
