@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adaptive Inverse Coherence for Sparse Recovery</title>
+<meta name="citation_title" content="Adaptive Inverse Coherence for Sparse Recovery">
+<meta name="citation_publication_date" content="2026/08/13">
+<meta name="citation_online_date" content="2026/08/13">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/p/adaptive-inverse-coherence-for-sparse-recovery.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/adaptive-inverse-coherence-for-sparse-recovery.html">
+<meta name="description" content="How many Gaussian measurements are needed to recover a sparse signal if an adversary sees the measurement matrix before choosing the signal and the noise?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25691515">
+<link rel="canonical" href="https://andotheror.github.io/p/adaptive-inverse-coherence-for-sparse-recovery.html">
+<meta name="DC.title" content="Adaptive Inverse Coherence for Sparse Recovery">
+<meta name="DC.date" content="2026-08-13">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Adaptive Inverse Coherence for Sparse Recovery">
+<meta property="og:url" content="https://andotheror.github.io/p/adaptive-inverse-coherence-for-sparse-recovery.html">
+<meta property="og:description" content="How many Gaussian measurements are needed to recover a sparse signal if an adversary sees the measurement matrix before choosing the signal and the noise?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25691515">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Adaptive Inverse Coherence for Sparse Recovery", "name": "Adaptive Inverse Coherence for Sparse Recovery", "abstract": "A design matrix $X\\in\\mathbb{R}^{n\\times d}$ is fixed first. Then an adversary who has seen $X$ chooses a $k$-sparse signal $\\theta^\\star$ and noise $\\xi$, and the learner observes $y=X\\theta^\\star+\\xi$. We ask for the smallest factor $A$ such that the signal can always be recovered with $\\|\\widehat\\theta-\\theta^\\star\\|_\\infty\\le A\\|X^\\top\\xi\\|_\\infty$. For Gaussian designs, Chen et al. (2026) showed that a constant factor is possible if $n\\gtrsim k^2\\log(d/k)$, and conjectured that this number of measurements is necessary. We prove a sharp form of this conjecture, with the exact constant. For every design $X$ the optimal factor equals the maximum of $\\|v\\|_\\infty/\\|X^\\top Xv\\|_\\infty$ over $2k$-sparse vectors $v$. For Gaussian designs with $k\\to\\infty$, $k=o(d)$ and $n\\gg k\\log d$ this maximum is $1+(1+o(1))\\sqrt{8k^2\\log(d/k)/n}$. So a factor $A>1$ is possible exactly from $n=(8+o(1))k^2\\log(d/k)/(A-1)^2$ measurements on. The proof determines the largest row sum among the inverses of all $s\\times s$ principal submatrices of $X^\\top X$. One anchor column selects the columns that correlate most with it. Exact block inversion and the independence of Gaussian projections then control the inverse on the selected columns and the correlations with all others. Simulations agree with the constants.", "inLanguage": "en", "datePublished": "2026-08-13", "url": "https://andotheror.github.io/p/adaptive-inverse-coherence-for-sparse-recovery.html", "mainEntityOfPage": "https://andotheror.github.io/p/adaptive-inverse-coherence-for-sparse-recovery.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/adaptive-inverse-coherence-for-sparse-recovery.pdf", "encodingFormat": "application/pdf"}, "keywords": ["sparse recovery", "compressed sensing", "adaptive adversary", "random matrix theory", "support recovery", "sample complexity", "minimax lower bounds"], "identifier": "https://doi.org/10.5281/zenodo.25691515", "sameAs": ["https://doi.org/10.5281/zenodo.25691515", "https://github.com/andotheror/adaptive-inverse-coherence-sparse-recovery"]}</script>
+<meta name="citation_keywords" content="sparse recovery;compressed sensing;adaptive adversary;random matrix theory;support recovery;sample complexity;minimax lower bounds">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>Adaptive Inverse Coherence for Sparse Recovery</h1>
+<p class="meta">August 13, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">A design matrix $X\in\mathbb{R}^{n\times d}$ is fixed first. Then an adversary who has seen $X$ chooses a $k$-sparse signal $\theta^\star$ and noise $\xi$, and the learner observes $y=X\theta^\star+\xi$. We ask for the smallest factor $A$ such that the signal can always be recovered with $\|\widehat\theta-\theta^\star\|_\infty\le A\|X^\top\xi\|_\infty$. For Gaussian designs, Chen et al. (2026) showed that a constant factor is possible if $n\gtrsim k^2\log(d/k)$, and conjectured that this number of measurements is necessary. We prove a sharp form of this conjecture, with the exact constant. For every design $X$ the optimal factor equals the maximum of $\|v\|_\infty/\|X^\top Xv\|_\infty$ over $2k$-sparse vectors $v$. For Gaussian designs with $k\to\infty$, $k=o(d)$ and $n\gg k\log d$ this maximum is $1+(1+o(1))\sqrt{8k^2\log(d/k)/n}$. So a factor $A&gt;1$ is possible exactly from $n=(8+o(1))k^2\log(d/k)/(A-1)^2$ measurements on. The proof determines the largest row sum among the inverses of all $s\times s$ principal submatrices of $X^\top X$. One anchor column selects the columns that correlate most with it. Exact block inversion and the independence of Gaussian projections then control the inverse on the selected columns and the correlations with all others. Simulations agree with the constants.</p>
+
+<p class="kw">Keywords: sparse recovery, compressed sensing, adaptive adversary, random matrix theory, support recovery, sample complexity, minimax lower bounds</p>
+<p class="meta"><a href="https://andotheror.github.io/p/adaptive-inverse-coherence-for-sparse-recovery.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25691515">doi:10.5281/zenodo.25691515</a> &middot; <a href="https://github.com/andotheror/adaptive-inverse-coherence-sparse-recovery">GitHub repository</a></p>
+</body></html>
