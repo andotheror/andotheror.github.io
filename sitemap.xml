@@ -1,19 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://andotheror.github.io/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/radial-packing-characterizes-time-uniform-estimation.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/the-minimax-value-of-a-calendar-of-observation-prices.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-minimax-price-of-expert-advice-with-costly-observations.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-price-of-oracle-depth-in-online-learning-from-linear-to-strongly-convex-losses.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/adaptive-bandit-baseline-safety.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/one-comparator-switch-costs-a-logarithm-in-adaptive-bandits.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/horizon-free-alternating-regret-on-convex-bodies.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/one-bit-mean-estimation-through-an-arbitrary-binary-input-channel.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-value-of-early-feedback-under-random-delays.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/variance-sensitive-adaptive-data-analysis.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-square-root-barrier-for-private-pca-of-sparse-gaussian-covariances.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/optimal-randomized-scheduling-with-a-predicted-order.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/radial-packing-characterizes-time-uniform-estimation.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/the-minimax-value-of-a-calendar-of-observation-prices.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/the-price-of-rolling-coverage-in-online-conformal-prediction.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/one-private-bit-per-user-for-heavy-tailed-mean-estimation.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/batch-testing-coin-populations.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/one-cell-determines-the-cost-of-replicable-mean-estimation.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/log-free-expected-regret-for-m-set-bandits.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/the-sharp-price-of-a-switch-budget-in-adversarial-bandits.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/what-early-stopping-saves-when-few-coordinates-change.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/when-is-choosing-easier-than-estimating-sharp-rates-for-distorted-risk.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/private-best-arm-report-size.html</loc><lastmod>2026-12-27</lastmod></url>
@@ -35,6 +41,7 @@
   <url><loc>https://andotheror.github.io/p/the-price-of-nonconvexity-in-smoothed-online-optimization.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/two-dimensions-govern-agnostic-multiclass-transduction.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-missing-mass-after-adversarial-edits.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/the-value-of-each-privacy-budget-in-distribution-testing.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/sample-amplification-birthday-scale.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/learning-unknown-partitions-in-three-and-four-rounds.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/estimating-the-optimal-value-over-products-of-euclidean-balls.html</loc><lastmod>2026-12-27</lastmod></url>
@@ -45,6 +52,7 @@
   <url><loc>https://andotheror.github.io/p/anytime-last-iterates-in-fixed-dimension.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/one-bit-or-many-the-price-of-fixing-a-reporting-channel-in-locally-private-contextual-bandits.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/adaptive-inverse-coherence-for-sparse-recovery.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/how-many-extra-proposals-does-a-batch-sampler-need.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-calibration-cost-of-finding-all-outliers-with-false-discovery-control.html</loc><lastmod>2026-12-27</lastmod></url>
@@ -57,7 +65,6 @@
   <url><loc>https://andotheror.github.io/p/how-many-seeds-choosing-the-best-of-n-models-with-unknown-noise-levels.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-query-complexity-of-auditing-replicability.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/adaptive-fixed-size-group-testing.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/adaptive-inverse-coherence-for-sparse-recovery.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/exact-recovery-tensorizes-likelihood-free-testing.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/report-the-runner-up-correcting-best-of-n-results-when-n-is-unknown.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-exact-temperature-of-exponential-weight-aggregation.html</loc><lastmod>2026-12-27</lastmod></url>
