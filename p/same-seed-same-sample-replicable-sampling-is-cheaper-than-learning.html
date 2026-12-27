@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Same Seed, Same Sample: Replicable Sampling Is Cheaper than Learning</title>
+<meta name="citation_title" content="Same Seed, Same Sample: Replicable Sampling Is Cheaper than Learning">
+<meta name="citation_publication_date" content="2026/12/26">
+<meta name="citation_online_date" content="2026/12/26">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/p/same-seed-same-sample-replicable-sampling-is-cheaper-than-learning.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/same-seed-same-sample-replicable-sampling-is-cheaper-than-learning.html">
+<meta name="description" content="How much data do two teams need so that they generate exactly the same synthetic records from independent data and a shared random seed?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25677226">
+<link rel="canonical" href="https://andotheror.github.io/p/same-seed-same-sample-replicable-sampling-is-cheaper-than-learning.html">
+<meta name="DC.title" content="Same Seed, Same Sample: Replicable Sampling Is Cheaper than Learning">
+<meta name="DC.date" content="2026-12-26">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Same Seed, Same Sample: Replicable Sampling Is Cheaper than Learning">
+<meta property="og:url" content="https://andotheror.github.io/p/same-seed-same-sample-replicable-sampling-is-cheaper-than-learning.html">
+<meta property="og:description" content="How much data do two teams need so that they generate exactly the same synthetic records from independent data and a shared random seed?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25677226">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Same Seed, Same Sample: Replicable Sampling Is Cheaper than Learning", "name": "Same Seed, Same Sample: Replicable Sampling Is Cheaper than Learning", "abstract": "Two teams collect independent data from the same unknown distribution and use the same random seed. Each of them generates $m$ synthetic records. We ask how much data they need so that they output exactly the same records with probability $1-\\rho$, while the generated records are distributed like new independent records. We determine the answer up to constants for all $m$ in three families. It is $n=\\Theta(mk/\\rho^2)$ for distributions on $k$ points, $n=\\Theta(md/\\rho^2)$ for Gaussians with unknown mean in $\\mathbb R^d$, and $n=\\Theta(md/\\rho^2)$ for product distributions on $\\{0,1\\}^d$. Accuracy is free. The samplers have no error at all, while the lower bounds hold for a constant joint error. So one replicable record costs $k/\\rho^2$ or $d/\\rho^2$ instead of the $k^2/(\\alpha\\rho)^2$ or $d^2/(\\alpha\\rho)^2$ needed for a replicable estimate with error $\\alpha$, and the cost of the estimate is the cost of the $m\\asymp k/\\alpha^2$ or $d/\\alpha^2$ records that determine it. The upper bounds apply correlated sampling to the conditional law of $m$ records given a sufficient statistic, which is the only unbiased choice if the statistic is complete. For the Gaussian lower bound we draw two parameters from the posterior given the same data and walk along the line through them. Product distributions follow from the same walk on a torus. For finite sets we move probability between pairs of points in steps that the data cannot detect, and we hide a single sample among $m$ samples to get the factor $m$.", "inLanguage": "en", "datePublished": "2026-12-26", "url": "https://andotheror.github.io/p/same-seed-same-sample-replicable-sampling-is-cheaper-than-learning.html", "mainEntityOfPage": "https://andotheror.github.io/p/same-seed-same-sample-replicable-sampling-is-cheaper-than-learning.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/same-seed-same-sample-replicable-sampling-is-cheaper-than-learning.pdf", "encodingFormat": "application/pdf"}, "keywords": ["replicability", "reproducibility", "correlated sampling", "synthetic data", "generative models", "sample complexity"], "identifier": "https://doi.org/10.5281/zenodo.25677226", "sameAs": ["https://doi.org/10.5281/zenodo.25677226", "https://github.com/andotheror/replicable-sampling"]}</script>
+<meta name="citation_keywords" content="replicability;reproducibility;correlated sampling;synthetic data;generative models;sample complexity">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>Same Seed, Same Sample: Replicable Sampling Is Cheaper than Learning</h1>
+<p class="meta">December 26, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Two teams collect independent data from the same unknown distribution and use the same random seed. Each of them generates $m$ synthetic records. We ask how much data they need so that they output exactly the same records with probability $1-\rho$, while the generated records are distributed like new independent records. We determine the answer up to constants for all $m$ in three families. It is $n=\Theta(mk/\rho^2)$ for distributions on $k$ points, $n=\Theta(md/\rho^2)$ for Gaussians with unknown mean in $\mathbb R^d$, and $n=\Theta(md/\rho^2)$ for product distributions on $\{0,1\}^d$. Accuracy is free. The samplers have no error at all, while the lower bounds hold for a constant joint error. So one replicable record costs $k/\rho^2$ or $d/\rho^2$ instead of the $k^2/(\alpha\rho)^2$ or $d^2/(\alpha\rho)^2$ needed for a replicable estimate with error $\alpha$, and the cost of the estimate is the cost of the $m\asymp k/\alpha^2$ or $d/\alpha^2$ records that determine it. The upper bounds apply correlated sampling to the conditional law of $m$ records given a sufficient statistic, which is the only unbiased choice if the statistic is complete. For the Gaussian lower bound we draw two parameters from the posterior given the same data and walk along the line through them. Product distributions follow from the same walk on a torus. For finite sets we move probability between pairs of points in steps that the data cannot detect, and we hide a single sample among $m$ samples to get the factor $m$.</p>
+
+<p class="kw">Keywords: replicability, reproducibility, correlated sampling, synthetic data, generative models, sample complexity</p>
+<p class="meta"><a href="https://andotheror.github.io/p/same-seed-same-sample-replicable-sampling-is-cheaper-than-learning.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25677226">doi:10.5281/zenodo.25677226</a> &middot; <a href="https://github.com/andotheror/replicable-sampling">GitHub repository</a></p>
+</body></html>
