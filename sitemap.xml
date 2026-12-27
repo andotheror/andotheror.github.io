@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://andotheror.github.io/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/private-best-arm-report-size.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/locally-private-vector-quantization.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/local-regret-smooth-linear-bandits.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/faithful-generators-must-reveal-their-training-records.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/markov-context-sample-complexity.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/rank-audit-best-of-n.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/two-dimensions-govern-agnostic-multiclass-transduction.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/sample-amplification-birthday-scale.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/the-universal-price-of-best-arm-identification.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/what-does-best-of-n-data-hide-learning-the-original-distribution-from-selected-samples.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/optimal-online-multicalibration-in-lp-for-all-p.html</loc><lastmod>2026-12-26</lastmod></url>
@@ -12,13 +19,12 @@
   <url><loc>https://andotheror.github.io/p/the-sample-complexity-of-multicalibration-beyond-average-error.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://andotheror.github.io/p/multiclass-omniprediction-unknown-context.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://andotheror.github.io/p/adversarial-bandit-pareto-best-fraction.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/private-best-arm-transportation-bound.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/private-best-arm-transportation-bound.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-price-of-independence-in-private-sampling.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://andotheror.github.io/p/endless-private-samples-at-the-price-of-testing.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://andotheror.github.io/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://andotheror.github.io/p/private-bernoulli-factories-acting-on-a-probability-without-learning-it.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/local-regret-smooth-linear-bandits.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/spectral-gaussian-data-selection.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://andotheror.github.io/p/spectral-gaussian-data-selection.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-exact-privacy-cost-of-adaptive-queries-to-a-secret-model.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://andotheror.github.io/p/gaussian-data-dependent-query-estimation.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://andotheror.github.io/p/same-seed-same-sample-replicable-sampling-is-cheaper-than-learning.html</loc><lastmod>2026-12-26</lastmod></url>
@@ -54,7 +60,6 @@
   <url><loc>https://andotheror.github.io/p/three-outcomes-force-the-full-logarithmic-price-of-smoothed-dirichlet-forecasting.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-cost-of-revealing-the-seed-in-replicable-gaussian-estimation.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-optimal-allocation-of-error-in-replicable-linear-decisions.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://andotheror.github.io/p/the-universal-price-of-best-arm-identification.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/one-bit-or-many-the-price-of-fixing-a-reporting-channel-in-locally-private-contextual-bandits.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://andotheror.github.io/p/regression-data-selection-with-limited-weight-range.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://andotheror.github.io/p/the-confidence-cost-of-pairwise-distribution-learning.html</loc><lastmod>2026-12-27</lastmod></url>
