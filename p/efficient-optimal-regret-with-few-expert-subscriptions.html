@@ -2,27 +2,27 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Efficient Optimal Regret with Few Expert Subscriptions</title>
 <meta name="citation_title" content="Efficient Optimal Regret with Few Expert Subscriptions">
-<meta name="citation_publication_date" content="2026/12/25">
-<meta name="citation_online_date" content="2026/12/25">
+<meta name="citation_publication_date" content="2026/12/26">
+<meta name="citation_online_date" content="2026/12/26">
 <meta name="citation_pdf_url" content="https://andotheror.github.io/p/efficient-optimal-regret-with-few-expert-subscriptions.pdf">
 <meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/efficient-optimal-regret-with-few-expert-subscriptions.html">
-<meta name="description" content="Can an online learner achieve optimal regret using few distinct experts?">
+<meta name="description" content="How many distinct experts must a learner use to attain optimal regret in full-information online prediction?">
 <meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
 <meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
-<meta name="citation_doi" content="10.5281/zenodo.25627461">
+<meta name="citation_doi" content="10.5281/zenodo.25674693">
 <link rel="canonical" href="https://andotheror.github.io/p/efficient-optimal-regret-with-few-expert-subscriptions.html">
 <meta name="DC.title" content="Efficient Optimal Regret with Few Expert Subscriptions">
-<meta name="DC.date" content="2026-12-25">
+<meta name="DC.date" content="2026-12-26">
 <meta name="DC.type" content="Text">
 <meta name="DC.format" content="application/pdf">
 <meta name="DC.language" content="en">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Efficient Optimal Regret with Few Expert Subscriptions">
 <meta property="og:url" content="https://andotheror.github.io/p/efficient-optimal-regret-with-few-expert-subscriptions.html">
-<meta property="og:description" content="Can an online learner achieve optimal regret using few distinct experts?">
-<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25627461">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Efficient Optimal Regret with Few Expert Subscriptions", "name": "Efficient Optimal Regret with Few Expert Subscriptions", "abstract": "Can an online learner achieve optimal regret using few distinct experts? Against oblivious losses, an efficient algorithm achieves first-order expected regret with a hard budget of O(log N log(2T)) distinct experts over T rounds with N experts. The paper also gives a high-probability construction and lower bounds on distinct experts. The subscription budget counts each expert once even if the learner returns to that expert many times. In the full-information setting, expected regret adapts to the cumulative loss of the best fixed expert without knowing it or the horizon in advance. When the number of experts equals the horizon, the budget is optimal up to constants.", "inLanguage": "en", "datePublished": "2026-12-25", "url": "https://andotheror.github.io/p/efficient-optimal-regret-with-few-expert-subscriptions.html", "mainEntityOfPage": "https://andotheror.github.io/p/efficient-optimal-regret-with-few-expert-subscriptions.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/efficient-optimal-regret-with-few-expert-subscriptions.pdf", "encodingFormat": "application/pdf"}, "keywords": ["prediction with expert advice", "online learning", "coupling", "adaptive regret"], "identifier": "https://doi.org/10.5281/zenodo.25627461", "sameAs": ["https://doi.org/10.5281/zenodo.25627461", "https://github.com/andotheror/few-expert-subscriptions"]}</script>
-<meta name="citation_keywords" content="prediction with expert advice;online learning;coupling;adaptive regret">
+<meta property="og:description" content="How many distinct experts must a learner use to attain optimal regret in full-information online prediction?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25674693">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Efficient Optimal Regret with Few Expert Subscriptions", "name": "Efficient Optimal Regret with Few Expert Subscriptions", "abstract": "How many distinct experts must a learner use to attain optimal regret in full-information online prediction? Against oblivious losses, an efficient strategy uses O(log N log(2T)) subscriptions for N experts over T rounds while attaining expected regret of order at most √(L* log N) + log N, where L* is the best expert’s total loss. A second strategy gives a high-probability guarantee with a hard subscription budget that adapts to the best loss. Reducing the failure probability to δ adds only O(log(1/δ)) to that budget. A reserve pays for unsuccessful sparse sampling phases. When N equals T, matching lower bounds show why a logarithmic number of subscriptions alone cannot suffice.", "inLanguage": "en", "datePublished": "2026-12-26", "url": "https://andotheror.github.io/p/efficient-optimal-regret-with-few-expert-subscriptions.html", "mainEntityOfPage": "https://andotheror.github.io/p/efficient-optimal-regret-with-few-expert-subscriptions.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/efficient-optimal-regret-with-few-expert-subscriptions.pdf", "encodingFormat": "application/pdf"}, "keywords": ["online learning", "prediction with expert advice", "subscription budget", "first-order regret", "high probability bounds"], "identifier": "https://doi.org/10.5281/zenodo.25674693", "sameAs": ["https://doi.org/10.5281/zenodo.25674693", "https://github.com/andotheror/few-expert-subscriptions"]}</script>
+<meta name="citation_keywords" content="online learning;prediction with expert advice;subscription budget;first-order regret;high probability bounds">
 <script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 <style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
@@ -38,8 +38,8 @@ code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
 <h1>Efficient Optimal Regret with Few Expert Subscriptions</h1>
 <p class="meta">December 25, 2026</p>
 <h2>Abstract</h2>
-<p class="abs">Can an online learner achieve optimal regret using few distinct experts? Against oblivious losses, an efficient algorithm achieves first-order expected regret with a hard budget of O(log N log(2T)) distinct experts over T rounds with N experts. The paper also gives a high-probability construction and lower bounds on distinct experts. The subscription budget counts each expert once even if the learner returns to that expert many times. In the full-information setting, expected regret adapts to the cumulative loss of the best fixed expert without knowing it or the horizon in advance. When the number of experts equals the horizon, the budget is optimal up to constants.</p>
+<p class="abs">How many distinct experts must a learner use to attain optimal regret in full-information online prediction? Against oblivious losses, an efficient strategy uses O(log N log(2T)) subscriptions for N experts over T rounds while attaining expected regret of order at most √(L* log N) + log N, where L* is the best expert’s total loss. A second strategy gives a high-probability guarantee with a hard subscription budget that adapts to the best loss. Reducing the failure probability to δ adds only O(log(1/δ)) to that budget. A reserve pays for unsuccessful sparse sampling phases. When N equals T, matching lower bounds show why a logarithmic number of subscriptions alone cannot suffice.</p>
 
-<p class="kw">Keywords: prediction with expert advice, online learning, coupling, adaptive regret</p>
-<p class="meta"><a href="https://andotheror.github.io/p/efficient-optimal-regret-with-few-expert-subscriptions.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25627461">doi:10.5281/zenodo.25627461</a> &middot; <a href="https://github.com/andotheror/few-expert-subscriptions">GitHub repository</a></p>
+<p class="kw">Keywords: online learning, prediction with expert advice, subscription budget, first-order regret, high probability bounds</p>
+<p class="meta"><a href="https://andotheror.github.io/p/efficient-optimal-regret-with-few-expert-subscriptions.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25674693">doi:10.5281/zenodo.25674693</a> &middot; <a href="https://github.com/andotheror/few-expert-subscriptions">GitHub repository</a></p>
 </body></html>
