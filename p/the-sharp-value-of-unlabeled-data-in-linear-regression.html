@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Sharp Value of Unlabeled Data in Linear Regression</title>
+<meta name="citation_title" content="The Sharp Value of Unlabeled Data in Linear Regression">
+<meta name="citation_publication_date" content="2026/12/27">
+<meta name="citation_online_date" content="2026/12/27">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/p/the-sharp-value-of-unlabeled-data-in-linear-regression.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/the-sharp-value-of-unlabeled-data-in-linear-regression.html">
+<meta name="description" content="Do unlabeled data help in linear regression if the linear model is correct?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25704578">
+<link rel="canonical" href="https://andotheror.github.io/p/the-sharp-value-of-unlabeled-data-in-linear-regression.html">
+<meta name="DC.title" content="The Sharp Value of Unlabeled Data in Linear Regression">
+<meta name="DC.date" content="2026-12-27">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Sharp Value of Unlabeled Data in Linear Regression">
+<meta property="og:url" content="https://andotheror.github.io/p/the-sharp-value-of-unlabeled-data-in-linear-regression.html">
+<meta property="og:description" content="Do unlabeled data help in linear regression if the linear model is correct?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25704578">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "The Sharp Value of Unlabeled Data in Linear Regression", "name": "The Sharp Value of Unlabeled Data in Linear Regression", "abstract": "Do unlabeled data help in linear regression if the linear model is correct? The usual answer is no, because the law of the features carries no information about the coefficients. We show that this changes when the signal strength is bounded. Let $n$ of $N$ Gaussian feature vectors in $\\R^d$ be labeled, with unknown covariance $\\Sigma$, signal variance at most $a$ and noise variance $\\sigma^2$. We determine the minimax excess prediction risk up to a factor $1+o(1)$ if $d$, $n$ and $N$ are proportional. It is the root of a quadratic equation in which $\\frac dn$ and $\\frac nN$ appear. Without unlabeled data the optimal rule is a multiple of least squares, and nothing can be learned in the worst case if $d\\ge n$. This was known for equivariant rules only. With unlabeled data learning is possible for every $d\u003cN$, and as $N$ grows the risk falls to the one for known $\\Sigma$. For $d\\ge N$ nothing can be learned in the worst case, however small the noise is. Ridge regression on features that are whitened with all $N$ points, followed by an explicit shrinkage factor, attains the optimal risk. Ordinary ridge regression can fail almost completely if the features are strongly correlated, even with the best penalty and after standardization. On two real data sets the scales of the features carry information, and ordinary ridge regression is better than whitening. A choice between the two by the leave-one-out error does well in all these cases.", "inLanguage": "en", "datePublished": "2026-12-27", "url": "https://andotheror.github.io/p/the-sharp-value-of-unlabeled-data-in-linear-regression.html", "mainEntityOfPage": "https://andotheror.github.io/p/the-sharp-value-of-unlabeled-data-in-linear-regression.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/the-sharp-value-of-unlabeled-data-in-linear-regression.pdf", "encodingFormat": "application/pdf"}, "keywords": ["semi-supervised learning", "unlabeled data", "linear regression", "minimax risk", "ridge regression", "whitening", "unknown covariance", "random matrix theory", "high-dimensional statistics"], "identifier": "https://doi.org/10.5281/zenodo.25704578", "sameAs": ["https://doi.org/10.5281/zenodo.25704578", "https://github.com/andotheror/sharp-value-of-unlabeled-data-linear-regression"]}</script>
+<meta name="citation_keywords" content="semi-supervised learning;unlabeled data;linear regression;minimax risk;ridge regression;whitening;unknown covariance;random matrix theory;high-dimensional statistics">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>The Sharp Value of Unlabeled Data in Linear Regression</h1>
+<p class="meta">December 27, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Do unlabeled data help in linear regression if the linear model is correct? The usual answer is no, because the law of the features carries no information about the coefficients. We show that this changes when the signal strength is bounded. Let $n$ of $N$ Gaussian feature vectors in $\R^d$ be labeled, with unknown covariance $\Sigma$, signal variance at most $a$ and noise variance $\sigma^2$. We determine the minimax excess prediction risk up to a factor $1+o(1)$ if $d$, $n$ and $N$ are proportional. It is the root of a quadratic equation in which $\frac dn$ and $\frac nN$ appear. Without unlabeled data the optimal rule is a multiple of least squares, and nothing can be learned in the worst case if $d\ge n$. This was known for equivariant rules only. With unlabeled data learning is possible for every $d&lt;N$, and as $N$ grows the risk falls to the one for known $\Sigma$. For $d\ge N$ nothing can be learned in the worst case, however small the noise is. Ridge regression on features that are whitened with all $N$ points, followed by an explicit shrinkage factor, attains the optimal risk. Ordinary ridge regression can fail almost completely if the features are strongly correlated, even with the best penalty and after standardization. On two real data sets the scales of the features carry information, and ordinary ridge regression is better than whitening. A choice between the two by the leave-one-out error does well in all these cases.</p>
+
+<p class="kw">Keywords: semi-supervised learning, unlabeled data, linear regression, minimax risk, ridge regression, whitening, unknown covariance, random matrix theory, high-dimensional statistics</p>
+<p class="meta"><a href="https://andotheror.github.io/p/the-sharp-value-of-unlabeled-data-in-linear-regression.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25704578">doi:10.5281/zenodo.25704578</a> &middot; <a href="https://github.com/andotheror/sharp-value-of-unlabeled-data-linear-regression">GitHub repository</a></p>
+</body></html>

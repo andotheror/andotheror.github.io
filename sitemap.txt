@@ -1,5 +1,6 @@
 https://andotheror.github.io/
 https://andotheror.github.io/p/radial-packing-characterizes-time-uniform-estimation.html
+https://andotheror.github.io/p/the-sharp-value-of-unlabeled-data-in-linear-regression.html
 https://andotheror.github.io/p/the-minimax-value-of-a-calendar-of-observation-prices.html
 https://andotheror.github.io/p/the-minimax-price-of-expert-advice-with-costly-observations.html
 https://andotheror.github.io/p/the-price-of-choosing-which-nash-equilibrium-to-certify.html
@@ -8,17 +9,18 @@ https://andotheror.github.io/p/from-high-confidence-to-replicability-sharp-rates
 https://andotheror.github.io/p/adaptive-bandit-baseline-safety.html
 https://andotheror.github.io/p/one-comparator-switch-costs-a-logarithm-in-adaptive-bandits.html
 https://andotheror.github.io/p/when-does-interaction-help-distributed-mean-estimation-a-sharp-communication-phase-diagram.html
-https://andotheror.github.io/p/horizon-free-alternating-regret-on-convex-bodies.html
 https://andotheror.github.io/p/one-bit-mean-estimation-through-an-arbitrary-binary-input-channel.html
 https://andotheror.github.io/p/the-value-of-early-feedback-under-random-delays.html
 https://andotheror.github.io/p/variance-sensitive-adaptive-data-analysis.html
 https://andotheror.github.io/p/the-square-root-barrier-for-private-pca-of-sparse-gaussian-covariances.html
 https://andotheror.github.io/p/optimal-randomized-scheduling-with-a-predicted-order.html
 https://andotheror.github.io/p/the-price-of-rolling-coverage-in-online-conformal-prediction.html
+https://andotheror.github.io/p/horizon-free-alternating-regret-on-convex-bodies.html
 https://andotheror.github.io/p/one-private-bit-per-user-for-heavy-tailed-mean-estimation.html
 https://andotheror.github.io/p/batch-testing-coin-populations.html
 https://andotheror.github.io/p/one-cell-determines-the-cost-of-replicable-mean-estimation.html
 https://andotheror.github.io/p/log-free-expected-regret-for-m-set-bandits.html
+https://andotheror.github.io/p/how-many-labels-do-many-proxies-save-the-sharp-value-of-predictions-in-mean-estimation.html
 https://andotheror.github.io/p/the-sharp-price-of-a-switch-budget-in-adversarial-bandits.html
 https://andotheror.github.io/p/what-early-stopping-saves-when-few-coordinates-change.html
 https://andotheror.github.io/p/when-is-choosing-easier-than-estimating-sharp-rates-for-distorted-risk.html
@@ -51,6 +53,7 @@ https://andotheror.github.io/p/learning-unknown-partitions-in-three-and-four-rou
 https://andotheror.github.io/p/estimating-the-optimal-value-over-products-of-euclidean-balls.html
 https://andotheror.github.io/p/the-optimal-allocation-of-error-in-replicable-linear-decisions.html
 https://andotheror.github.io/p/the-universal-price-of-best-arm-identification.html
+https://andotheror.github.io/p/the-confidence-cost-of-pairwise-distribution-learning.html
 https://andotheror.github.io/p/sharp-rates-for-replicable-distribution-estimation.html
 https://andotheror.github.io/p/the-price-of-covering-only-the-optimal-policy-in-offline-learning.html
 https://andotheror.github.io/p/anytime-last-iterates-in-fixed-dimension.html
@@ -60,7 +63,6 @@ https://andotheror.github.io/p/adaptive-inverse-coherence-for-sparse-recovery.ht
 https://andotheror.github.io/p/how-many-extra-proposals-does-a-batch-sampler-need.html
 https://andotheror.github.io/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.html
 https://andotheror.github.io/p/the-calibration-cost-of-finding-all-outliers-with-false-discovery-control.html
-https://andotheror.github.io/p/the-confidence-cost-of-pairwise-distribution-learning.html
 https://andotheror.github.io/p/stopping-early-halves-the-cost-of-uniformity-testing.html
 https://andotheror.github.io/p/what-does-best-of-n-data-hide-learning-the-original-distribution-from-selected-samples.html
 https://andotheror.github.io/p/what-does-peeking-save-the-exact-value-of-sequential-testing-in-high-dimension.html
@@ -82,8 +84,8 @@ https://andotheror.github.io/p/multiclass-omniprediction-unknown-context.html
 https://andotheror.github.io/p/adversarial-bandit-pareto-best-fraction.html
 https://andotheror.github.io/p/private-best-arm-transportation-bound.html
 https://andotheror.github.io/p/the-price-of-independence-in-private-sampling.html
-https://andotheror.github.io/p/endless-private-samples-at-the-price-of-testing.html
 https://andotheror.github.io/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html
+https://andotheror.github.io/p/endless-private-samples-at-the-price-of-testing.html
 https://andotheror.github.io/p/spectral-gaussian-data-selection.html
 https://andotheror.github.io/p/the-exact-privacy-cost-of-adaptive-queries-to-a-secret-model.html
 https://andotheror.github.io/p/gaussian-data-dependent-query-estimation.html
@@ -125,9 +127,9 @@ https://andotheror.github.io/p/feedback-changes-the-cost-of-replicable-gaussian-
 https://andotheror.github.io/p/hidden-sample-counts-make-interaction-valuable-in-local-mean-estimation.html
 https://andotheror.github.io/p/optimal-model-selection-from-expected-bandit-regret-alone.html
 https://andotheror.github.io/p/pooled-exploration-closes-the-distributed-linear-bandit-gap.html
+https://andotheror.github.io/p/nonadaptive-list-replicability-for-coin-bias-estimation.html
 https://andotheror.github.io/p/the-communication-cost-of-replicable-mean-estimation.html
 https://andotheror.github.io/p/when-a-second-round-helps-in-matrix-norm-estimation.html
-https://andotheror.github.io/p/nonadaptive-list-replicability-for-coin-bias-estimation.html
 https://andotheror.github.io/p/the-privacy-cost-of-rare-observations-in-distributed-mean-estimation.html
 https://andotheror.github.io/p/the-sample-complexity-of-learning-from-label-proportions-and-a-sharp-threshold-at-twice-the-vc-dimension.html
 https://andotheror.github.io/p/optimal-replicable-mean-testing-under-a-covariance-bound.html
