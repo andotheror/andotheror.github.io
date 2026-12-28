@@ -27,9 +27,10 @@ https://andotheror.github.io/p/the-sharp-price-of-a-switch-budget-in-adversarial
 https://andotheror.github.io/p/what-early-stopping-saves-when-few-coordinates-change.html
 https://andotheror.github.io/p/when-is-choosing-easier-than-estimating-sharp-rates-for-distorted-risk.html
 https://andotheror.github.io/p/from-one-median-to-a-quantile-curve-with-noisy-arm-pulls.html
-https://andotheror.github.io/p/how-much-budget-information-does-discovery-need.html
-https://andotheror.github.io/p/endless-private-samples-at-the-price-of-testing.html
 https://andotheror.github.io/p/private-best-arm-report-size.html
+https://andotheror.github.io/p/how-much-budget-information-does-discovery-need.html
+https://andotheror.github.io/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.html
+https://andotheror.github.io/p/endless-private-samples-at-the-price-of-testing.html
 https://andotheror.github.io/p/bandit-optimization-with-a-budget-of-full-observations.html
 https://andotheror.github.io/p/locally-private-vector-quantization.html
 https://andotheror.github.io/p/local-regret-smooth-linear-bandits.html
@@ -95,8 +96,8 @@ https://andotheror.github.io/p/private-best-arm-transportation-bound.html
 https://andotheror.github.io/p/the-price-of-independence-in-private-sampling.html
 https://andotheror.github.io/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html
 https://andotheror.github.io/p/spectral-gaussian-data-selection.html
-https://andotheror.github.io/p/the-exact-privacy-cost-of-adaptive-queries-to-a-secret-model.html
 https://andotheror.github.io/p/gaussian-data-dependent-query-estimation.html
+https://andotheror.github.io/p/the-exact-privacy-cost-of-adaptive-queries-to-a-secret-model.html
 https://andotheror.github.io/p/same-seed-same-sample-replicable-sampling-is-cheaper-than-learning.html
 https://andotheror.github.io/p/label-complexity-rare-gaussian-halfspaces.html
 https://andotheror.github.io/p/smoothness-buys-private-samples.html

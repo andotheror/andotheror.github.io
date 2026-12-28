@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SGD Tracks a Drifting Regression Within a Factor 4/e of Optimal</title>
+<meta name="citation_title" content="SGD Tracks a Drifting Regression Within a Factor 4/e of Optimal">
+<meta name="citation_publication_date" content="2026/12/27">
+<meta name="citation_online_date" content="2026/12/27">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.html">
+<meta name="description" content="How much accuracy does stochastic gradient descent lose when it has to follow a drifting linear model?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25706336">
+<link rel="canonical" href="https://andotheror.github.io/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.html">
+<meta name="DC.title" content="SGD Tracks a Drifting Regression Within a Factor 4/e of Optimal">
+<meta name="DC.date" content="2026-12-27">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SGD Tracks a Drifting Regression Within a Factor 4/e of Optimal">
+<meta property="og:url" content="https://andotheror.github.io/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.html">
+<meta property="og:description" content="How much accuracy does stochastic gradient descent lose when it has to follow a drifting linear model?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25706336">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "SGD Tracks a Drifting Regression Within a Factor 4/e of Optimal", "name": "SGD Tracks a Drifting Regression Within a Factor 4/e of Optimal", "abstract": "A linear model with $d$ parameters is learned online from one example per step while its true parameters drift like a random walk. The best possible learner is the Kalman filter, which stores a $d\\times d$ matrix. Stochastic gradient descent stores only $d$ numbers. How much does it lose? We find the exact answer in high dimension. Let $v$ be the drift that accumulates during $d$ examples, relative to the noise variance. The steady-state excess risk of the optimal learner converges to $\\frac{e^h}{1-h}-1$ times the noise variance, where $h=\\frac18(\\sqrt{v^2+16v}-v)$. For SGD with the best constant step size it is $\\frac12(v+\\sqrt{v^2+4v})$. The ratio of the two increases with $v$ from $1$ to $4/e\\approx1.47$. So plain SGD is almost optimal for slow drift and never loses more than 48%, compared with any algorithm of any complexity. In the minimax sense the same factor holds for all feature covariances with a given trace and a norm that is small compared with $d$, and for all uncorrelated drifts and noises with given variances. SGD does not have to know them. If the speed of the drift is unknown, a few copies of SGD with different step sizes lose at most another 4.2%. The limiting spectrum of the Kalman filter satisfies an implicit equation of Vakili and Hassibi, which contains the risk as an unknown constant. We find the constant from the condition that the discriminant of a quadratic equation has a double zero, and give a complete proof. For a known and strongly correlated feature distribution the optimal learner can gain more, a factor of about two in our simulations.", "inLanguage": "en", "datePublished": "2026-12-27", "url": "https://andotheror.github.io/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.html", "mainEntityOfPage": "https://andotheror.github.io/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.pdf", "encodingFormat": "application/pdf"}, "keywords": ["stochastic gradient descent", "concept drift", "online learning", "Kalman filter", "drifting linear regression", "adaptive filtering", "random matrix theory", "minimax risk", "tracking"], "identifier": "https://doi.org/10.5281/zenodo.25706336", "sameAs": ["https://doi.org/10.5281/zenodo.25706336", "https://github.com/andotheror/sgd-tracks-drifting-regression-near-optimal"]}</script>
+<meta name="citation_keywords" content="stochastic gradient descent;concept drift;online learning;Kalman filter;drifting linear regression;adaptive filtering;random matrix theory;minimax risk;tracking">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>SGD Tracks a Drifting Regression Within a Factor 4/e of Optimal</h1>
+<p class="meta">December 27, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">A linear model with $d$ parameters is learned online from one example per step while its true parameters drift like a random walk. The best possible learner is the Kalman filter, which stores a $d\times d$ matrix. Stochastic gradient descent stores only $d$ numbers. How much does it lose? We find the exact answer in high dimension. Let $v$ be the drift that accumulates during $d$ examples, relative to the noise variance. The steady-state excess risk of the optimal learner converges to $\frac{e^h}{1-h}-1$ times the noise variance, where $h=\frac18(\sqrt{v^2+16v}-v)$. For SGD with the best constant step size it is $\frac12(v+\sqrt{v^2+4v})$. The ratio of the two increases with $v$ from $1$ to $4/e\approx1.47$. So plain SGD is almost optimal for slow drift and never loses more than 48%, compared with any algorithm of any complexity. In the minimax sense the same factor holds for all feature covariances with a given trace and a norm that is small compared with $d$, and for all uncorrelated drifts and noises with given variances. SGD does not have to know them. If the speed of the drift is unknown, a few copies of SGD with different step sizes lose at most another 4.2%. The limiting spectrum of the Kalman filter satisfies an implicit equation of Vakili and Hassibi, which contains the risk as an unknown constant. We find the constant from the condition that the discriminant of a quadratic equation has a double zero, and give a complete proof. For a known and strongly correlated feature distribution the optimal learner can gain more, a factor of about two in our simulations.</p>
+
+<p class="kw">Keywords: stochastic gradient descent, concept drift, online learning, Kalman filter, drifting linear regression, adaptive filtering, random matrix theory, minimax risk, tracking</p>
+<p class="meta"><a href="https://andotheror.github.io/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25706336">doi:10.5281/zenodo.25706336</a> &middot; <a href="https://github.com/andotheror/sgd-tracks-drifting-regression-near-optimal">GitHub repository</a></p>
+</body></html>
