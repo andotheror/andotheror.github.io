@@ -4,13 +4,13 @@
 <meta name="citation_title" content="How Many Extra Proposals Does a Batch Sampler Need?">
 <meta name="citation_publication_date" content="2026/12/27">
 <meta name="citation_online_date" content="2026/12/27">
-<meta name="citation_pdf_url" content="https://andotheror.github.io/p/how-many-extra-proposals-does-a-batch-sampler-need.pdf">
-<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/how-many-extra-proposals-does-a-batch-sampler-need.html">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.html">
 <meta name="description" content="How accurately can a sampler approximate independent target draws when it must return distinct entries from a finite proposal pool?">
 <meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
 <meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
 <meta name="citation_doi" content="10.5281/zenodo.25699100">
-<link rel="canonical" href="https://andotheror.github.io/p/how-many-extra-proposals-does-a-batch-sampler-need.html">
+<link rel="canonical" href="https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.html">
 <meta name="DC.title" content="How Many Extra Proposals Does a Batch Sampler Need?">
 <meta name="DC.date" content="2026-12-27">
 <meta name="DC.type" content="Text">
@@ -18,10 +18,10 @@
 <meta name="DC.language" content="en">
 <meta property="og:type" content="article">
 <meta property="og:title" content="How Many Extra Proposals Does a Batch Sampler Need?">
-<meta property="og:url" content="https://andotheror.github.io/p/how-many-extra-proposals-does-a-batch-sampler-need.html">
+<meta property="og:url" content="https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.html">
 <meta property="og:description" content="How accurately can a sampler approximate independent target draws when it must return distinct entries from a finite proposal pool?">
 <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25699100">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "How Many Extra Proposals Does a Batch Sampler Need?", "name": "How Many Extra Proposals Does a Batch Sampler Need?", "abstract": "How accurately can a sampler approximate independent target draws when it must return distinct entries from a finite proposal pool? We analyze priority sampling when the importance weights are known only up to a common factor. For k outputs, r extra proposals and centered pth moment at most D of the likelihood ratio, the worst-case joint total variation error for 1 \u003c p ≤ 2 has order min{1, (kD)^(1/p), k^p D/r^(p−1)} when r is positive. For p above two and r at least p−1, fluctuations in rare counts create an intermediate regime. The analysis also identifies a sharp small-error constant and an exact binomial formula under a bounded likelihood ratio.", "inLanguage": "en", "datePublished": "2026-12-27", "url": "https://andotheror.github.io/p/how-many-extra-proposals-does-a-batch-sampler-need.html", "mainEntityOfPage": "https://andotheror.github.io/p/how-many-extra-proposals-does-a-batch-sampler-need.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/how-many-extra-proposals-does-a-batch-sampler-need.pdf", "encodingFormat": "application/pdf"}, "keywords": ["priority sampling", "importance sampling", "approximate rejection sampling", "total variation", "batch sampling"], "identifier": "https://doi.org/10.5281/zenodo.25699100", "sameAs": ["https://doi.org/10.5281/zenodo.25699100", "https://github.com/andotheror/batch-priority-sampling"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "How Many Extra Proposals Does a Batch Sampler Need?", "name": "How Many Extra Proposals Does a Batch Sampler Need?", "abstract": "How accurately can a sampler approximate independent target draws when it must return distinct entries from a finite proposal pool? We analyze priority sampling when the importance weights are known only up to a common factor. For k outputs, r extra proposals and centered pth moment at most D of the likelihood ratio, the worst-case joint total variation error for 1 \u003c p ≤ 2 has order min{1, (kD)^(1/p), k^p D/r^(p−1)} when r is positive. For p above two and r at least p−1, fluctuations in rare counts create an intermediate regime. The analysis also identifies a sharp small-error constant and an exact binomial formula under a bounded likelihood ratio.", "inLanguage": "en", "datePublished": "2026-12-27", "url": "https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.html", "mainEntityOfPage": "https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.pdf", "encodingFormat": "application/pdf"}, "keywords": ["priority sampling", "importance sampling", "approximate rejection sampling", "total variation", "batch sampling"], "identifier": "https://doi.org/10.5281/zenodo.25699100", "sameAs": ["https://doi.org/10.5281/zenodo.25699100", "https://github.com/andotheror/batch-priority-sampling"]}</script>
 <meta name="citation_keywords" content="priority sampling;importance sampling;approximate rejection sampling;total variation;batch sampling">
 <script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
@@ -34,12 +34,12 @@ a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
 ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
 hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
 code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
-<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
 <h1>How Many Extra Proposals Does a Batch Sampler Need?</h1>
 <p class="meta">December 27, 2026</p>
 <h2>Abstract</h2>
 <p class="abs">How accurately can a sampler approximate independent target draws when it must return distinct entries from a finite proposal pool? We analyze priority sampling when the importance weights are known only up to a common factor. For k outputs, r extra proposals and centered pth moment at most D of the likelihood ratio, the worst-case joint total variation error for 1 &lt; p ≤ 2 has order min{1, (kD)^(1/p), k^p D/r^(p−1)} when r is positive. For p above two and r at least p−1, fluctuations in rare counts create an intermediate regime. The analysis also identifies a sharp small-error constant and an exact binomial formula under a bounded likelihood ratio.</p>
 
 <p class="kw">Keywords: priority sampling, importance sampling, approximate rejection sampling, total variation, batch sampling</p>
-<p class="meta"><a href="https://andotheror.github.io/p/how-many-extra-proposals-does-a-batch-sampler-need.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25699100">doi:10.5281/zenodo.25699100</a> &middot; <a href="https://github.com/andotheror/batch-priority-sampling">GitHub repository</a></p>
+<p class="meta"><a href="https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25699100">doi:10.5281/zenodo.25699100</a> &middot; <a href="https://github.com/andotheror/batch-priority-sampling">GitHub repository</a></p>
 </body></html>

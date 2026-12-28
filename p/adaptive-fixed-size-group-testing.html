@@ -4,13 +4,13 @@
 <meta name="citation_title" content="The Value of Adaptivity in Fixed-Size Group Testing with and without Noise">
 <meta name="citation_publication_date" content="2026/12/27">
 <meta name="citation_online_date" content="2026/12/27">
-<meta name="citation_pdf_url" content="https://andotheror.github.io/p/adaptive-fixed-size-group-testing.pdf">
-<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/adaptive-fixed-size-group-testing.html">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/adaptive-fixed-size-group-testing.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/adaptive-fixed-size-group-testing.html">
 <meta name="description" content="How much can a second batch of binary set queries save when every set must contain exactly k items?">
 <meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
 <meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
 <meta name="citation_doi" content="10.5281/zenodo.25686982">
-<link rel="canonical" href="https://andotheror.github.io/p/adaptive-fixed-size-group-testing.html">
+<link rel="canonical" href="https://mltheory.dev/p/adaptive-fixed-size-group-testing.html">
 <meta name="DC.title" content="The Value of Adaptivity in Fixed-Size Group Testing with and without Noise">
 <meta name="DC.date" content="2026-12-27">
 <meta name="DC.type" content="Text">
@@ -18,10 +18,10 @@
 <meta name="DC.language" content="en">
 <meta property="og:type" content="article">
 <meta property="og:title" content="The Value of Adaptivity in Fixed-Size Group Testing with and without Noise">
-<meta property="og:url" content="https://andotheror.github.io/p/adaptive-fixed-size-group-testing.html">
+<meta property="og:url" content="https://mltheory.dev/p/adaptive-fixed-size-group-testing.html">
 <meta property="og:description" content="How much can a second batch of binary set queries save when every set must contain exactly k items?">
 <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25686982">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "The Value of Adaptivity in Fixed-Size Group Testing with and without Noise", "name": "The Value of Adaptivity in Fixed-Size Group Testing with and without Noise", "abstract": "How much can a second batch of binary set queries save when every set must contain exactly k items? Each query reports whether any selected item is marked. Let u be an upper bound of at most one half on the marked fraction, assume ku ≥ 1 and put A = (1−u)⁻ᵏ. For a sufficiently large population and small additive tolerance ε ≤ 1/(128k), the one-batch query cost at constant confidence is of order A/(kε)². Two batches achieve the fully adaptive order A + (u/ε)² by finding an empty set and reusing its members as padding. The paper also determines how the number of batches affects complexity under independent response flips.", "inLanguage": "en", "datePublished": "2026-12-27", "url": "https://andotheror.github.io/p/adaptive-fixed-size-group-testing.html", "mainEntityOfPage": "https://andotheror.github.io/p/adaptive-fixed-size-group-testing.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/adaptive-fixed-size-group-testing.pdf", "encodingFormat": "application/pdf"}, "keywords": ["group testing", "fixed pool size", "adaptive queries", "noisy OR", "counting marked items"], "identifier": "https://doi.org/10.5281/zenodo.25686982", "sameAs": ["https://doi.org/10.5281/zenodo.25686982", "https://github.com/andotheror/adaptive-fixed-size-group-testing"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "The Value of Adaptivity in Fixed-Size Group Testing with and without Noise", "name": "The Value of Adaptivity in Fixed-Size Group Testing with and without Noise", "abstract": "How much can a second batch of binary set queries save when every set must contain exactly k items? Each query reports whether any selected item is marked. Let u be an upper bound of at most one half on the marked fraction, assume ku ≥ 1 and put A = (1−u)⁻ᵏ. For a sufficiently large population and small additive tolerance ε ≤ 1/(128k), the one-batch query cost at constant confidence is of order A/(kε)². Two batches achieve the fully adaptive order A + (u/ε)² by finding an empty set and reusing its members as padding. The paper also determines how the number of batches affects complexity under independent response flips.", "inLanguage": "en", "datePublished": "2026-12-27", "url": "https://mltheory.dev/p/adaptive-fixed-size-group-testing.html", "mainEntityOfPage": "https://mltheory.dev/p/adaptive-fixed-size-group-testing.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/adaptive-fixed-size-group-testing.pdf", "encodingFormat": "application/pdf"}, "keywords": ["group testing", "fixed pool size", "adaptive queries", "noisy OR", "counting marked items"], "identifier": "https://doi.org/10.5281/zenodo.25686982", "sameAs": ["https://doi.org/10.5281/zenodo.25686982", "https://github.com/andotheror/adaptive-fixed-size-group-testing"]}</script>
 <meta name="citation_keywords" content="group testing;fixed pool size;adaptive queries;noisy OR;counting marked items">
 <script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
@@ -34,12 +34,12 @@ a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
 ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
 hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
 code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
-<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
 <h1>The Value of Adaptivity in Fixed-Size Group Testing with and without Noise</h1>
 <p class="meta">December 27, 2026</p>
 <h2>Abstract</h2>
 <p class="abs">How much can a second batch of binary set queries save when every set must contain exactly k items? Each query reports whether any selected item is marked. Let u be an upper bound of at most one half on the marked fraction, assume ku ≥ 1 and put A = (1−u)⁻ᵏ. For a sufficiently large population and small additive tolerance ε ≤ 1/(128k), the one-batch query cost at constant confidence is of order A/(kε)². Two batches achieve the fully adaptive order A + (u/ε)² by finding an empty set and reusing its members as padding. The paper also determines how the number of batches affects complexity under independent response flips.</p>
 
 <p class="kw">Keywords: group testing, fixed pool size, adaptive queries, noisy OR, counting marked items</p>
-<p class="meta"><a href="https://andotheror.github.io/p/adaptive-fixed-size-group-testing.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25686982">doi:10.5281/zenodo.25686982</a> &middot; <a href="https://github.com/andotheror/adaptive-fixed-size-group-testing">GitHub repository</a></p>
+<p class="meta"><a href="https://mltheory.dev/p/adaptive-fixed-size-group-testing.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25686982">doi:10.5281/zenodo.25686982</a> &middot; <a href="https://github.com/andotheror/adaptive-fixed-size-group-testing">GitHub repository</a></p>
 </body></html>

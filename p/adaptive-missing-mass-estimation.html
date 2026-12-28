@@ -4,13 +4,13 @@
 <meta name="citation_title" content="Adaptive Missing Mass at Fixed and Random Sample Sizes">
 <meta name="citation_publication_date" content="2026/12/26">
 <meta name="citation_online_date" content="2026/12/26">
-<meta name="citation_pdf_url" content="https://andotheror.github.io/p/adaptive-missing-mass-estimation.pdf">
-<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/adaptive-missing-mass-estimation.html">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/adaptive-missing-mass-estimation.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/adaptive-missing-mass-estimation.html">
 <meta name="description" content="How accurately can we estimate the probability of unseen symbols in a region chosen after inspecting the data?">
 <meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
 <meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
 <meta name="citation_doi" content="10.5281/zenodo.25674715">
-<link rel="canonical" href="https://andotheror.github.io/p/adaptive-missing-mass-estimation.html">
+<link rel="canonical" href="https://mltheory.dev/p/adaptive-missing-mass-estimation.html">
 <meta name="DC.title" content="Adaptive Missing Mass at Fixed and Random Sample Sizes">
 <meta name="DC.date" content="2026-12-26">
 <meta name="DC.type" content="Text">
@@ -18,10 +18,10 @@
 <meta name="DC.language" content="en">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Adaptive Missing Mass at Fixed and Random Sample Sizes">
-<meta property="og:url" content="https://andotheror.github.io/p/adaptive-missing-mass-estimation.html">
+<meta property="og:url" content="https://mltheory.dev/p/adaptive-missing-mass-estimation.html">
 <meta property="og:description" content="How accurately can we estimate the probability of unseen symbols in a region chosen after inspecting the data?">
 <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25674715">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Adaptive Missing Mass at Fixed and Random Sample Sizes", "name": "Adaptive Missing Mass at Fixed and Random Sample Sizes", "abstract": "How accurately can we estimate the probability of unseen symbols in a region chosen after inspecting the data? For regions of VC dimension at most d, counting singletons inside the region and dividing by the sample size n gives worst-case mean squared error of order min(1, (d+1)/n). A matching lower bound applies even when only the selected region matters and the selection rule is known. The paper quantifies the benefit of independent holdout data and the effect of limiting mutual information. A time-uniform bound allows optional stopping with an iterated logarithm cost. On large finite alphabets, choosing the sample size uniformly in a fixed window can improve the optimal rate.", "inLanguage": "en", "datePublished": "2026-12-26", "url": "https://andotheror.github.io/p/adaptive-missing-mass-estimation.html", "mainEntityOfPage": "https://andotheror.github.io/p/adaptive-missing-mass-estimation.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/adaptive-missing-mass-estimation.pdf", "encodingFormat": "application/pdf"}, "keywords": ["missing mass", "Good-Turing estimation", "adaptive data analysis", "optional stopping", "VC dimension"], "identifier": "https://doi.org/10.5281/zenodo.25674715", "sameAs": ["https://doi.org/10.5281/zenodo.25674715", "https://github.com/andotheror/adaptive-missing-mass-estimation"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Adaptive Missing Mass at Fixed and Random Sample Sizes", "name": "Adaptive Missing Mass at Fixed and Random Sample Sizes", "abstract": "How accurately can we estimate the probability of unseen symbols in a region chosen after inspecting the data? For regions of VC dimension at most d, counting singletons inside the region and dividing by the sample size n gives worst-case mean squared error of order min(1, (d+1)/n). A matching lower bound applies even when only the selected region matters and the selection rule is known. The paper quantifies the benefit of independent holdout data and the effect of limiting mutual information. A time-uniform bound allows optional stopping with an iterated logarithm cost. On large finite alphabets, choosing the sample size uniformly in a fixed window can improve the optimal rate.", "inLanguage": "en", "datePublished": "2026-12-26", "url": "https://mltheory.dev/p/adaptive-missing-mass-estimation.html", "mainEntityOfPage": "https://mltheory.dev/p/adaptive-missing-mass-estimation.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/adaptive-missing-mass-estimation.pdf", "encodingFormat": "application/pdf"}, "keywords": ["missing mass", "Good-Turing estimation", "adaptive data analysis", "optional stopping", "VC dimension"], "identifier": "https://doi.org/10.5281/zenodo.25674715", "sameAs": ["https://doi.org/10.5281/zenodo.25674715", "https://github.com/andotheror/adaptive-missing-mass-estimation"]}</script>
 <meta name="citation_keywords" content="missing mass;Good-Turing estimation;adaptive data analysis;optional stopping;VC dimension">
 <script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
@@ -34,12 +34,12 @@ a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
 ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
 hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
 code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
-<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
 <h1>Adaptive Missing Mass at Fixed and Random Sample Sizes</h1>
 <p class="meta">December 26, 2026</p>
 <h2>Abstract</h2>
 <p class="abs">How accurately can we estimate the probability of unseen symbols in a region chosen after inspecting the data? For regions of VC dimension at most d, counting singletons inside the region and dividing by the sample size n gives worst-case mean squared error of order min(1, (d+1)/n). A matching lower bound applies even when only the selected region matters and the selection rule is known. The paper quantifies the benefit of independent holdout data and the effect of limiting mutual information. A time-uniform bound allows optional stopping with an iterated logarithm cost. On large finite alphabets, choosing the sample size uniformly in a fixed window can improve the optimal rate.</p>
 
 <p class="kw">Keywords: missing mass, Good-Turing estimation, adaptive data analysis, optional stopping, VC dimension</p>
-<p class="meta"><a href="https://andotheror.github.io/p/adaptive-missing-mass-estimation.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25674715">doi:10.5281/zenodo.25674715</a> &middot; <a href="https://github.com/andotheror/adaptive-missing-mass-estimation">GitHub repository</a></p>
+<p class="meta"><a href="https://mltheory.dev/p/adaptive-missing-mass-estimation.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25674715">doi:10.5281/zenodo.25674715</a> &middot; <a href="https://github.com/andotheror/adaptive-missing-mass-estimation">GitHub repository</a></p>
 </body></html>
