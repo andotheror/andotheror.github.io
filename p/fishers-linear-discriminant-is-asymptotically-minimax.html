@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fisher&#x27;s Linear Discriminant Is Asymptotically Minimax</title>
+<meta name="citation_title" content="Fisher&#x27;s Linear Discriminant Is Asymptotically Minimax">
+<meta name="citation_publication_date" content="2026/12/27">
+<meta name="citation_online_date" content="2026/12/27">
+<meta name="citation_pdf_url" content="https://andotheror.github.io/p/fishers-linear-discriminant-is-asymptotically-minimax.pdf">
+<meta name="citation_abstract_html_url" content="https://andotheror.github.io/p/fishers-linear-discriminant-is-asymptotically-minimax.html">
+<meta name="description" content="Can any classification rule beat Fisher&#x27;s linear discriminant if the covariance matrix is completely unknown?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25705186">
+<link rel="canonical" href="https://andotheror.github.io/p/fishers-linear-discriminant-is-asymptotically-minimax.html">
+<meta name="DC.title" content="Fisher&#x27;s Linear Discriminant Is Asymptotically Minimax">
+<meta name="DC.date" content="2026-12-27">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Fisher&#x27;s Linear Discriminant Is Asymptotically Minimax">
+<meta property="og:url" content="https://andotheror.github.io/p/fishers-linear-discriminant-is-asymptotically-minimax.html">
+<meta property="og:description" content="Can any classification rule beat Fisher&#x27;s linear discriminant if the covariance matrix is completely unknown?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25705186">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Fisher's Linear Discriminant Is Asymptotically Minimax", "name": "Fisher's Linear Discriminant Is Asymptotically Minimax", "abstract": "Two normal populations with the same unknown covariance matrix are to be separated from $n$ labeled points in dimension $d$. Fisher's linear discriminant inverts the sample covariance matrix and loses much of its accuracy if $d$ is a constant fraction of $n$. Is there a better rule? We show that the answer is no if nothing is known about the covariance matrix. If $d/n\\to\\gamma\u003c1$ and the Mahalanobis distance is bounded below, the smallest worst-case error of any classification rule has the same limit as the error of Fisher's rule. For $d\\ge n$ the smallest worst-case error tends to the one of a coin toss. If the covariance matrix can be learned from a larger number $N$ of points, the limit is $\\Phi\\bigl(-r^2\\sqrt{1-d/N}/\\sqrt{r^2+d/n}\\bigr)$, where $r$ is half the Mahalanobis distance. So the lack of knowledge of the covariance multiplies the argument of $\\Phi$ by exactly $\\sqrt{1-d/N}$. Optimality among rules that are invariant under linear maps is classical, but this group is too large for the usual argument that removes the restriction. We use a triangular structure of the covariance matrix with widely separated scales, and find the least favorable distribution of the signal over the features in closed form. For this prior the exact likelihood ratio is a multiple of Fisher's score up to a vanishing error. In simulations the two rules agree in 96 to 99 percent of all cases.", "inLanguage": "en", "datePublished": "2026-12-27", "url": "https://andotheror.github.io/p/fishers-linear-discriminant-is-asymptotically-minimax.html", "mainEntityOfPage": "https://andotheror.github.io/p/fishers-linear-discriminant-is-asymptotically-minimax.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://andotheror.github.io/p/fishers-linear-discriminant-is-asymptotically-minimax.pdf", "encodingFormat": "application/pdf"}, "keywords": ["linear discriminant analysis", "Fisher's linear discriminant", "minimax classification", "unknown covariance", "high-dimensional statistics", "Mahalanobis distance", "random matrix theory", "least favorable prior"], "identifier": "https://doi.org/10.5281/zenodo.25705186", "sameAs": ["https://doi.org/10.5281/zenodo.25705186", "https://github.com/andotheror/fisher-linear-discriminant-asymptotically-minimax"]}</script>
+<meta name="citation_keywords" content="linear discriminant analysis;Fisher&#x27;s linear discriminant;minimax classification;unknown covariance;high-dimensional statistics;Mahalanobis distance;random matrix theory;least favorable prior">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://andotheror.github.io/">&larr; All papers</a></p>
+<h1>Fisher&#x27;s Linear Discriminant Is Asymptotically Minimax</h1>
+<p class="meta">December 27, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Two normal populations with the same unknown covariance matrix are to be separated from $n$ labeled points in dimension $d$. Fisher&#x27;s linear discriminant inverts the sample covariance matrix and loses much of its accuracy if $d$ is a constant fraction of $n$. Is there a better rule? We show that the answer is no if nothing is known about the covariance matrix. If $d/n\to\gamma&lt;1$ and the Mahalanobis distance is bounded below, the smallest worst-case error of any classification rule has the same limit as the error of Fisher&#x27;s rule. For $d\ge n$ the smallest worst-case error tends to the one of a coin toss. If the covariance matrix can be learned from a larger number $N$ of points, the limit is $\Phi\bigl(-r^2\sqrt{1-d/N}/\sqrt{r^2+d/n}\bigr)$, where $r$ is half the Mahalanobis distance. So the lack of knowledge of the covariance multiplies the argument of $\Phi$ by exactly $\sqrt{1-d/N}$. Optimality among rules that are invariant under linear maps is classical, but this group is too large for the usual argument that removes the restriction. We use a triangular structure of the covariance matrix with widely separated scales, and find the least favorable distribution of the signal over the features in closed form. For this prior the exact likelihood ratio is a multiple of Fisher&#x27;s score up to a vanishing error. In simulations the two rules agree in 96 to 99 percent of all cases.</p>
+
+<p class="kw">Keywords: linear discriminant analysis, Fisher&#x27;s linear discriminant, minimax classification, unknown covariance, high-dimensional statistics, Mahalanobis distance, random matrix theory, least favorable prior</p>
+<p class="meta"><a href="https://andotheror.github.io/p/fishers-linear-discriminant-is-asymptotically-minimax.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25705186">doi:10.5281/zenodo.25705186</a> &middot; <a href="https://github.com/andotheror/fisher-linear-discriminant-asymptotically-minimax">GitHub repository</a></p>
+</body></html>
