@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Choose the Labels Instead of Learning the Weights: Balanced Evaluation with Many Proxies</title>
+<meta name="citation_title" content="Choose the Labels Instead of Learning the Weights: Balanced Evaluation with Many Proxies">
+<meta name="citation_publication_date" content="2026/12/28">
+<meta name="citation_online_date" content="2026/12/28">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/balanced-evaluation-with-many-proxies.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/balanced-evaluation-with-many-proxies.html">
+<meta name="description" content="Which items should be labeled to evaluate a model when many cheap proxies, such as LLM judges, are known for every item?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25735931">
+<link rel="canonical" href="https://mltheory.dev/p/balanced-evaluation-with-many-proxies.html">
+<meta name="DC.title" content="Choose the Labels Instead of Learning the Weights: Balanced Evaluation with Many Proxies">
+<meta name="DC.date" content="2026-12-28">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Choose the Labels Instead of Learning the Weights: Balanced Evaluation with Many Proxies">
+<meta property="og:url" content="https://mltheory.dev/p/balanced-evaluation-with-many-proxies.html">
+<meta property="og:description" content="Which items should be labeled to evaluate a model when many cheap proxies, such as LLM judges, are known for every item?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25735931">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Choose the Labels Instead of Learning the Weights: Balanced Evaluation with Many Proxies", "name": "Choose the Labels Instead of Learning the Weights: Balanced Evaluation with Many Proxies", "abstract": "The accuracy of a model is estimated from a few expensive labels, and many cheap proxies are known for every item, such as the scores of automatic judges or the results of earlier models. If the labeled items are drawn at random, the weights of the proxies have to be learned from the same few labels, and this has a price that does not vanish when the number of proxies $d$ is proportional to the number of labels $n$. We show that the price is due to the random draw. If the items are chosen such that the proxies of the labeled items have the same average as those of the pool, the plain average of the labels needs no weights at all. For Gaussian proxies we prove a lower bound for every rule that chooses $n$ of $N$ items, also adaptively from the labels seen so far, and the bound for the price decreases like $(n/N)^{2n/d}$. We compute the exact limit for a simple rule that takes one item from each of $n$ small groups. A randomized rule that gives every item the same chance is exactly unbiased for each pool and each set of labels, and we bound its price by $\\frac{d}{2n}$ times the explained variance. With as many proxies as labels that explain 80% of the variance, the optimal estimator for random items has 0.51 times the error of the plain average, and a balanced choice of one in four items reaches 0.28. For the accuracy of coding agents on SWE-bench Verified the plain average of 50 balanced tasks has 0.40 times the squared error of 50 random tasks, compared with 0.48 for ridge regression on random tasks.", "inLanguage": "en", "datePublished": "2026-12-28", "url": "https://mltheory.dev/p/balanced-evaluation-with-many-proxies.html", "mainEntityOfPage": "https://mltheory.dev/p/balanced-evaluation-with-many-proxies.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/balanced-evaluation-with-many-proxies.pdf", "encodingFormat": "application/pdf"}, "keywords": ["model evaluation", "prediction-powered inference", "balanced sampling", "label-efficient evaluation", "Gram-Schmidt walk", "discrepancy", "experimental design", "LLM judges", "benchmark subsampling", "SWE-bench"], "identifier": "https://doi.org/10.5281/zenodo.25735931", "sameAs": ["https://doi.org/10.5281/zenodo.25735931", "https://github.com/andotheror/balanced-label-selection-many-proxies"]}</script>
+<meta name="citation_keywords" content="model evaluation;prediction-powered inference;balanced sampling;label-efficient evaluation;Gram-Schmidt walk;discrepancy;experimental design;LLM judges;benchmark subsampling;SWE-bench">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Choose the Labels Instead of Learning the Weights: Balanced Evaluation with Many Proxies</h1>
+<p class="meta">December 28, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">The accuracy of a model is estimated from a few expensive labels, and many cheap proxies are known for every item, such as the scores of automatic judges or the results of earlier models. If the labeled items are drawn at random, the weights of the proxies have to be learned from the same few labels, and this has a price that does not vanish when the number of proxies $d$ is proportional to the number of labels $n$. We show that the price is due to the random draw. If the items are chosen such that the proxies of the labeled items have the same average as those of the pool, the plain average of the labels needs no weights at all. For Gaussian proxies we prove a lower bound for every rule that chooses $n$ of $N$ items, also adaptively from the labels seen so far, and the bound for the price decreases like $(n/N)^{2n/d}$. We compute the exact limit for a simple rule that takes one item from each of $n$ small groups. A randomized rule that gives every item the same chance is exactly unbiased for each pool and each set of labels, and we bound its price by $\frac{d}{2n}$ times the explained variance. With as many proxies as labels that explain 80% of the variance, the optimal estimator for random items has 0.51 times the error of the plain average, and a balanced choice of one in four items reaches 0.28. For the accuracy of coding agents on SWE-bench Verified the plain average of 50 balanced tasks has 0.40 times the squared error of 50 random tasks, compared with 0.48 for ridge regression on random tasks.</p>
+
+<p class="kw">Keywords: model evaluation, prediction-powered inference, balanced sampling, label-efficient evaluation, Gram-Schmidt walk, discrepancy, experimental design, LLM judges, benchmark subsampling, SWE-bench</p>
+<p class="meta"><a href="https://mltheory.dev/p/balanced-evaluation-with-many-proxies.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25735931">doi:10.5281/zenodo.25735931</a> &middot; <a href="https://github.com/andotheror/balanced-label-selection-many-proxies">GitHub repository</a></p>
+</body></html>

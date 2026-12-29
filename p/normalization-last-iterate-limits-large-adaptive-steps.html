@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Normalization and Last-Iterate Limits of Large Adaptive Steps</title>
+<meta name="citation_title" content="Normalization and Last-Iterate Limits of Large Adaptive Steps">
+<meta name="citation_publication_date" content="2026/08/11">
+<meta name="citation_online_date" content="2026/08/11">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html">
+<meta name="description" content="Does gradient descent with very large, risk-adaptive steps classify separable data after 1/γ² steps?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25735927">
+<link rel="canonical" href="https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html">
+<meta name="DC.title" content="Normalization and Last-Iterate Limits of Large Adaptive Steps">
+<meta name="DC.date" content="2026-08-11">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Normalization and Last-Iterate Limits of Large Adaptive Steps">
+<meta property="og:url" content="https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html">
+<meta property="og:description" content="Does gradient descent with very large, risk-adaptive steps classify separable data after 1/γ² steps?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25735927">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Normalization and Last-Iterate Limits of Large Adaptive Steps", "name": "Normalization and Last-Iterate Limits of Large Adaptive Steps", "abstract": "Gradient descent with steps that are scaled by the current risk was recently claimed to classify separable data with margin $\\gamma$ after $1/\\gamma^2$ steps, for logistic and exponential loss and for every base step size $\\eta$, with a risk of the averaged iterate that is exponentially small in $\\eta$. We show that this is false for logistic loss and determine what is true. The proof needs convexity of the inverse loss of the mean loss. We show that the exponential loss is the only loss with this property. For logistic loss the claim fails by a factor that grows with the number $n$ of examples. There are data in the plane for which, for large $\\eta$, all iterates and all averages before step $0.26(n-1)/\\gamma$ misclassify an example and have a risk of order $\\eta$. Conversely, after at most $2n(1+4(1+\\log n)/\\eta)/\\gamma^2$ steps some iterate classifies all examples. The factor $n$ is caused by the normalization. If the weights are normalized to sum to one after a shift by the smallest margin, the average has exponentially small logistic risk after $O(1/\\gamma^2)$ steps for all $\\eta\\ge\\log(2n)$. For exponential loss the claim for the average is true, and we give a better exponent. But averaging cannot be omitted. For three examples in dimension three the last iterate has an exponentially large risk at step $1/\\gamma^2$, while the average has an exponentially small one.", "inLanguage": "en", "datePublished": "2026-08-11", "url": "https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html", "mainEntityOfPage": "https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf", "encodingFormat": "application/pdf"}, "keywords": ["logistic regression", "gradient descent", "large step sizes", "adaptive step sizes", "separable data", "margin", "perceptron", "last-iterate convergence", "implicit bias", "edge of stability"], "identifier": "https://doi.org/10.5281/zenodo.25735927", "sameAs": ["https://doi.org/10.5281/zenodo.25735927", "https://github.com/andotheror/normalization-last-iterate-adaptive-steps"]}</script>
+<meta name="citation_keywords" content="logistic regression;gradient descent;large step sizes;adaptive step sizes;separable data;margin;perceptron;last-iterate convergence;implicit bias;edge of stability">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Normalization and Last-Iterate Limits of Large Adaptive Steps</h1>
+<p class="meta">August 11, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Gradient descent with steps that are scaled by the current risk was recently claimed to classify separable data with margin $\gamma$ after $1/\gamma^2$ steps, for logistic and exponential loss and for every base step size $\eta$, with a risk of the averaged iterate that is exponentially small in $\eta$. We show that this is false for logistic loss and determine what is true. The proof needs convexity of the inverse loss of the mean loss. We show that the exponential loss is the only loss with this property. For logistic loss the claim fails by a factor that grows with the number $n$ of examples. There are data in the plane for which, for large $\eta$, all iterates and all averages before step $0.26(n-1)/\gamma$ misclassify an example and have a risk of order $\eta$. Conversely, after at most $2n(1+4(1+\log n)/\eta)/\gamma^2$ steps some iterate classifies all examples. The factor $n$ is caused by the normalization. If the weights are normalized to sum to one after a shift by the smallest margin, the average has exponentially small logistic risk after $O(1/\gamma^2)$ steps for all $\eta\ge\log(2n)$. For exponential loss the claim for the average is true, and we give a better exponent. But averaging cannot be omitted. For three examples in dimension three the last iterate has an exponentially large risk at step $1/\gamma^2$, while the average has an exponentially small one.</p>
+
+<p class="kw">Keywords: logistic regression, gradient descent, large step sizes, adaptive step sizes, separable data, margin, perceptron, last-iterate convergence, implicit bias, edge of stability</p>
+<p class="meta"><a href="https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25735927">doi:10.5281/zenodo.25735927</a> &middot; <a href="https://github.com/andotheror/normalization-last-iterate-adaptive-steps">GitHub repository</a></p>
+</body></html>
