@@ -27,6 +27,7 @@ https://mltheory.dev/p/removing-the-leading-bias-of-random-reshuffling.html
 https://mltheory.dev/p/bandit-regret-littlestone-dimension-two.html
 https://mltheory.dev/p/hundred-negatives-cannot-see-top-ten-sampled-ranking-metrics.html
 https://mltheory.dev/p/three-sample-label-shift.html
+https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.html
 https://mltheory.dev/p/active-learning-repeated-labels.html
 https://mltheory.dev/p/adaptive-apple-tasting.html
 https://mltheory.dev/p/optimal-early-termination-vector-search-stored-norm-query-order.html
@@ -272,6 +273,7 @@ https://mltheory.dev/p/removing-the-leading-bias-of-random-reshuffling.pdf
 https://mltheory.dev/p/bandit-regret-littlestone-dimension-two.pdf
 https://mltheory.dev/p/hundred-negatives-cannot-see-top-ten-sampled-ranking-metrics.pdf
 https://mltheory.dev/p/three-sample-label-shift.pdf
+https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.pdf
 https://mltheory.dev/p/active-learning-repeated-labels.pdf
 https://mltheory.dev/p/adaptive-apple-tasting.pdf
 https://mltheory.dev/p/optimal-early-termination-vector-search-stored-norm-query-order.pdf

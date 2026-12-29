@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coin Flips Matter in Games, and Averaging Replaces Them</title>
+<meta name="citation_title" content="Coin Flips Matter in Games, and Averaging Replaces Them">
+<meta name="citation_publication_date" content="2026/12/29">
+<meta name="citation_online_date" content="2026/12/29">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.html">
+<meta name="description" content="Is random communication essential for federated minimax optimization with local steps?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25770025">
+<link rel="canonical" href="https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.html">
+<meta name="DC.title" content="Coin Flips Matter in Games, and Averaging Replaces Them">
+<meta name="DC.date" content="2026-12-29">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Coin Flips Matter in Games, and Averaging Replaces Them">
+<meta property="og:url" content="https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.html">
+<meta property="og:description" content="Is random communication essential for federated minimax optimization with local steps?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25770025">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Coin Flips Matter in Games, and Averaging Replaces Them", "name": "Coin Flips Matter in Games, and Averaging Replaces Them", "abstract": "Federated methods save communication by many local steps between two rounds. ProxSkip and its variants decide with a coin after each local step whether to communicate. For minimization the coin is not essential, since a fixed number of local steps with the same control variates needs the same order of rounds. We show that this is different for minimax problems and other monotone games. For strongly monotone and Lipschitz operators with the condition number $\\kappa$, random skipping needs $O(\\kappa\\log\\frac1\\varepsilon)$ rounds, which is known to be optimal. We prove that with a fixed number of local steps between the rounds the same method needs $\\Omega(\\kappa^{4/3})$ rounds, for every number of local steps and every step size, already for quadratic games with at most three clients. The fixed schedule can even diverge exponentially, although each local step is a contraction and random skipping with the same mean number of steps converges. The reason is a resonance between the rotation of the local dynamics and the periodic update of the control variates, and for bilinear games we compute the growth rate of a round in closed form. We also show how to remove the coin. If each client sends a weighted average of its local iterates with truncated geometric weights in place of the last iterate, then the deterministic method needs $O(\\kappa\\log\\frac1\\varepsilon)$ rounds for all strongly monotone and Lipschitz operators. The proof is an application of Jensen's inequality to the analysis of random skipping, and it extends to stochastic operators. In computations for condition numbers up to $10^6$ the averaged method needs fewer rounds than random skipping, and the best fixed schedule needs up to $11$ times more.", "inLanguage": "en", "datePublished": "2026-12-29", "url": "https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.html", "mainEntityOfPage": "https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.pdf", "encodingFormat": "application/pdf"}, "keywords": ["federated learning", "minimax optimization", "variational inequalities", "ProxSkip", "SCAFFOLD", "local steps", "communication complexity", "saddle point problems", "lower bounds", "derandomization"], "identifier": "https://doi.org/10.5281/zenodo.25770025", "sameAs": ["https://doi.org/10.5281/zenodo.25770025", "https://github.com/andotheror/coin-flips-matter-in-games-federated-minimax"]}</script>
+<meta name="citation_keywords" content="federated learning;minimax optimization;variational inequalities;ProxSkip;SCAFFOLD;local steps;communication complexity;saddle point problems;lower bounds;derandomization">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Coin Flips Matter in Games, and Averaging Replaces Them</h1>
+<p class="meta">December 29, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Federated methods save communication by many local steps between two rounds. ProxSkip and its variants decide with a coin after each local step whether to communicate. For minimization the coin is not essential, since a fixed number of local steps with the same control variates needs the same order of rounds. We show that this is different for minimax problems and other monotone games. For strongly monotone and Lipschitz operators with the condition number $\kappa$, random skipping needs $O(\kappa\log\frac1\varepsilon)$ rounds, which is known to be optimal. We prove that with a fixed number of local steps between the rounds the same method needs $\Omega(\kappa^{4/3})$ rounds, for every number of local steps and every step size, already for quadratic games with at most three clients. The fixed schedule can even diverge exponentially, although each local step is a contraction and random skipping with the same mean number of steps converges. The reason is a resonance between the rotation of the local dynamics and the periodic update of the control variates, and for bilinear games we compute the growth rate of a round in closed form. We also show how to remove the coin. If each client sends a weighted average of its local iterates with truncated geometric weights in place of the last iterate, then the deterministic method needs $O(\kappa\log\frac1\varepsilon)$ rounds for all strongly monotone and Lipschitz operators. The proof is an application of Jensen&#x27;s inequality to the analysis of random skipping, and it extends to stochastic operators. In computations for condition numbers up to $10^6$ the averaged method needs fewer rounds than random skipping, and the best fixed schedule needs up to $11$ times more.</p>
+
+<p class="kw">Keywords: federated learning, minimax optimization, variational inequalities, ProxSkip, SCAFFOLD, local steps, communication complexity, saddle point problems, lower bounds, derandomization</p>
+<p class="meta"><a href="https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25770025">doi:10.5281/zenodo.25770025</a> &middot; <a href="https://github.com/andotheror/coin-flips-matter-in-games-federated-minimax">GitHub repository</a></p>
+</body></html>
