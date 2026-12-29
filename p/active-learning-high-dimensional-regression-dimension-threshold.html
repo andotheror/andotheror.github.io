@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Many Predictions Can Active Learning Improve? A Dimension Threshold for Choosing Labels in Regression</title>
+<meta name="citation_title" content="How Many Predictions Can Active Learning Improve? A Dimension Threshold for Choosing Labels in Regression">
+<meta name="citation_publication_date" content="2026/12/28">
+<meta name="citation_online_date" content="2026/12/28">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-threshold.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-threshold.html">
+<meta name="description" content="When can active learning beat random labels in high-dimensional regression?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25735066">
+<link rel="canonical" href="https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-threshold.html">
+<meta name="DC.title" content="How Many Predictions Can Active Learning Improve? A Dimension Threshold for Choosing Labels in Regression">
+<meta name="DC.date" content="2026-12-28">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How Many Predictions Can Active Learning Improve? A Dimension Threshold for Choosing Labels in Regression">
+<meta property="og:url" content="https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-threshold.html">
+<meta property="og:description" content="When can active learning beat random labels in high-dimensional regression?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25735066">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "How Many Predictions Can Active Learning Improve? A Dimension Threshold for Choosing Labels in Regression", "name": "How Many Predictions Can Active Learning Improve? A Dimension Threshold for Choosing Labels in Regression", "abstract": "Active learning chooses which $n$ of $N$ items to label. In high dimension it often fails to beat random labels, and the reasons are debated. For Bayesian linear regression with Gaussian features and $n$ proportional to the number $d$ of features, we determine when there is something to gain. The answer depends on how the error is spread over the directions of the feature space. Some rule improves on random labels by a constant factor if and only if a fixed part of the error comes from the $O(\\log(N/n))$ directions with the largest weights. The impossibility holds for every rule, also for one that chooses each item after seeing all previous labels, and it comes with an explicit bound for finite $n$, $N$ and $d$. For the usual prediction error all directions count, and no rule helps unless the pool is exponentially large. If the predictions that matter lie in a space of dimension $k$, the simple rule that labels the items with the largest component in this space has a constant gain for $k=O(\\log(N/n))$, and for larger $k$ with $k^{3/2}=o(n)$ a gain of the order $\\sqrt{\\log(N/n)/k}$, which is the best possible. For other likelihoods such as logistic regression, a second bound shows that adaptive rules gain at most a constant factor if $k$ exceeds $\\log(N/n)$. In three regression problems with measured labels, selection for the whole model is worse than random labels in eight of nine cases. Selection for one given item reduces the error of its prediction in all cases, to between 0.07 and 0.84 times the error with random labels.", "inLanguage": "en", "datePublished": "2026-12-28", "url": "https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-threshold.html", "mainEntityOfPage": "https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-threshold.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-threshold.pdf", "encodingFormat": "application/pdf"}, "keywords": ["active learning", "optimal experimental design", "high-dimensional regression", "ridge regression", "transductive active learning", "data selection", "lower bounds", "random matrix theory"], "identifier": "https://doi.org/10.5281/zenodo.25735066", "sameAs": ["https://doi.org/10.5281/zenodo.25735066", "https://github.com/andotheror/active-learning-dimension-threshold"]}</script>
+<meta name="citation_keywords" content="active learning;optimal experimental design;high-dimensional regression;ridge regression;transductive active learning;data selection;lower bounds;random matrix theory">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>How Many Predictions Can Active Learning Improve? A Dimension Threshold for Choosing Labels in Regression</h1>
+<p class="meta">December 28, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Active learning chooses which $n$ of $N$ items to label. In high dimension it often fails to beat random labels, and the reasons are debated. For Bayesian linear regression with Gaussian features and $n$ proportional to the number $d$ of features, we determine when there is something to gain. The answer depends on how the error is spread over the directions of the feature space. Some rule improves on random labels by a constant factor if and only if a fixed part of the error comes from the $O(\log(N/n))$ directions with the largest weights. The impossibility holds for every rule, also for one that chooses each item after seeing all previous labels, and it comes with an explicit bound for finite $n$, $N$ and $d$. For the usual prediction error all directions count, and no rule helps unless the pool is exponentially large. If the predictions that matter lie in a space of dimension $k$, the simple rule that labels the items with the largest component in this space has a constant gain for $k=O(\log(N/n))$, and for larger $k$ with $k^{3/2}=o(n)$ a gain of the order $\sqrt{\log(N/n)/k}$, which is the best possible. For other likelihoods such as logistic regression, a second bound shows that adaptive rules gain at most a constant factor if $k$ exceeds $\log(N/n)$. In three regression problems with measured labels, selection for the whole model is worse than random labels in eight of nine cases. Selection for one given item reduces the error of its prediction in all cases, to between 0.07 and 0.84 times the error with random labels.</p>
+
+<p class="kw">Keywords: active learning, optimal experimental design, high-dimensional regression, ridge regression, transductive active learning, data selection, lower bounds, random matrix theory</p>
+<p class="meta"><a href="https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-threshold.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25735066">doi:10.5281/zenodo.25735066</a> &middot; <a href="https://github.com/andotheror/active-learning-dimension-threshold">GitHub repository</a></p>
+</body></html>

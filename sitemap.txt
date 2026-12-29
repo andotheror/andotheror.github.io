@@ -24,7 +24,9 @@ https://mltheory.dev/p/the-variance-cost-of-exact-calibration-across-coverage-le
 https://mltheory.dev/p/how-many-alternatives-make-uniformity-testing-hard.html
 https://mltheory.dev/p/how-many-times-must-we-rerun-a-data-analyst.html
 https://mltheory.dev/p/the-value-of-side-information-in-estimating-unseen-features.html
+https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.html
 https://mltheory.dev/p/how-far-can-a-markov-trajectory-predict-new-species.html
+https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-threshold.html
 https://mltheory.dev/p/the-price-of-oracle-depth-in-online-learning-from-linear-to-strongly-convex-losses.html
 https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.html
 https://mltheory.dev/p/adaptive-bandit-baseline-safety.html
@@ -218,7 +220,9 @@ https://mltheory.dev/p/the-variance-cost-of-exact-calibration-across-coverage-le
 https://mltheory.dev/p/how-many-alternatives-make-uniformity-testing-hard.pdf
 https://mltheory.dev/p/how-many-times-must-we-rerun-a-data-analyst.pdf
 https://mltheory.dev/p/the-value-of-side-information-in-estimating-unseen-features.pdf
+https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.pdf
 https://mltheory.dev/p/how-far-can-a-markov-trajectory-predict-new-species.pdf
+https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-threshold.pdf
 https://mltheory.dev/p/the-price-of-oracle-depth-in-online-learning-from-linear-to-strongly-convex-losses.pdf
 https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.pdf
 https://mltheory.dev/p/adaptive-bandit-baseline-safety.pdf
