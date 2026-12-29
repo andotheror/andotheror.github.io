@@ -29,6 +29,7 @@ https://mltheory.dev/p/a-collision-staircase-for-replicable-sampling-from-smooth
 https://mltheory.dev/p/sharing-weights-instead-of-data-transfer-learning.html
 https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.html
 https://mltheory.dev/p/adapting-to-the-fraction-of-optimal-arms-with-a-reward-target.html
+https://mltheory.dev/p/exponential-forgetting-near-optimal-high-dimensional-regression.html
 https://mltheory.dev/p/the-price-of-monitoring-a-quadratic-functional.html
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html
 https://mltheory.dev/p/sharp-generalization-bounds-for-stable-learners-at-a-fixed-distribution.html
@@ -78,6 +79,7 @@ https://mltheory.dev/p/testing-closeness-and-reversibility-of-rapidly-mixing-mar
 https://mltheory.dev/p/markov-context-sample-complexity.html
 https://mltheory.dev/p/fast-swap-agnostic-regression.html
 https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.html
+https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.html
 https://mltheory.dev/p/rank-audit-best-of-n.html
 https://mltheory.dev/p/realized-multiclass-u-calibration-uniform-regret-and-a-three-label-separation.html
 https://mltheory.dev/p/the-price-of-rounds-for-estimating-rare-coin-mixtures.html
@@ -102,7 +104,6 @@ https://mltheory.dev/p/one-bit-or-many-the-price-of-fixing-a-reporting-channel-i
 https://mltheory.dev/p/the-price-of-rolling-coverage-in-online-conformal-prediction.html
 https://mltheory.dev/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.html
 https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.html
-https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.html
 https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.html
 https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.html
 https://mltheory.dev/p/the-calibration-cost-of-finding-all-outliers-with-false-discovery-control.html
@@ -160,8 +161,8 @@ https://mltheory.dev/p/the-cost-of-revealing-the-seed-in-replicable-gaussian-est
 https://mltheory.dev/p/regression-data-selection-with-limited-weight-range.html
 https://mltheory.dev/p/private-online-logistic-regression-by-perturbing-the-cumulative-loss.html
 https://mltheory.dev/p/pass-k-with-an-imperfect-grader-the-quadratic-cost-of-false-positives.html
-https://mltheory.dev/p/when-the-reference-is-hidden-sharp-regret-for-divergence-smoothed-online-learning.html
 https://mltheory.dev/p/the-product-empirical-measure-is-universally-minimax-for-uniform-estimation.html
+https://mltheory.dev/p/when-the-reference-is-hidden-sharp-regret-for-divergence-smoothed-online-learning.html
 https://mltheory.dev/p/when-to-stop-eliminating-in-replicable-bandits.html
 https://mltheory.dev/p/pure-relative-structured-matrix-learning-with-square-root-matvecs.html
 https://mltheory.dev/p/estimating-optimal-values-from-power-balls-to-the-cube.html
@@ -235,6 +236,7 @@ https://mltheory.dev/p/a-collision-staircase-for-replicable-sampling-from-smooth
 https://mltheory.dev/p/sharing-weights-instead-of-data-transfer-learning.pdf
 https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.pdf
 https://mltheory.dev/p/adapting-to-the-fraction-of-optimal-arms-with-a-reward-target.pdf
+https://mltheory.dev/p/exponential-forgetting-near-optimal-high-dimensional-regression.pdf
 https://mltheory.dev/p/the-price-of-monitoring-a-quadratic-functional.pdf
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf
 https://mltheory.dev/p/sharp-generalization-bounds-for-stable-learners-at-a-fixed-distribution.pdf
@@ -284,6 +286,7 @@ https://mltheory.dev/p/testing-closeness-and-reversibility-of-rapidly-mixing-mar
 https://mltheory.dev/p/markov-context-sample-complexity.pdf
 https://mltheory.dev/p/fast-swap-agnostic-regression.pdf
 https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.pdf
+https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.pdf
 https://mltheory.dev/p/rank-audit-best-of-n.pdf
 https://mltheory.dev/p/realized-multiclass-u-calibration-uniform-regret-and-a-three-label-separation.pdf
 https://mltheory.dev/p/the-price-of-rounds-for-estimating-rare-coin-mixtures.pdf
@@ -308,7 +311,6 @@ https://mltheory.dev/p/one-bit-or-many-the-price-of-fixing-a-reporting-channel-i
 https://mltheory.dev/p/the-price-of-rolling-coverage-in-online-conformal-prediction.pdf
 https://mltheory.dev/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.pdf
 https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.pdf
-https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.pdf
 https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.pdf
 https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.pdf
 https://mltheory.dev/p/the-calibration-cost-of-finding-all-outliers-with-false-discovery-control.pdf
@@ -366,8 +368,8 @@ https://mltheory.dev/p/the-cost-of-revealing-the-seed-in-replicable-gaussian-est
 https://mltheory.dev/p/regression-data-selection-with-limited-weight-range.pdf
 https://mltheory.dev/p/private-online-logistic-regression-by-perturbing-the-cumulative-loss.pdf
 https://mltheory.dev/p/pass-k-with-an-imperfect-grader-the-quadratic-cost-of-false-positives.pdf
-https://mltheory.dev/p/when-the-reference-is-hidden-sharp-regret-for-divergence-smoothed-online-learning.pdf
 https://mltheory.dev/p/the-product-empirical-measure-is-universally-minimax-for-uniform-estimation.pdf
+https://mltheory.dev/p/when-the-reference-is-hidden-sharp-regret-for-divergence-smoothed-online-learning.pdf
 https://mltheory.dev/p/when-to-stop-eliminating-in-replicable-bandits.pdf
 https://mltheory.dev/p/pure-relative-structured-matrix-learning-with-square-root-matvecs.pdf
 https://mltheory.dev/p/estimating-optimal-values-from-power-balls-to-the-cube.pdf
