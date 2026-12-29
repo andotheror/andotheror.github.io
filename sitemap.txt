@@ -4,6 +4,7 @@ https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-ind
 https://mltheory.dev/p/bandits-hidden-feedback-graphs.html
 https://mltheory.dev/p/critical-smooth-online-learning.html
 https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.html
+https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.html
 https://mltheory.dev/p/optimal-randomized-scheduling-with-a-predicted-order.html
 https://mltheory.dev/p/reporting-order-uniformity-testing.html
 https://mltheory.dev/p/adaptive-bandit-baseline-safety.html
@@ -22,15 +23,15 @@ https://mltheory.dev/p/the-price-of-speed-in-best-arm-identification-with-graph-
 https://mltheory.dev/p/vc-one-contextual-bandits.html
 https://mltheory.dev/p/where-to-clip-importance-weights-minimax-threshold.html
 https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.html
-https://mltheory.dev/p/small-loss-contextual-search.html
+https://mltheory.dev/p/sharp-interval-regret.html
 https://mltheory.dev/p/optimal-replicable-mean-testing-under-a-covariance-bound.html
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html
 https://mltheory.dev/p/when-the-reference-is-hidden-sharp-regret-for-divergence-smoothed-online-learning.html
 https://mltheory.dev/p/dimension-free-exponential-bounds-for-leave-one-out-evaluation-of-local-rules.html
-https://mltheory.dev/p/sharp-interval-regret.html
 https://mltheory.dev/p/sharp-cross-validation-risk-for-empirical-risk-minimization.html
 https://mltheory.dev/p/the-value-of-early-feedback-under-random-delays.html
 https://mltheory.dev/p/one-bit-bilateral-trade.html
+https://mltheory.dev/p/small-loss-contextual-search.html
 https://mltheory.dev/p/public-seed-private-learning.html
 https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.html
 https://mltheory.dev/p/pricing-corruption-tails.html
@@ -127,7 +128,6 @@ https://mltheory.dev/p/sample-amplification-birthday-scale.html
 https://mltheory.dev/p/effective-rank-does-not-control-replicable-covariance-estimation.html
 https://mltheory.dev/p/estimating-the-optimal-value-over-products-of-euclidean-balls.html
 https://mltheory.dev/p/the-optimal-allocation-of-error-in-replicable-linear-decisions.html
-https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.html
 https://mltheory.dev/p/sharp-rates-for-replicable-distribution-estimation.html
 https://mltheory.dev/p/the-price-of-covering-only-the-optimal-policy-in-offline-learning.html
 https://mltheory.dev/p/nonadaptive-list-replicability-for-coin-bias-estimation.html
@@ -139,6 +139,7 @@ https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.html
 https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.html
 https://mltheory.dev/p/the-calibration-cost-of-finding-all-outliers-with-false-discovery-control.html
 https://mltheory.dev/p/the-price-of-choosing-which-nash-equilibrium-to-certify.html
+https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.html
 https://mltheory.dev/p/stopping-early-halves-the-cost-of-uniformity-testing.html
 https://mltheory.dev/p/what-does-best-of-n-data-hide-learning-the-original-distribution-from-selected-samples.html
 https://mltheory.dev/p/what-does-peeking-save-the-exact-value-of-sequential-testing-in-high-dimension.html
@@ -237,6 +238,7 @@ https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-ind
 https://mltheory.dev/p/bandits-hidden-feedback-graphs.pdf
 https://mltheory.dev/p/critical-smooth-online-learning.pdf
 https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.pdf
+https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.pdf
 https://mltheory.dev/p/optimal-randomized-scheduling-with-a-predicted-order.pdf
 https://mltheory.dev/p/reporting-order-uniformity-testing.pdf
 https://mltheory.dev/p/adaptive-bandit-baseline-safety.pdf
@@ -255,15 +257,15 @@ https://mltheory.dev/p/the-price-of-speed-in-best-arm-identification-with-graph-
 https://mltheory.dev/p/vc-one-contextual-bandits.pdf
 https://mltheory.dev/p/where-to-clip-importance-weights-minimax-threshold.pdf
 https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.pdf
-https://mltheory.dev/p/small-loss-contextual-search.pdf
+https://mltheory.dev/p/sharp-interval-regret.pdf
 https://mltheory.dev/p/optimal-replicable-mean-testing-under-a-covariance-bound.pdf
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf
 https://mltheory.dev/p/when-the-reference-is-hidden-sharp-regret-for-divergence-smoothed-online-learning.pdf
 https://mltheory.dev/p/dimension-free-exponential-bounds-for-leave-one-out-evaluation-of-local-rules.pdf
-https://mltheory.dev/p/sharp-interval-regret.pdf
 https://mltheory.dev/p/sharp-cross-validation-risk-for-empirical-risk-minimization.pdf
 https://mltheory.dev/p/the-value-of-early-feedback-under-random-delays.pdf
 https://mltheory.dev/p/one-bit-bilateral-trade.pdf
+https://mltheory.dev/p/small-loss-contextual-search.pdf
 https://mltheory.dev/p/public-seed-private-learning.pdf
 https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.pdf
 https://mltheory.dev/p/pricing-corruption-tails.pdf
@@ -360,7 +362,6 @@ https://mltheory.dev/p/sample-amplification-birthday-scale.pdf
 https://mltheory.dev/p/effective-rank-does-not-control-replicable-covariance-estimation.pdf
 https://mltheory.dev/p/estimating-the-optimal-value-over-products-of-euclidean-balls.pdf
 https://mltheory.dev/p/the-optimal-allocation-of-error-in-replicable-linear-decisions.pdf
-https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.pdf
 https://mltheory.dev/p/sharp-rates-for-replicable-distribution-estimation.pdf
 https://mltheory.dev/p/the-price-of-covering-only-the-optimal-policy-in-offline-learning.pdf
 https://mltheory.dev/p/nonadaptive-list-replicability-for-coin-bias-estimation.pdf
@@ -372,6 +373,7 @@ https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.pdf
 https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.pdf
 https://mltheory.dev/p/the-calibration-cost-of-finding-all-outliers-with-false-discovery-control.pdf
 https://mltheory.dev/p/the-price-of-choosing-which-nash-equilibrium-to-certify.pdf
+https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.pdf
 https://mltheory.dev/p/stopping-early-halves-the-cost-of-uniformity-testing.pdf
 https://mltheory.dev/p/what-does-best-of-n-data-hide-learning-the-original-distribution-from-selected-samples.pdf
 https://mltheory.dev/p/what-does-peeking-save-the-exact-value-of-sequential-testing-in-high-dimension.pdf

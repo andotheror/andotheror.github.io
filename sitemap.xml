@@ -6,6 +6,7 @@
   <url><loc>https://mltheory.dev/p/bandits-hidden-feedback-graphs.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/critical-smooth-online-learning.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-randomized-scheduling-with-a-predicted-order.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/reporting-order-uniformity-testing.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/adaptive-bandit-baseline-safety.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -24,15 +25,15 @@
   <url><loc>https://mltheory.dev/p/vc-one-contextual-bandits.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/where-to-clip-importance-weights-minimax-threshold.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mltheory.dev/p/small-loss-contextual-search.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mltheory.dev/p/sharp-interval-regret.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-replicable-mean-testing-under-a-covariance-bound.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/when-the-reference-is-hidden-sharp-regret-for-divergence-smoothed-online-learning.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/dimension-free-exponential-bounds-for-leave-one-out-evaluation-of-local-rules.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://mltheory.dev/p/sharp-interval-regret.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-cross-validation-risk-for-empirical-risk-minimization.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-value-of-early-feedback-under-random-delays.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/one-bit-bilateral-trade.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mltheory.dev/p/small-loss-contextual-search.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/public-seed-private-learning.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/pricing-corruption-tails.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -129,7 +130,6 @@
   <url><loc>https://mltheory.dev/p/effective-rank-does-not-control-replicable-covariance-estimation.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/estimating-the-optimal-value-over-products-of-euclidean-balls.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-optimal-allocation-of-error-in-replicable-linear-decisions.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-rates-for-replicable-distribution-estimation.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-covering-only-the-optimal-policy-in-offline-learning.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/nonadaptive-list-replicability-for-coin-bias-estimation.html</loc><lastmod>2026-12-27</lastmod></url>
@@ -141,6 +141,7 @@
   <url><loc>https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-calibration-cost-of-finding-all-outliers-with-false-discovery-control.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-choosing-which-nash-equilibrium-to-certify.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/stopping-early-halves-the-cost-of-uniformity-testing.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/what-does-best-of-n-data-hide-learning-the-original-distribution-from-selected-samples.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/what-does-peeking-save-the-exact-value-of-sequential-testing-in-high-dimension.html</loc><lastmod>2026-12-27</lastmod></url>
@@ -239,6 +240,7 @@
   <url><loc>https://mltheory.dev/p/bandits-hidden-feedback-graphs.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/critical-smooth-online-learning.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.pdf</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-randomized-scheduling-with-a-predicted-order.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/reporting-order-uniformity-testing.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/adaptive-bandit-baseline-safety.pdf</loc><lastmod>2026-12-29</lastmod></url>
@@ -257,15 +259,15 @@
   <url><loc>https://mltheory.dev/p/vc-one-contextual-bandits.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/where-to-clip-importance-weights-minimax-threshold.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.pdf</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mltheory.dev/p/small-loss-contextual-search.pdf</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mltheory.dev/p/sharp-interval-regret.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-replicable-mean-testing-under-a-covariance-bound.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/when-the-reference-is-hidden-sharp-regret-for-divergence-smoothed-online-learning.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/dimension-free-exponential-bounds-for-leave-one-out-evaluation-of-local-rules.pdf</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://mltheory.dev/p/sharp-interval-regret.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-cross-validation-risk-for-empirical-risk-minimization.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-value-of-early-feedback-under-random-delays.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/one-bit-bilateral-trade.pdf</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mltheory.dev/p/small-loss-contextual-search.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/public-seed-private-learning.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/pricing-corruption-tails.pdf</loc><lastmod>2026-12-28</lastmod></url>
@@ -362,7 +364,6 @@
   <url><loc>https://mltheory.dev/p/effective-rank-does-not-control-replicable-covariance-estimation.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/estimating-the-optimal-value-over-products-of-euclidean-balls.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-optimal-allocation-of-error-in-replicable-linear-decisions.pdf</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-rates-for-replicable-distribution-estimation.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-covering-only-the-optimal-policy-in-offline-learning.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/nonadaptive-list-replicability-for-coin-bias-estimation.pdf</loc><lastmod>2026-12-27</lastmod></url>
@@ -374,6 +375,7 @@
   <url><loc>https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-calibration-cost-of-finding-all-outliers-with-false-discovery-control.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-choosing-which-nash-equilibrium-to-certify.pdf</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/stopping-early-halves-the-cost-of-uniformity-testing.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/what-does-best-of-n-data-hide-learning-the-original-distribution-from-selected-samples.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/what-does-peeking-save-the-exact-value-of-sequential-testing-in-high-dimension.pdf</loc><lastmod>2026-12-27</lastmod></url>
