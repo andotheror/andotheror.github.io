@@ -18,6 +18,7 @@ https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.html
 https://mltheory.dev/p/the-price-of-an-unknown-design-in-bounded-linear-regression.html
 https://mltheory.dev/p/how-many-labels-do-many-proxies-save-the-sharp-value-of-predictions-in-mean-estimation.html
 https://mltheory.dev/p/balanced-evaluation-with-many-proxies.html
+https://mltheory.dev/p/how-many-labels-does-recalibration-need.html
 https://mltheory.dev/p/markov-missing-mass-at-the-relaxation-time-scale.html
 https://mltheory.dev/p/the-price-of-folds-in-training-conditional-coverage-for-cv-plus.html
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html
@@ -25,6 +26,7 @@ https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-thr
 https://mltheory.dev/p/markov-missing-mass-sharp-concentration-and-high-confidence-estimation.html
 https://mltheory.dev/p/the-price-of-speed-in-best-arm-identification-with-graph-feedback.html
 https://mltheory.dev/p/a-collision-staircase-for-replicable-sampling-from-smooth-densities.html
+https://mltheory.dev/p/sharing-weights-instead-of-data-transfer-learning.html
 https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.html
 https://mltheory.dev/p/adapting-to-the-fraction-of-optimal-arms-with-a-reward-target.html
 https://mltheory.dev/p/the-price-of-monitoring-a-quadratic-functional.html
@@ -134,9 +136,9 @@ https://mltheory.dev/p/same-seed-same-sample-replicable-sampling-is-cheaper-than
 https://mltheory.dev/p/label-complexity-rare-gaussian-halfspaces.html
 https://mltheory.dev/p/smoothness-buys-private-samples.html
 https://mltheory.dev/p/the-privacy-cost-of-one-sample-from-a-smooth-density.html
-https://mltheory.dev/p/noisy-expected-improvement-forgets-objective.html
 https://mltheory.dev/p/adaptive-missing-mass-estimation.html
 https://mltheory.dev/p/noisy-action-feedback-randomness-regret.html
+https://mltheory.dev/p/noisy-expected-improvement-forgets-objective.html
 https://mltheory.dev/p/anytime-risk-sparse-regression.html
 https://mltheory.dev/p/private-synthetic-records-from-users-with-many-records.html
 https://mltheory.dev/p/sample-amplification-needs-dependence.html
@@ -222,6 +224,7 @@ https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.pdf
 https://mltheory.dev/p/the-price-of-an-unknown-design-in-bounded-linear-regression.pdf
 https://mltheory.dev/p/how-many-labels-do-many-proxies-save-the-sharp-value-of-predictions-in-mean-estimation.pdf
 https://mltheory.dev/p/balanced-evaluation-with-many-proxies.pdf
+https://mltheory.dev/p/how-many-labels-does-recalibration-need.pdf
 https://mltheory.dev/p/markov-missing-mass-at-the-relaxation-time-scale.pdf
 https://mltheory.dev/p/the-price-of-folds-in-training-conditional-coverage-for-cv-plus.pdf
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf
@@ -229,6 +232,7 @@ https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-thr
 https://mltheory.dev/p/markov-missing-mass-sharp-concentration-and-high-confidence-estimation.pdf
 https://mltheory.dev/p/the-price-of-speed-in-best-arm-identification-with-graph-feedback.pdf
 https://mltheory.dev/p/a-collision-staircase-for-replicable-sampling-from-smooth-densities.pdf
+https://mltheory.dev/p/sharing-weights-instead-of-data-transfer-learning.pdf
 https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.pdf
 https://mltheory.dev/p/adapting-to-the-fraction-of-optimal-arms-with-a-reward-target.pdf
 https://mltheory.dev/p/the-price-of-monitoring-a-quadratic-functional.pdf
@@ -338,9 +342,9 @@ https://mltheory.dev/p/same-seed-same-sample-replicable-sampling-is-cheaper-than
 https://mltheory.dev/p/label-complexity-rare-gaussian-halfspaces.pdf
 https://mltheory.dev/p/smoothness-buys-private-samples.pdf
 https://mltheory.dev/p/the-privacy-cost-of-one-sample-from-a-smooth-density.pdf
-https://mltheory.dev/p/noisy-expected-improvement-forgets-objective.pdf
 https://mltheory.dev/p/adaptive-missing-mass-estimation.pdf
 https://mltheory.dev/p/noisy-action-feedback-randomness-regret.pdf
+https://mltheory.dev/p/noisy-expected-improvement-forgets-objective.pdf
 https://mltheory.dev/p/anytime-risk-sparse-regression.pdf
 https://mltheory.dev/p/private-synthetic-records-from-users-with-many-records.pdf
 https://mltheory.dev/p/sample-amplification-needs-dependence.pdf

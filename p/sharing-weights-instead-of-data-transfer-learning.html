@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sharing Weights Instead of Data Costs Less Than One Label per Parameter in Linear Regression</title>
+<meta name="citation_title" content="Sharing Weights Instead of Data Costs Less Than One Label per Parameter in Linear Regression">
+<meta name="citation_publication_date" content="2026/12/28">
+<meta name="citation_online_date" content="2026/12/28">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/sharing-weights-instead-of-data-transfer-learning.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/sharing-weights-instead-of-data-transfer-learning.html">
+<meta name="description" content="What is lost when a source model is shared as weights but its training data are not?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25737294">
+<link rel="canonical" href="https://mltheory.dev/p/sharing-weights-instead-of-data-transfer-learning.html">
+<meta name="DC.title" content="Sharing Weights Instead of Data Costs Less Than One Label per Parameter in Linear Regression">
+<meta name="DC.date" content="2026-12-28">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Sharing Weights Instead of Data Costs Less Than One Label per Parameter in Linear Regression">
+<meta property="og:url" content="https://mltheory.dev/p/sharing-weights-instead-of-data-transfer-learning.html">
+<meta property="og:description" content="What is lost when a source model is shared as weights but its training data are not?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25737294">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Sharing Weights Instead of Data Costs Less Than One Label per Parameter in Linear Regression", "name": "Sharing Weights Instead of Data Costs Less Than One Label per Parameter in Linear Regression", "abstract": "A model is often passed on as a vector of weights, while the data it was trained on stay behind. We ask what is lost. In linear regression with $d$ parameters we compare the exact limits of the best target risk for a learner that receives the weights of a source model and for a learner that receives all $n$ source examples. Let $v$ be the excess risk of the source model in units of the noise variance. The first risk is at most $1+v/4$ times the second, for all sample sizes, signal strengths and amounts of random shift between the parameters of the tasks, and this factor is attained. In labels the price is always less than $d$. With fewer than $d$ additional target labels the weights are as good as the data, however large the shift is. The weights are optimal among all vectors that rotate with the data, and the learner does not need to know the quality of the source model or the size of the shift. If the inputs of source and target have different covariance matrices $\\Sigma$ and $\\Sigma'$, the price is at most $d\\max\\{1,\\frac1d\\operatorname{tr}\\Sigma\\Sigma'^{-1}\\}$. A chain of tasks that passes on only weights pays less than $d$ labels per handoff, and in total at most $d$ times the logarithm of the improvement of the risk. Elastic weight consolidation with its default strength trusts the source weights too much. In our model without shift its penalty should be multiplied by $1-\\frac dn$. Unequal leverages increase the price by a factor that we determine. Simulations agree with the theory, and regression data show where it is accurate and where weights are a much worse substitute for data than in our model.", "inLanguage": "en", "datePublished": "2026-12-28", "url": "https://mltheory.dev/p/sharing-weights-instead-of-data-transfer-learning.html", "mainEntityOfPage": "https://mltheory.dev/p/sharing-weights-instead-of-data-transfer-learning.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/sharing-weights-instead-of-data-transfer-learning.pdf", "encodingFormat": "application/pdf"}, "keywords": ["transfer learning", "fine-tuning", "continual learning", "catastrophic forgetting", "elastic weight consolidation", "linear regression", "high-dimensional statistics", "covariate shift", "foundation models"], "identifier": "https://doi.org/10.5281/zenodo.25737294", "sameAs": ["https://doi.org/10.5281/zenodo.25737294", "https://github.com/andotheror/sharing-weights-instead-of-data"]}</script>
+<meta name="citation_keywords" content="transfer learning;fine-tuning;continual learning;catastrophic forgetting;elastic weight consolidation;linear regression;high-dimensional statistics;covariate shift;foundation models">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Sharing Weights Instead of Data Costs Less Than One Label per Parameter in Linear Regression</h1>
+<p class="meta">December 28, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">A model is often passed on as a vector of weights, while the data it was trained on stay behind. We ask what is lost. In linear regression with $d$ parameters we compare the exact limits of the best target risk for a learner that receives the weights of a source model and for a learner that receives all $n$ source examples. Let $v$ be the excess risk of the source model in units of the noise variance. The first risk is at most $1+v/4$ times the second, for all sample sizes, signal strengths and amounts of random shift between the parameters of the tasks, and this factor is attained. In labels the price is always less than $d$. With fewer than $d$ additional target labels the weights are as good as the data, however large the shift is. The weights are optimal among all vectors that rotate with the data, and the learner does not need to know the quality of the source model or the size of the shift. If the inputs of source and target have different covariance matrices $\Sigma$ and $\Sigma&#x27;$, the price is at most $d\max\{1,\frac1d\operatorname{tr}\Sigma\Sigma&#x27;^{-1}\}$. A chain of tasks that passes on only weights pays less than $d$ labels per handoff, and in total at most $d$ times the logarithm of the improvement of the risk. Elastic weight consolidation with its default strength trusts the source weights too much. In our model without shift its penalty should be multiplied by $1-\frac dn$. Unequal leverages increase the price by a factor that we determine. Simulations agree with the theory, and regression data show where it is accurate and where weights are a much worse substitute for data than in our model.</p>
+
+<p class="kw">Keywords: transfer learning, fine-tuning, continual learning, catastrophic forgetting, elastic weight consolidation, linear regression, high-dimensional statistics, covariate shift, foundation models</p>
+<p class="meta"><a href="https://mltheory.dev/p/sharing-weights-instead-of-data-transfer-learning.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25737294">doi:10.5281/zenodo.25737294</a> &middot; <a href="https://github.com/andotheror/sharing-weights-instead-of-data">GitHub repository</a></p>
+</body></html>
