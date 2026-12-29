@@ -11,6 +11,7 @@ https://mltheory.dev/p/the-minimax-value-of-a-calendar-of-observation-prices.htm
 https://mltheory.dev/p/the-minimax-price-of-expert-advice-with-costly-observations.html
 https://mltheory.dev/p/label-efficient-alternating-regret.html
 https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.html
+https://mltheory.dev/p/how-many-labels-do-many-proxies-save-the-sharp-value-of-predictions-in-mean-estimation.html
 https://mltheory.dev/p/markov-missing-mass-at-the-relaxation-time-scale.html
 https://mltheory.dev/p/the-price-of-folds-in-training-conditional-coverage-for-cv-plus.html
 https://mltheory.dev/p/markov-missing-mass-sharp-concentration-and-high-confidence-estimation.html
@@ -82,7 +83,6 @@ https://mltheory.dev/p/the-optimal-allocation-of-error-in-replicable-linear-deci
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.html
 https://mltheory.dev/p/sharp-rates-for-replicable-distribution-estimation.html
 https://mltheory.dev/p/the-price-of-covering-only-the-optimal-policy-in-offline-learning.html
-https://mltheory.dev/p/how-many-labels-do-many-proxies-save-the-sharp-value-of-predictions-in-mean-estimation.html
 https://mltheory.dev/p/nonadaptive-list-replicability-for-coin-bias-estimation.html
 https://mltheory.dev/p/one-bit-or-many-the-price-of-fixing-a-reporting-channel-in-locally-private-contextual-bandits.html
 https://mltheory.dev/p/the-price-of-rolling-coverage-in-online-conformal-prediction.html
@@ -205,6 +205,7 @@ https://mltheory.dev/p/the-minimax-value-of-a-calendar-of-observation-prices.pdf
 https://mltheory.dev/p/the-minimax-price-of-expert-advice-with-costly-observations.pdf
 https://mltheory.dev/p/label-efficient-alternating-regret.pdf
 https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.pdf
+https://mltheory.dev/p/how-many-labels-do-many-proxies-save-the-sharp-value-of-predictions-in-mean-estimation.pdf
 https://mltheory.dev/p/markov-missing-mass-at-the-relaxation-time-scale.pdf
 https://mltheory.dev/p/the-price-of-folds-in-training-conditional-coverage-for-cv-plus.pdf
 https://mltheory.dev/p/markov-missing-mass-sharp-concentration-and-high-confidence-estimation.pdf
@@ -276,7 +277,6 @@ https://mltheory.dev/p/the-optimal-allocation-of-error-in-replicable-linear-deci
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.pdf
 https://mltheory.dev/p/sharp-rates-for-replicable-distribution-estimation.pdf
 https://mltheory.dev/p/the-price-of-covering-only-the-optimal-policy-in-offline-learning.pdf
-https://mltheory.dev/p/how-many-labels-do-many-proxies-save-the-sharp-value-of-predictions-in-mean-estimation.pdf
 https://mltheory.dev/p/nonadaptive-list-replicability-for-coin-bias-estimation.pdf
 https://mltheory.dev/p/one-bit-or-many-the-price-of-fixing-a-reporting-channel-in-locally-private-contextual-bandits.pdf
 https://mltheory.dev/p/the-price-of-rolling-coverage-in-online-conformal-prediction.pdf
