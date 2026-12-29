@@ -5,8 +5,10 @@ https://mltheory.dev/p/bandits-hidden-feedback-graphs.html
 https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.html
 https://mltheory.dev/p/adaptive-bandit-baseline-safety.html
 https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.html
+https://mltheory.dev/p/hundred-negatives-cannot-see-top-ten-sampled-ranking-metrics.html
 https://mltheory.dev/p/active-learning-repeated-labels.html
 https://mltheory.dev/p/adaptive-apple-tasting.html
+https://mltheory.dev/p/optimal-early-termination-vector-search-stored-norm-query-order.html
 https://mltheory.dev/p/vc-one-contextual-bandits.html
 https://mltheory.dev/p/where-to-clip-importance-weights-minimax-threshold.html
 https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.html
@@ -230,8 +232,10 @@ https://mltheory.dev/p/bandits-hidden-feedback-graphs.pdf
 https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.pdf
 https://mltheory.dev/p/adaptive-bandit-baseline-safety.pdf
 https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.pdf
+https://mltheory.dev/p/hundred-negatives-cannot-see-top-ten-sampled-ranking-metrics.pdf
 https://mltheory.dev/p/active-learning-repeated-labels.pdf
 https://mltheory.dev/p/adaptive-apple-tasting.pdf
+https://mltheory.dev/p/optimal-early-termination-vector-search-stored-norm-query-order.pdf
 https://mltheory.dev/p/vc-one-contextual-bandits.pdf
 https://mltheory.dev/p/where-to-clip-importance-weights-minimax-threshold.pdf
 https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.pdf

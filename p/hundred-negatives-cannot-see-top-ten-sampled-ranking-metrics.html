@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Hundred Negatives Cannot See the Top Ten: Sharp Limits of Sampled Ranking Metrics</title>
+<meta name="citation_title" content="A Hundred Negatives Cannot See the Top Ten: Sharp Limits of Sampled Ranking Metrics">
+<meta name="citation_publication_date" content="2026/12/29">
+<meta name="citation_online_date" content="2026/12/29">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/hundred-negatives-cannot-see-top-ten-sampled-ranking-metrics.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/hundred-negatives-cannot-see-top-ten-sampled-ranking-metrics.html">
+<meta name="description" content="Can ranking metrics of a recommender system be recovered from ranks among 100 random negatives?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25753338">
+<link rel="canonical" href="https://mltheory.dev/p/hundred-negatives-cannot-see-top-ten-sampled-ranking-metrics.html">
+<meta name="DC.title" content="A Hundred Negatives Cannot See the Top Ten: Sharp Limits of Sampled Ranking Metrics">
+<meta name="DC.date" content="2026-12-29">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A Hundred Negatives Cannot See the Top Ten: Sharp Limits of Sampled Ranking Metrics">
+<meta property="og:url" content="https://mltheory.dev/p/hundred-negatives-cannot-see-top-ten-sampled-ranking-metrics.html">
+<meta property="og:description" content="Can ranking metrics of a recommender system be recovered from ranks among 100 random negatives?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25753338">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "A Hundred Negatives Cannot See the Top Ten: Sharp Limits of Sampled Ranking Metrics", "name": "A Hundred Negatives Cannot See the Top Ten: Sharp Limits of Sampled Ranking Metrics", "abstract": "Recommenders and other ranking systems are often evaluated by ranking each relevant item among about $m=100$ random negatives, and not among all $N$ items. We determine how well any correction of the sampled ranks can recover the metrics of the full ranking. For $n$ users and rank-biased precision, a smooth version of recall at the top $k$ ranks, the best possible worst-case error is $n^{-\\min\\{mk/N,1/2\\}}$ for small $\\frac mN$, up to a factor of $\\log n$. For $m=100$, $k=10$ and $N=40000$ the exponent is $\\frac1{40}$, so additional users hardly help. We prove this for all mixtures of geometric discounts, which include the reciprocal rank and the discounted cumulative gain. For Recall@$k$ with a fixed cutoff more users do not solve the problem. The worst-case error stays above a constant unless $m$ is of order $\\frac N{\\log n}$ or $\\frac{N\\log n}k$. With exactly $100$ negatives the unavoidable error for infinitely many users is at least $0.45$ for Recall@10 and $0.18$ for the mean reciprocal rank (MRR), if $N=41000$. The limit comes from the fixed number of negatives. If we draw negatives for each user only until the first one outranks the relevant item, the same smooth metrics have unbiased estimators with an error of at most $\\frac1{2\\sqrt n}$. The MRR is the expected position of this first loss divided by $N+1$, and the cost is the fraction MRR of a full evaluation. On a data set with $41000$ items, the ranks of the best of five recommenders among $100$ negatives are compatible with every Recall@10 between $0$ and $0.42$, and the true value is $0.13$. At equal cost, stopping has $1.8$ to $5$ times smaller errors for smooth metrics than the best earlier method, which remains competitive or better for metrics with a cutoff.", "inLanguage": "en", "datePublished": "2026-12-29", "url": "https://mltheory.dev/p/hundred-negatives-cannot-see-top-ten-sampled-ranking-metrics.html", "mainEntityOfPage": "https://mltheory.dev/p/hundred-negatives-cannot-see-top-ten-sampled-ranking-metrics.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/hundred-negatives-cannot-see-top-ten-sampled-ranking-metrics.pdf", "encodingFormat": "application/pdf"}, "keywords": ["recommender systems evaluation", "sampled metrics", "negative sampling", "ranking metrics", "Recall@k", "mean reciprocal rank", "NDCG", "minimax lower bounds", "unseen species", "unbiased estimation"], "identifier": "https://doi.org/10.5281/zenodo.25753338", "sameAs": ["https://doi.org/10.5281/zenodo.25753338", "https://github.com/andotheror/limits-of-sampled-ranking-metrics"]}</script>
+<meta name="citation_keywords" content="recommender systems evaluation;sampled metrics;negative sampling;ranking metrics;Recall@k;mean reciprocal rank;NDCG;minimax lower bounds;unseen species;unbiased estimation">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>A Hundred Negatives Cannot See the Top Ten: Sharp Limits of Sampled Ranking Metrics</h1>
+<p class="meta">December 29, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Recommenders and other ranking systems are often evaluated by ranking each relevant item among about $m=100$ random negatives, and not among all $N$ items. We determine how well any correction of the sampled ranks can recover the metrics of the full ranking. For $n$ users and rank-biased precision, a smooth version of recall at the top $k$ ranks, the best possible worst-case error is $n^{-\min\{mk/N,1/2\}}$ for small $\frac mN$, up to a factor of $\log n$. For $m=100$, $k=10$ and $N=40000$ the exponent is $\frac1{40}$, so additional users hardly help. We prove this for all mixtures of geometric discounts, which include the reciprocal rank and the discounted cumulative gain. For Recall@$k$ with a fixed cutoff more users do not solve the problem. The worst-case error stays above a constant unless $m$ is of order $\frac N{\log n}$ or $\frac{N\log n}k$. With exactly $100$ negatives the unavoidable error for infinitely many users is at least $0.45$ for Recall@10 and $0.18$ for the mean reciprocal rank (MRR), if $N=41000$. The limit comes from the fixed number of negatives. If we draw negatives for each user only until the first one outranks the relevant item, the same smooth metrics have unbiased estimators with an error of at most $\frac1{2\sqrt n}$. The MRR is the expected position of this first loss divided by $N+1$, and the cost is the fraction MRR of a full evaluation. On a data set with $41000$ items, the ranks of the best of five recommenders among $100$ negatives are compatible with every Recall@10 between $0$ and $0.42$, and the true value is $0.13$. At equal cost, stopping has $1.8$ to $5$ times smaller errors for smooth metrics than the best earlier method, which remains competitive or better for metrics with a cutoff.</p>
+
+<p class="kw">Keywords: recommender systems evaluation, sampled metrics, negative sampling, ranking metrics, Recall@k, mean reciprocal rank, NDCG, minimax lower bounds, unseen species, unbiased estimation</p>
+<p class="meta"><a href="https://mltheory.dev/p/hundred-negatives-cannot-see-top-ten-sampled-ranking-metrics.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25753338">doi:10.5281/zenodo.25753338</a> &middot; <a href="https://github.com/andotheror/limits-of-sampled-ranking-metrics">GitHub repository</a></p>
+</body></html>
