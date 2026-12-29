@@ -2,8 +2,8 @@ https://mltheory.dev/
 https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.html
 https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.html
 https://mltheory.dev/p/bandits-hidden-feedback-graphs.html
-https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxskip.html
 https://mltheory.dev/p/sharp-interval-regret.html
+https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxskip.html
 https://mltheory.dev/p/critical-smooth-online-learning.html
 https://mltheory.dev/p/three-batch-median-selection.html
 https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.html
@@ -247,8 +247,8 @@ https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html
 https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.pdf
 https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.pdf
 https://mltheory.dev/p/bandits-hidden-feedback-graphs.pdf
-https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxskip.pdf
 https://mltheory.dev/p/sharp-interval-regret.pdf
+https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxskip.pdf
 https://mltheory.dev/p/critical-smooth-online-learning.pdf
 https://mltheory.dev/p/three-batch-median-selection.pdf
 https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.pdf
