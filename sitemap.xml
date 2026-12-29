@@ -2,9 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mltheory.dev/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mltheory.dev/p/sharp-interval-regret.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/bandits-hidden-feedback-graphs.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxskip.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://mltheory.dev/p/sharp-interval-regret.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/critical-smooth-online-learning.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/three-batch-median-selection.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -233,8 +234,8 @@
   <url><loc>https://mltheory.dev/p/instance-optimal-identity-testing-at-the-exact-radius.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/extrapolation-is-an-assumption-sharp-limits-for-pass-k-forecasting.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/no-perfectly-truthful-sequential-calibration-measure.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mltheory.dev/p/coded-manifolds-preserve-neural-hardness-at-critical-reach.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://mltheory.dev/p/coded-manifolds-preserve-neural-hardness-at-critical-reach.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/near-optimal-stochastic-autoregression-from-full-traces.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-missing-horizon-in-random-reshuffling.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/confidence-and-budgets-under-honest-data-insertions.html</loc><lastmod>2026-12-27</lastmod></url>
@@ -246,9 +247,10 @@
   <url><loc>https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.pdf</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mltheory.dev/p/sharp-interval-regret.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/bandits-hidden-feedback-graphs.pdf</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxskip.pdf</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://mltheory.dev/p/sharp-interval-regret.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/critical-smooth-online-learning.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/three-batch-median-selection.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.pdf</loc><lastmod>2026-12-29</lastmod></url>
@@ -477,8 +479,8 @@
   <url><loc>https://mltheory.dev/p/instance-optimal-identity-testing-at-the-exact-radius.pdf</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://mltheory.dev/p/extrapolation-is-an-assumption-sharp-limits-for-pass-k-forecasting.pdf</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://mltheory.dev/p/no-perfectly-truthful-sequential-calibration-measure.pdf</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://mltheory.dev/p/coded-manifolds-preserve-neural-hardness-at-critical-reach.pdf</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.pdf</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://mltheory.dev/p/coded-manifolds-preserve-neural-hardness-at-critical-reach.pdf</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://mltheory.dev/p/near-optimal-stochastic-autoregression-from-full-traces.pdf</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-missing-horizon-in-random-reshuffling.pdf</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://mltheory.dev/p/confidence-and-budgets-under-honest-data-insertions.pdf</loc><lastmod>2026-12-22</lastmod></url>

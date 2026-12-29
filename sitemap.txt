@@ -1,8 +1,9 @@
 https://mltheory.dev/
 https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.html
-https://mltheory.dev/p/sharp-interval-regret.html
 https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.html
 https://mltheory.dev/p/bandits-hidden-feedback-graphs.html
+https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxskip.html
+https://mltheory.dev/p/sharp-interval-regret.html
 https://mltheory.dev/p/critical-smooth-online-learning.html
 https://mltheory.dev/p/three-batch-median-selection.html
 https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.html
@@ -231,8 +232,8 @@ https://mltheory.dev/p/the-list-spectrum-of-product-classes.html
 https://mltheory.dev/p/instance-optimal-identity-testing-at-the-exact-radius.html
 https://mltheory.dev/p/extrapolation-is-an-assumption-sharp-limits-for-pass-k-forecasting.html
 https://mltheory.dev/p/no-perfectly-truthful-sequential-calibration-measure.html
-https://mltheory.dev/p/coded-manifolds-preserve-neural-hardness-at-critical-reach.html
 https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.html
+https://mltheory.dev/p/coded-manifolds-preserve-neural-hardness-at-critical-reach.html
 https://mltheory.dev/p/near-optimal-stochastic-autoregression-from-full-traces.html
 https://mltheory.dev/p/the-missing-horizon-in-random-reshuffling.html
 https://mltheory.dev/p/confidence-and-budgets-under-honest-data-insertions.html
@@ -244,9 +245,10 @@ https://mltheory.dev/p/sharp-root-anti-concentration-for-online-algorithm-config
 https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html
 https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html
 https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.pdf
-https://mltheory.dev/p/sharp-interval-regret.pdf
 https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.pdf
 https://mltheory.dev/p/bandits-hidden-feedback-graphs.pdf
+https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxskip.pdf
+https://mltheory.dev/p/sharp-interval-regret.pdf
 https://mltheory.dev/p/critical-smooth-online-learning.pdf
 https://mltheory.dev/p/three-batch-median-selection.pdf
 https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.pdf
@@ -475,8 +477,8 @@ https://mltheory.dev/p/the-list-spectrum-of-product-classes.pdf
 https://mltheory.dev/p/instance-optimal-identity-testing-at-the-exact-radius.pdf
 https://mltheory.dev/p/extrapolation-is-an-assumption-sharp-limits-for-pass-k-forecasting.pdf
 https://mltheory.dev/p/no-perfectly-truthful-sequential-calibration-measure.pdf
-https://mltheory.dev/p/coded-manifolds-preserve-neural-hardness-at-critical-reach.pdf
 https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.pdf
+https://mltheory.dev/p/coded-manifolds-preserve-neural-hardness-at-critical-reach.pdf
 https://mltheory.dev/p/near-optimal-stochastic-autoregression-from-full-traces.pdf
 https://mltheory.dev/p/the-missing-horizon-in-random-reshuffling.pdf
 https://mltheory.dev/p/confidence-and-budgets-under-honest-data-insertions.pdf
