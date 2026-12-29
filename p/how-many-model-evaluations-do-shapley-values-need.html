@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Many Model Evaluations Do Shapley Values Need? The Exact Worst-Case Price</title>
+<meta name="citation_title" content="How Many Model Evaluations Do Shapley Values Need? The Exact Worst-Case Price">
+<meta name="citation_publication_date" content="2026/12/28">
+<meta name="citation_online_date" content="2026/12/28">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/how-many-model-evaluations-do-shapley-values-need.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/how-many-model-evaluations-do-shapley-values-need.html">
+<meta name="description" content="How many model evaluations are needed to estimate Shapley values?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25743540">
+<link rel="canonical" href="https://mltheory.dev/p/how-many-model-evaluations-do-shapley-values-need.html">
+<meta name="DC.title" content="How Many Model Evaluations Do Shapley Values Need? The Exact Worst-Case Price">
+<meta name="DC.date" content="2026-12-28">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How Many Model Evaluations Do Shapley Values Need? The Exact Worst-Case Price">
+<meta property="og:url" content="https://mltheory.dev/p/how-many-model-evaluations-do-shapley-values-need.html">
+<meta property="og:description" content="How many model evaluations are needed to estimate Shapley values?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25743540">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "How Many Model Evaluations Do Shapley Values Need? The Exact Worst-Case Price", "name": "How Many Model Evaluations Do Shapley Values Need? The Exact Worst-Case Price", "abstract": "Shapley values explain a model output by the effect of $d$ features, and they are estimated from the values of the model on $m$ coalitions of features. Many estimators have upper bounds on their error, but it is not known what is the best possible. We prove a lower bound for all algorithms, including those that choose each coalition with the knowledge of all earlier values. For functions with values in $[-1,1]$ and every polynomial number $m\\gg d$ of evaluations, the mean squared error of all $d$ Shapley values together is at least $(1-o(1))\\frac{\\pi^2d}m$ in the worst case. A known estimator, which chooses a coalition of size $s$ with a probability proportional to $1/\\sqrt{s(d-s)}$, attains it. So the constant $\\pi^2$ is exact, and neither adaptive choices nor other sampling laws or regressions can improve it. In the worst case, sampling with the laws of KernelSHAP and Leverage SHAP loses a factor of about $\\frac{2\\ln d}{\\pi^2}$, and permutation sampling a factor of $\\frac{4d}{\\pi^2}$. Regressions with these laws lose at least the same factor. The bound is a case of a general one for linear attributions $\\sum_SA_Sv(S)$ with vectors $A_S$. If the attribution is spread over many coalitions, the minimax error is $\\frac1m\\bigl(\\sum_S|A_S|\\bigr)^2$ to the leading order. So one Shapley value has the error $\\frac4m$, and common evaluations for all features cost only $\\frac{\\pi^2}4\\approx2.47$ times as much per feature. For Banzhaf values they cost nothing. For all pairwise interactions the error is $\\frac{2d^2\\ln^2d}m$, so a logarithm is unavoidable there. Experiments with up to $400$ features confirm the constants.", "inLanguage": "en", "datePublished": "2026-12-28", "url": "https://mltheory.dev/p/how-many-model-evaluations-do-shapley-values-need.html", "mainEntityOfPage": "https://mltheory.dev/p/how-many-model-evaluations-do-shapley-values-need.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/how-many-model-evaluations-do-shapley-values-need.pdf", "encodingFormat": "application/pdf"}, "keywords": ["Shapley values", "Banzhaf values", "feature attribution", "explainable AI", "KernelSHAP", "Leverage SHAP", "minimax lower bounds", "importance sampling", "data valuation", "Shapley interaction indices"], "identifier": "https://doi.org/10.5281/zenodo.25743540", "sameAs": ["https://doi.org/10.5281/zenodo.25743540", "https://github.com/andotheror/shapley-values-minimax-evaluations"]}</script>
+<meta name="citation_keywords" content="Shapley values;Banzhaf values;feature attribution;explainable AI;KernelSHAP;Leverage SHAP;minimax lower bounds;importance sampling;data valuation;Shapley interaction indices">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>How Many Model Evaluations Do Shapley Values Need? The Exact Worst-Case Price</h1>
+<p class="meta">December 28, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Shapley values explain a model output by the effect of $d$ features, and they are estimated from the values of the model on $m$ coalitions of features. Many estimators have upper bounds on their error, but it is not known what is the best possible. We prove a lower bound for all algorithms, including those that choose each coalition with the knowledge of all earlier values. For functions with values in $[-1,1]$ and every polynomial number $m\gg d$ of evaluations, the mean squared error of all $d$ Shapley values together is at least $(1-o(1))\frac{\pi^2d}m$ in the worst case. A known estimator, which chooses a coalition of size $s$ with a probability proportional to $1/\sqrt{s(d-s)}$, attains it. So the constant $\pi^2$ is exact, and neither adaptive choices nor other sampling laws or regressions can improve it. In the worst case, sampling with the laws of KernelSHAP and Leverage SHAP loses a factor of about $\frac{2\ln d}{\pi^2}$, and permutation sampling a factor of $\frac{4d}{\pi^2}$. Regressions with these laws lose at least the same factor. The bound is a case of a general one for linear attributions $\sum_SA_Sv(S)$ with vectors $A_S$. If the attribution is spread over many coalitions, the minimax error is $\frac1m\bigl(\sum_S|A_S|\bigr)^2$ to the leading order. So one Shapley value has the error $\frac4m$, and common evaluations for all features cost only $\frac{\pi^2}4\approx2.47$ times as much per feature. For Banzhaf values they cost nothing. For all pairwise interactions the error is $\frac{2d^2\ln^2d}m$, so a logarithm is unavoidable there. Experiments with up to $400$ features confirm the constants.</p>
+
+<p class="kw">Keywords: Shapley values, Banzhaf values, feature attribution, explainable AI, KernelSHAP, Leverage SHAP, minimax lower bounds, importance sampling, data valuation, Shapley interaction indices</p>
+<p class="meta"><a href="https://mltheory.dev/p/how-many-model-evaluations-do-shapley-values-need.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25743540">doi:10.5281/zenodo.25743540</a> &middot; <a href="https://github.com/andotheror/shapley-values-minimax-evaluations">GitHub repository</a></p>
+</body></html>
