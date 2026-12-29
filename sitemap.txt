@@ -26,10 +26,10 @@ https://mltheory.dev/p/predicting-unseen-species-under-adversarial-edits-and-pri
 https://mltheory.dev/p/label-efficient-alternating-regret.html
 https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.html
 https://mltheory.dev/p/the-price-of-an-unknown-design-in-bounded-linear-regression.html
+https://mltheory.dev/p/when-is-pruning-better-than-random-sampling-of-neurons.html
 https://mltheory.dev/p/how-many-labels-do-many-proxies-save-the-sharp-value-of-predictions-in-mean-estimation.html
 https://mltheory.dev/p/balanced-evaluation-with-many-proxies.html
 https://mltheory.dev/p/replicable-rare-event-estimation.html
-https://mltheory.dev/p/how-many-labels-does-recalibration-need.html
 https://mltheory.dev/p/markov-missing-mass-at-the-relaxation-time-scale.html
 https://mltheory.dev/p/the-price-of-folds-in-training-conditional-coverage-for-cv-plus.html
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html
@@ -43,8 +43,10 @@ https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.html
 https://mltheory.dev/p/adapting-to-the-fraction-of-optimal-arms-with-a-reward-target.html
 https://mltheory.dev/p/exponential-forgetting-near-optimal-high-dimensional-regression.html
 https://mltheory.dev/p/the-price-of-monitoring-a-quadratic-functional.html
+https://mltheory.dev/p/how-many-labels-does-recalibration-need.html
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html
 https://mltheory.dev/p/sharp-generalization-bounds-for-stable-learners-at-a-fixed-distribution.html
+https://mltheory.dev/p/how-many-features-can-be-read-at-once-superposition.html
 https://mltheory.dev/p/optimal-measurement-allocation-for-wasserstein-barycenters.html
 https://mltheory.dev/p/the-confidence-curve-of-leave-one-out-cross-validation.html
 https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.html
@@ -242,10 +244,10 @@ https://mltheory.dev/p/predicting-unseen-species-under-adversarial-edits-and-pri
 https://mltheory.dev/p/label-efficient-alternating-regret.pdf
 https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.pdf
 https://mltheory.dev/p/the-price-of-an-unknown-design-in-bounded-linear-regression.pdf
+https://mltheory.dev/p/when-is-pruning-better-than-random-sampling-of-neurons.pdf
 https://mltheory.dev/p/how-many-labels-do-many-proxies-save-the-sharp-value-of-predictions-in-mean-estimation.pdf
 https://mltheory.dev/p/balanced-evaluation-with-many-proxies.pdf
 https://mltheory.dev/p/replicable-rare-event-estimation.pdf
-https://mltheory.dev/p/how-many-labels-does-recalibration-need.pdf
 https://mltheory.dev/p/markov-missing-mass-at-the-relaxation-time-scale.pdf
 https://mltheory.dev/p/the-price-of-folds-in-training-conditional-coverage-for-cv-plus.pdf
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf
@@ -259,8 +261,10 @@ https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.pdf
 https://mltheory.dev/p/adapting-to-the-fraction-of-optimal-arms-with-a-reward-target.pdf
 https://mltheory.dev/p/exponential-forgetting-near-optimal-high-dimensional-regression.pdf
 https://mltheory.dev/p/the-price-of-monitoring-a-quadratic-functional.pdf
+https://mltheory.dev/p/how-many-labels-does-recalibration-need.pdf
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf
 https://mltheory.dev/p/sharp-generalization-bounds-for-stable-learners-at-a-fixed-distribution.pdf
+https://mltheory.dev/p/how-many-features-can-be-read-at-once-superposition.pdf
 https://mltheory.dev/p/optimal-measurement-allocation-for-wasserstein-barycenters.pdf
 https://mltheory.dev/p/the-confidence-curve-of-leave-one-out-cross-validation.pdf
 https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.pdf

@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When Is Pruning Better Than Random Sampling in Every Dimension? Smoothness of the Activation Function Decides</title>
+<meta name="citation_title" content="When Is Pruning Better Than Random Sampling in Every Dimension? Smoothness of the Activation Function Decides">
+<meta name="citation_publication_date" content="2026/12/28">
+<meta name="citation_online_date" content="2026/12/28">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/when-is-pruning-better-than-random-sampling-of-neurons.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/when-is-pruning-better-than-random-sampling-of-neurons.html">
+<meta name="description" content="When can k selected neurons of a wide two-layer network approximate it better than k neurons sampled at random?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25742356">
+<link rel="canonical" href="https://mltheory.dev/p/when-is-pruning-better-than-random-sampling-of-neurons.html">
+<meta name="DC.title" content="When Is Pruning Better Than Random Sampling in Every Dimension? Smoothness of the Activation Function Decides">
+<meta name="DC.date" content="2026-12-28">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="When Is Pruning Better Than Random Sampling in Every Dimension? Smoothness of the Activation Function Decides">
+<meta property="og:url" content="https://mltheory.dev/p/when-is-pruning-better-than-random-sampling-of-neurons.html">
+<meta property="og:description" content="When can k selected neurons of a wide two-layer network approximate it better than k neurons sampled at random?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25742356">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "When Is Pruning Better Than Random Sampling in Every Dimension? Smoothness of the Activation Function Decides", "name": "When Is Pruning Better Than Random Sampling in Every Dimension? Smoothness of the Activation Function Decides", "abstract": "A wide two-layer network can be approximated by $k$ of its neurons with an $L_2$ error of order $1/\\sqrt k$ by sampling them at random. The bound does not depend on the dimension of the inputs. Better exponents are known, but they approach $\\frac12$ if the dimension grows. We ask when a selection of neurons can be better than sampling uniformly over all dimensions, widths, weights and distributions of the inputs. The answer is a property of the activation function. If it is continuous, an error of $o(1/\\sqrt k)$ is always possible. If it has a discontinuity in the interior of the range of the inner products, there are networks for which every choice of $k$ neurons and output weights has an error of at least $c/\\sqrt k$. For analytic activation functions with an absolutely convergent power series the rate is $1/k$, and it cannot be improved in general. ReLU is much closer to the discontinuous case. We obtain an error of order $1/(\\sqrt k\\log k)$ and show that in dimension $O(\\log k)$ every network with $k$ neurons, selected or new, can have an error of at least $c/(\\sqrt k(\\log k)^{5/4})$. So ReLU allows only a logarithmic gain over sampling, and analytic functions a polynomial one. The proofs write a neuron as an inner product of features of its weights and of the input, and round the output weights with the Gram--Schmidt walk from discrepancy theory. For analytic functions the selection does not use the inputs. In networks trained on MNIST a version with a data kernel has an error that decreases like $k^{-0.98}$ for tanh and GELU, compared with $k^{-0.5}$ for sampling, and $100$ of $1500$ neurons keep the accuracy within $0.6$ points without retraining.", "inLanguage": "en", "datePublished": "2026-12-28", "url": "https://mltheory.dev/p/when-is-pruning-better-than-random-sampling-of-neurons.html", "mainEntityOfPage": "https://mltheory.dev/p/when-is-pruning-better-than-random-sampling-of-neurons.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/when-is-pruning-better-than-random-sampling-of-neurons.pdf", "encodingFormat": "application/pdf"}, "keywords": ["neural network pruning", "neuron selection", "approximation by neural networks", "ReLU", "smooth activation functions", "Gram-Schmidt walk", "discrepancy theory", "kernel thinning", "coresets", "lower bounds"], "identifier": "https://doi.org/10.5281/zenodo.25742356", "sameAs": ["https://doi.org/10.5281/zenodo.25742356", "https://github.com/andotheror/pruning-versus-random-sampling-of-neurons"]}</script>
+<meta name="citation_keywords" content="neural network pruning;neuron selection;approximation by neural networks;ReLU;smooth activation functions;Gram-Schmidt walk;discrepancy theory;kernel thinning;coresets;lower bounds">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>When Is Pruning Better Than Random Sampling in Every Dimension? Smoothness of the Activation Function Decides</h1>
+<p class="meta">December 28, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">A wide two-layer network can be approximated by $k$ of its neurons with an $L_2$ error of order $1/\sqrt k$ by sampling them at random. The bound does not depend on the dimension of the inputs. Better exponents are known, but they approach $\frac12$ if the dimension grows. We ask when a selection of neurons can be better than sampling uniformly over all dimensions, widths, weights and distributions of the inputs. The answer is a property of the activation function. If it is continuous, an error of $o(1/\sqrt k)$ is always possible. If it has a discontinuity in the interior of the range of the inner products, there are networks for which every choice of $k$ neurons and output weights has an error of at least $c/\sqrt k$. For analytic activation functions with an absolutely convergent power series the rate is $1/k$, and it cannot be improved in general. ReLU is much closer to the discontinuous case. We obtain an error of order $1/(\sqrt k\log k)$ and show that in dimension $O(\log k)$ every network with $k$ neurons, selected or new, can have an error of at least $c/(\sqrt k(\log k)^{5/4})$. So ReLU allows only a logarithmic gain over sampling, and analytic functions a polynomial one. The proofs write a neuron as an inner product of features of its weights and of the input, and round the output weights with the Gram--Schmidt walk from discrepancy theory. For analytic functions the selection does not use the inputs. In networks trained on MNIST a version with a data kernel has an error that decreases like $k^{-0.98}$ for tanh and GELU, compared with $k^{-0.5}$ for sampling, and $100$ of $1500$ neurons keep the accuracy within $0.6$ points without retraining.</p>
+
+<p class="kw">Keywords: neural network pruning, neuron selection, approximation by neural networks, ReLU, smooth activation functions, Gram-Schmidt walk, discrepancy theory, kernel thinning, coresets, lower bounds</p>
+<p class="meta"><a href="https://mltheory.dev/p/when-is-pruning-better-than-random-sampling-of-neurons.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25742356">doi:10.5281/zenodo.25742356</a> &middot; <a href="https://github.com/andotheror/pruning-versus-random-sampling-of-neurons">GitHub repository</a></p>
+</body></html>

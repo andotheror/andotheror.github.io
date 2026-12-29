@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Many Features Can Be Read at Once? A Welch Limit for Every Dictionary and Every Decoder</title>
+<meta name="citation_title" content="How Many Features Can Be Read at Once? A Welch Limit for Every Dictionary and Every Decoder">
+<meta name="citation_publication_date" content="2026/12/28">
+<meta name="citation_online_date" content="2026/12/28">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/how-many-features-can-be-read-at-once-superposition.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/how-many-features-can-be-read-at-once-superposition.html">
+<meta name="description" content="How many features can be active at once in a neural network if each must still be readable?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25742357">
+<link rel="canonical" href="https://mltheory.dev/p/how-many-features-can-be-read-at-once-superposition.html">
+<meta name="DC.title" content="How Many Features Can Be Read at Once? A Welch Limit for Every Dictionary and Every Decoder">
+<meta name="DC.date" content="2026-12-28">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How Many Features Can Be Read at Once? A Welch Limit for Every Dictionary and Every Decoder">
+<meta property="og:url" content="https://mltheory.dev/p/how-many-features-can-be-read-at-once-superposition.html">
+<meta property="og:description" content="How many features can be active at once in a neural network if each must still be readable?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25742357">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "How Many Features Can Be Read at Once? A Welch Limit for Every Dictionary and Every Decoder", "name": "How Many Features Can Be Read at Once? A Welch Limit for Every Dictionary and Every Decoder", "abstract": "Neural networks are thought to store more features than dimensions by representing them as directions that are not orthogonal, with few features active at once. How many can be active if each must still be readable? Linear readers need a dimension $n$ of almost $k^2$ for $k$ active features, while nonlinear decoders of exact sparse sums need only about $k\\log(d/k)$ for $d$ features. We show that this advantage of nonlinear decoders disappears if the state contains a perturbation that is small along every feature direction. For every dictionary of $d>n$ unit vectors in $\\R^n$ and every decoder, there are $k$ active features and a perturbation whose inner product with every feature direction is at most $\\sigma$, such that some activity is read with an error of at least $k\\mu_{\\rm W}\\sigma/\\sqrt{\\log(4d)}$. Here $\\mu_{\\rm W}$ is the Welch bound, a lower bound on the coherence of $d$ unit vectors in $\\R^n$. Nothing is assumed about the dictionary. For $d\\ge2n$ it follows that $n$ must be at least of order $k^2/\\log d$, for at least half of all features if $d\\ge4n$. Conversely, a dictionary with coherence $\\mu$ can be read by a simple iteration with an error arbitrarily close to $4\\sigma$ if $k\\le\\frac1{8\\mu}$. So the classical coherence condition is optimal up to $\\sqrt{\\log d}$ for dictionaries whose coherence is near the Welch bound. The proof represents one feature by the others with small coefficients and rounds the coefficients with the Gram--Schmidt walk from discrepancy theory. In dictionaries from a sparse autoencoder and a token embedding, we find explicit pairs of sparse states in which a feature is on or off although no feature readout shows it.", "inLanguage": "en", "datePublished": "2026-12-28", "url": "https://mltheory.dev/p/how-many-features-can-be-read-at-once-superposition.html", "mainEntityOfPage": "https://mltheory.dev/p/how-many-features-can-be-read-at-once-superposition.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/how-many-features-can-be-read-at-once-superposition.pdf", "encodingFormat": "application/pdf"}, "keywords": ["superposition", "sparse autoencoders", "mechanistic interpretability", "feature capacity", "Welch bound", "dictionary learning", "sparse recovery", "coherence", "compressed sensing", "Gram-Schmidt walk"], "identifier": "https://doi.org/10.5281/zenodo.25742357", "sameAs": ["https://doi.org/10.5281/zenodo.25742357", "https://github.com/andotheror/welch-limit-readable-features"]}</script>
+<meta name="citation_keywords" content="superposition;sparse autoencoders;mechanistic interpretability;feature capacity;Welch bound;dictionary learning;sparse recovery;coherence;compressed sensing;Gram-Schmidt walk">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>How Many Features Can Be Read at Once? A Welch Limit for Every Dictionary and Every Decoder</h1>
+<p class="meta">December 28, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Neural networks are thought to store more features than dimensions by representing them as directions that are not orthogonal, with few features active at once. How many can be active if each must still be readable? Linear readers need a dimension $n$ of almost $k^2$ for $k$ active features, while nonlinear decoders of exact sparse sums need only about $k\log(d/k)$ for $d$ features. We show that this advantage of nonlinear decoders disappears if the state contains a perturbation that is small along every feature direction. For every dictionary of $d&gt;n$ unit vectors in $\R^n$ and every decoder, there are $k$ active features and a perturbation whose inner product with every feature direction is at most $\sigma$, such that some activity is read with an error of at least $k\mu_{\rm W}\sigma/\sqrt{\log(4d)}$. Here $\mu_{\rm W}$ is the Welch bound, a lower bound on the coherence of $d$ unit vectors in $\R^n$. Nothing is assumed about the dictionary. For $d\ge2n$ it follows that $n$ must be at least of order $k^2/\log d$, for at least half of all features if $d\ge4n$. Conversely, a dictionary with coherence $\mu$ can be read by a simple iteration with an error arbitrarily close to $4\sigma$ if $k\le\frac1{8\mu}$. So the classical coherence condition is optimal up to $\sqrt{\log d}$ for dictionaries whose coherence is near the Welch bound. The proof represents one feature by the others with small coefficients and rounds the coefficients with the Gram--Schmidt walk from discrepancy theory. In dictionaries from a sparse autoencoder and a token embedding, we find explicit pairs of sparse states in which a feature is on or off although no feature readout shows it.</p>
+
+<p class="kw">Keywords: superposition, sparse autoencoders, mechanistic interpretability, feature capacity, Welch bound, dictionary learning, sparse recovery, coherence, compressed sensing, Gram-Schmidt walk</p>
+<p class="meta"><a href="https://mltheory.dev/p/how-many-features-can-be-read-at-once-superposition.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25742357">doi:10.5281/zenodo.25742357</a> &middot; <a href="https://github.com/andotheror/welch-limit-readable-features">GitHub repository</a></p>
+</body></html>
