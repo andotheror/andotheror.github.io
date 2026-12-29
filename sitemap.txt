@@ -1,4 +1,11 @@
 https://mltheory.dev/
+https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.html
+https://mltheory.dev/p/bandits-hidden-feedback-graphs.html
+https://mltheory.dev/p/adaptive-bandit-baseline-safety.html
+https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.html
+https://mltheory.dev/p/active-learning-repeated-labels.html
+https://mltheory.dev/p/adaptive-apple-tasting.html
+https://mltheory.dev/p/vc-one-contextual-bandits.html
 https://mltheory.dev/p/critical-smooth-online-learning.html
 https://mltheory.dev/p/small-loss-contextual-search.html
 https://mltheory.dev/p/optimal-replicable-mean-testing-under-a-covariance-bound.html
@@ -17,7 +24,6 @@ https://mltheory.dev/p/the-price-of-random-bits-in-proper-positive-only-learning
 https://mltheory.dev/p/robust-regression-sharp-contamination-rates-and-the-price-of-unknown-d.html
 https://mltheory.dev/p/when-is-the-next-token-novel-sharp-rates-for-counts-and-neighborhoods.html
 https://mltheory.dev/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.html
-https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.html
 https://mltheory.dev/p/the-minimax-value-of-a-calendar-of-observation-prices.html
 https://mltheory.dev/p/the-minimax-price-of-expert-advice-with-costly-observations.html
 https://mltheory.dev/p/private-unequal-histories.html
@@ -70,7 +76,6 @@ https://mltheory.dev/p/log-free-expected-regret-for-m-set-bandits.html
 https://mltheory.dev/p/exact-replicability-for-nonsmooth-stochastic-convex-optimization.html
 https://mltheory.dev/p/the-sharp-price-of-a-switch-budget-in-adversarial-bandits.html
 https://mltheory.dev/p/when-is-choosing-easier-than-estimating-sharp-rates-for-distorted-risk.html
-https://mltheory.dev/p/adaptive-bandit-baseline-safety.html
 https://mltheory.dev/p/from-one-median-to-a-quantile-curve-with-noisy-arm-pulls.html
 https://mltheory.dev/p/private-best-arm-report-size.html
 https://mltheory.dev/p/how-much-budget-information-does-discovery-need.html
@@ -137,7 +142,6 @@ https://mltheory.dev/p/report-the-runner-up-correcting-best-of-n-results-when-n-
 https://mltheory.dev/p/the-price-of-choosing-what-to-certify.html
 https://mltheory.dev/p/adversarial-groups-bandits-expert-advice.html
 https://mltheory.dev/p/what-early-stopping-saves-when-few-coordinates-change.html
-https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.html
 https://mltheory.dev/p/sharp-regret-for-polynomial-and-squared-exponential-bandits.html
 https://mltheory.dev/p/efficient-optimal-regret-with-few-expert-subscriptions.html
 https://mltheory.dev/p/the-sample-complexity-of-multicalibration-beyond-average-error.html
@@ -218,6 +222,13 @@ https://mltheory.dev/p/dice-is-quadratic-jaccard-is-exponential-convex-calibrati
 https://mltheory.dev/p/sharp-root-anti-concentration-for-online-algorithm-configuration.html
 https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html
 https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html
+https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.pdf
+https://mltheory.dev/p/bandits-hidden-feedback-graphs.pdf
+https://mltheory.dev/p/adaptive-bandit-baseline-safety.pdf
+https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.pdf
+https://mltheory.dev/p/active-learning-repeated-labels.pdf
+https://mltheory.dev/p/adaptive-apple-tasting.pdf
+https://mltheory.dev/p/vc-one-contextual-bandits.pdf
 https://mltheory.dev/p/critical-smooth-online-learning.pdf
 https://mltheory.dev/p/small-loss-contextual-search.pdf
 https://mltheory.dev/p/optimal-replicable-mean-testing-under-a-covariance-bound.pdf
@@ -236,7 +247,6 @@ https://mltheory.dev/p/the-price-of-random-bits-in-proper-positive-only-learning
 https://mltheory.dev/p/robust-regression-sharp-contamination-rates-and-the-price-of-unknown-d.pdf
 https://mltheory.dev/p/when-is-the-next-token-novel-sharp-rates-for-counts-and-neighborhoods.pdf
 https://mltheory.dev/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.pdf
-https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.pdf
 https://mltheory.dev/p/the-minimax-value-of-a-calendar-of-observation-prices.pdf
 https://mltheory.dev/p/the-minimax-price-of-expert-advice-with-costly-observations.pdf
 https://mltheory.dev/p/private-unequal-histories.pdf
@@ -289,7 +299,6 @@ https://mltheory.dev/p/log-free-expected-regret-for-m-set-bandits.pdf
 https://mltheory.dev/p/exact-replicability-for-nonsmooth-stochastic-convex-optimization.pdf
 https://mltheory.dev/p/the-sharp-price-of-a-switch-budget-in-adversarial-bandits.pdf
 https://mltheory.dev/p/when-is-choosing-easier-than-estimating-sharp-rates-for-distorted-risk.pdf
-https://mltheory.dev/p/adaptive-bandit-baseline-safety.pdf
 https://mltheory.dev/p/from-one-median-to-a-quantile-curve-with-noisy-arm-pulls.pdf
 https://mltheory.dev/p/private-best-arm-report-size.pdf
 https://mltheory.dev/p/how-much-budget-information-does-discovery-need.pdf
@@ -356,7 +365,6 @@ https://mltheory.dev/p/report-the-runner-up-correcting-best-of-n-results-when-n-
 https://mltheory.dev/p/the-price-of-choosing-what-to-certify.pdf
 https://mltheory.dev/p/adversarial-groups-bandits-expert-advice.pdf
 https://mltheory.dev/p/what-early-stopping-saves-when-few-coordinates-change.pdf
-https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.pdf
 https://mltheory.dev/p/sharp-regret-for-polynomial-and-squared-exponential-bandits.pdf
 https://mltheory.dev/p/efficient-optimal-regret-with-few-expert-subscriptions.pdf
 https://mltheory.dev/p/the-sample-complexity-of-multicalibration-beyond-average-error.pdf
