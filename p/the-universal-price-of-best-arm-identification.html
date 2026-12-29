@@ -2,27 +2,27 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Universal Price of Best-Arm Identification</title>
 <meta name="citation_title" content="The Universal Price of Best-Arm Identification">
-<meta name="citation_publication_date" content="2026/12/27">
-<meta name="citation_online_date" content="2026/12/27">
+<meta name="citation_publication_date" content="2026/07/29">
+<meta name="citation_online_date" content="2026/07/29">
 <meta name="citation_pdf_url" content="https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf">
 <meta name="citation_abstract_html_url" content="https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html">
-<meta name="description" content="How much can adaptive fixed-budget best-arm identification lose against a static oracle that knows all the reward means?">
+<meta name="description" content="What is the cost of learning how to allocate a fixed sampling budget while identifying the best arm?">
 <meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
 <meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
-<meta name="citation_doi" content="10.5281/zenodo.25682721">
+<meta name="citation_doi" content="10.5281/zenodo.25736514">
 <link rel="canonical" href="https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html">
 <meta name="DC.title" content="The Universal Price of Best-Arm Identification">
-<meta name="DC.date" content="2026-12-27">
+<meta name="DC.date" content="2026-07-29">
 <meta name="DC.type" content="Text">
 <meta name="DC.format" content="application/pdf">
 <meta name="DC.language" content="en">
 <meta property="og:type" content="article">
 <meta property="og:title" content="The Universal Price of Best-Arm Identification">
 <meta property="og:url" content="https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html">
-<meta property="og:description" content="How much can adaptive fixed-budget best-arm identification lose against a static oracle that knows all the reward means?">
-<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25682721">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "The Universal Price of Best-Arm Identification", "name": "The Universal Price of Best-Arm Identification", "abstract": "How much can adaptive fixed-budget best-arm identification lose against a static oracle that knows all the reward means? For K unit-variance Gaussian arms, the smallest worst-case ratio of error exponents is log K + O(1), with explicit bounds less than 0.2 apart for K at least three. An optimized batched elimination schedule attains the upper bound. For Bernoulli and Poisson rewards on compact intervals of interior means, the price depends on the log ratio L of the largest to smallest allowed means. It is asymptotic to log K + L when L grows more slowly than K, then becomes linear in K. Competing with the best interval-specific price without knowing the interval costs a further factor approaching two.", "inLanguage": "en", "datePublished": "2026-12-27", "url": "https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html", "mainEntityOfPage": "https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf", "encodingFormat": "application/pdf"}, "keywords": ["best-arm identification", "fixed budget", "multi-armed bandits", "error exponent", "successive elimination", "large deviations"], "identifier": "https://doi.org/10.5281/zenodo.25682721", "sameAs": ["https://doi.org/10.5281/zenodo.25682721", "https://github.com/andotheror/universal-best-arm-identification"]}</script>
-<meta name="citation_keywords" content="best-arm identification;fixed budget;multi-armed bandits;error exponent;successive elimination;large deviations">
+<meta property="og:description" content="What is the cost of learning how to allocate a fixed sampling budget while identifying the best arm?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25736514">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "The Universal Price of Best-Arm Identification", "name": "The Universal Price of Best-Arm Identification", "abstract": "What is the cost of learning how to allocate a fixed sampling budget while identifying the best arm? For K ≥ 3 Gaussian arms with unit variance, the smallest worst-case ratio of the static oracle’s error exponent to the learner’s is log K + O(1), with explicit bounds less than 0.2 apart. A convex program optimizes the lower bound obtainable from a common baseline and improves the translated equal-gap construction for every K ≥ 4. The upper bound comes from a successive elimination schedule that is minimax among fixed-weight designs eliminating one arm per batch. For Bernoulli and Poisson arms the allowed range of means determines when the price changes from logarithmic to linear in K.", "inLanguage": "en", "datePublished": "2026-07-29", "url": "https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html", "mainEntityOfPage": "https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf", "encodingFormat": "application/pdf"}, "keywords": ["best-arm identification", "fixed budget", "Gaussian bandits", "large deviations", "successive elimination"], "identifier": "https://doi.org/10.5281/zenodo.25736514", "sameAs": ["https://doi.org/10.5281/zenodo.25736514", "https://github.com/andotheror/universal-best-arm-identification"]}</script>
+<meta name="citation_keywords" content="best-arm identification;fixed budget;Gaussian bandits;large deviations;successive elimination">
 <script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 <style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
@@ -38,8 +38,8 @@ code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
 <h1>The Universal Price of Best-Arm Identification</h1>
 <p class="meta">July 29, 2026</p>
 <h2>Abstract</h2>
-<p class="abs">How much can adaptive fixed-budget best-arm identification lose against a static oracle that knows all the reward means? For K unit-variance Gaussian arms, the smallest worst-case ratio of error exponents is log K + O(1), with explicit bounds less than 0.2 apart for K at least three. An optimized batched elimination schedule attains the upper bound. For Bernoulli and Poisson rewards on compact intervals of interior means, the price depends on the log ratio L of the largest to smallest allowed means. It is asymptotic to log K + L when L grows more slowly than K, then becomes linear in K. Competing with the best interval-specific price without knowing the interval costs a further factor approaching two.</p>
+<p class="abs">What is the cost of learning how to allocate a fixed sampling budget while identifying the best arm? For K ≥ 3 Gaussian arms with unit variance, the smallest worst-case ratio of the static oracle’s error exponent to the learner’s is log K + O(1), with explicit bounds less than 0.2 apart. A convex program optimizes the lower bound obtainable from a common baseline and improves the translated equal-gap construction for every K ≥ 4. The upper bound comes from a successive elimination schedule that is minimax among fixed-weight designs eliminating one arm per batch. For Bernoulli and Poisson arms the allowed range of means determines when the price changes from logarithmic to linear in K.</p>
 
-<p class="kw">Keywords: best-arm identification, fixed budget, multi-armed bandits, error exponent, successive elimination, large deviations</p>
-<p class="meta"><a href="https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf">Full text (PDF)</a> &middot; <a href="https://mltheory.dev/pdf/the-universal-price-of-best-arm-identification-supplement.zip">Supplement (ZIP)</a> &middot; <a href="https://mltheory.dev/pdf/the-universal-price-of-best-arm-identification-supplement.pdf">Supplement (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25682721">doi:10.5281/zenodo.25682721</a> &middot; <a href="https://github.com/andotheror/universal-best-arm-identification">GitHub repository</a></p>
+<p class="kw">Keywords: best-arm identification, fixed budget, Gaussian bandits, large deviations, successive elimination</p>
+<p class="meta"><a href="https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf">Full text (PDF)</a> &middot; <a href="https://mltheory.dev/pdf/the-universal-price-of-best-arm-identification-supplement.zip">Supplement (ZIP)</a> &middot; <a href="https://mltheory.dev/pdf/the-universal-price-of-best-arm-identification-supplement.pdf">Supplement (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25736514">doi:10.5281/zenodo.25736514</a> &middot; <a href="https://github.com/andotheror/universal-best-arm-identification">GitHub repository</a></p>
 </body></html>
