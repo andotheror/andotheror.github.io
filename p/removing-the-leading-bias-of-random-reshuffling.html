@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Removing the Leading Bias of Random Reshuffling with One Extra Gradient or None</title>
+<meta name="citation_title" content="Removing the Leading Bias of Random Reshuffling with One Extra Gradient or None">
+<meta name="citation_publication_date" content="2026/12/29">
+<meta name="citation_online_date" content="2026/12/29">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/removing-the-leading-bias-of-random-reshuffling.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/removing-the-leading-bias-of-random-reshuffling.html">
+<meta name="description" content="How can the bias of SGD with random reshuffling be removed at almost no cost?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25756489">
+<link rel="canonical" href="https://mltheory.dev/p/removing-the-leading-bias-of-random-reshuffling.html">
+<meta name="DC.title" content="Removing the Leading Bias of Random Reshuffling with One Extra Gradient or None">
+<meta name="DC.date" content="2026-12-29">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Removing the Leading Bias of Random Reshuffling with One Extra Gradient or None">
+<meta property="og:url" content="https://mltheory.dev/p/removing-the-leading-bias-of-random-reshuffling.html">
+<meta property="og:description" content="How can the bias of SGD with random reshuffling be removed at almost no cost?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25756489">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Removing the Leading Bias of Random Reshuffling with One Extra Gradient or None", "name": "Removing the Leading Bias of Random Reshuffling with One Extra Gradient or None", "abstract": "Stochastic gradient descent with random reshuffling has a bias. With a constant step size $\\eta$ the iterates do not settle around the solution, but at a distance of order $\\eta$ from it. We show that a single additional gradient per epoch removes the leading term of this bias. The first step of each epoch evaluates its gradient not at the current point $x$, but at $x-\\frac{\\eta n}2\\nabla f_a(x)$, where $n$ is the number of components. All other steps are unchanged. For strongly monotone finite sums with Lipschitz Jacobians the squared distance to the solution after $K$ epochs improves from the order $\\frac1{(nK)^2}+\\frac1{nK^3}$, which is tight for plain reshuffling, to $\\frac1{nK^3}$, up to logarithms. More generally, we consider the stochastic extragradient method with an arbitrary extrapolation in each step. The leading bias depends only on the mean ratio of the extrapolation steps and $\\eta$, and it vanishes for the mean $\\frac12$. No schedule of extrapolations has a better worst-case rate than $\\frac1{nK^3}$, and without Lipschitz Jacobians the known rate $\\frac1{nK^2}$ is tight. This answers the question about the rate in an open problem of a recent survey. If every second epoch reverses the order of the previous one, then no additional gradient is needed. The component at the turn is visited twice in a row, and its first gradient can be used for the extrapolation of the second one. This also cancels the leading fluctuation and gives the rate $\\frac1{n^2K^3}+\\frac1{nK^4}$. In experiments with real data our formulas predict the stationary error for small steps.", "inLanguage": "en", "datePublished": "2026-12-29", "url": "https://mltheory.dev/p/removing-the-leading-bias-of-random-reshuffling.html", "mainEntityOfPage": "https://mltheory.dev/p/removing-the-leading-bias-of-random-reshuffling.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/removing-the-leading-bias-of-random-reshuffling.pdf", "encodingFormat": "application/pdf"}, "keywords": ["random reshuffling", "stochastic gradient descent", "extragradient method", "sampling without replacement", "bias correction", "finite sums", "minimax optimization", "variational inequalities", "flip-flop reshuffling", "lower bounds"], "identifier": "https://doi.org/10.5281/zenodo.25756489", "sameAs": ["https://doi.org/10.5281/zenodo.25756489", "https://github.com/andotheror/random-reshuffling-bias-extrapolation"]}</script>
+<meta name="citation_keywords" content="random reshuffling;stochastic gradient descent;extragradient method;sampling without replacement;bias correction;finite sums;minimax optimization;variational inequalities;flip-flop reshuffling;lower bounds">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Removing the Leading Bias of Random Reshuffling with One Extra Gradient or None</h1>
+<p class="meta">December 29, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Stochastic gradient descent with random reshuffling has a bias. With a constant step size $\eta$ the iterates do not settle around the solution, but at a distance of order $\eta$ from it. We show that a single additional gradient per epoch removes the leading term of this bias. The first step of each epoch evaluates its gradient not at the current point $x$, but at $x-\frac{\eta n}2\nabla f_a(x)$, where $n$ is the number of components. All other steps are unchanged. For strongly monotone finite sums with Lipschitz Jacobians the squared distance to the solution after $K$ epochs improves from the order $\frac1{(nK)^2}+\frac1{nK^3}$, which is tight for plain reshuffling, to $\frac1{nK^3}$, up to logarithms. More generally, we consider the stochastic extragradient method with an arbitrary extrapolation in each step. The leading bias depends only on the mean ratio of the extrapolation steps and $\eta$, and it vanishes for the mean $\frac12$. No schedule of extrapolations has a better worst-case rate than $\frac1{nK^3}$, and without Lipschitz Jacobians the known rate $\frac1{nK^2}$ is tight. This answers the question about the rate in an open problem of a recent survey. If every second epoch reverses the order of the previous one, then no additional gradient is needed. The component at the turn is visited twice in a row, and its first gradient can be used for the extrapolation of the second one. This also cancels the leading fluctuation and gives the rate $\frac1{n^2K^3}+\frac1{nK^4}$. In experiments with real data our formulas predict the stationary error for small steps.</p>
+
+<p class="kw">Keywords: random reshuffling, stochastic gradient descent, extragradient method, sampling without replacement, bias correction, finite sums, minimax optimization, variational inequalities, flip-flop reshuffling, lower bounds</p>
+<p class="meta"><a href="https://mltheory.dev/p/removing-the-leading-bias-of-random-reshuffling.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25756489">doi:10.5281/zenodo.25756489</a> &middot; <a href="https://github.com/andotheror/random-reshuffling-bias-extrapolation">GitHub repository</a></p>
+</body></html>
