@@ -37,6 +37,7 @@
   <url><loc>https://mltheory.dev/p/sharp-generalization-bounds-for-stable-learners-at-a-fixed-distribution.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-measurement-allocation-for-wasserstein-barycenters.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-confidence-curve-of-leave-one-out-cross-validation.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-variance-cost-of-exact-calibration-across-coverage-levels.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-alternatives-make-uniformity-testing-hard.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-times-must-we-rerun-a-data-analyst.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -244,6 +245,7 @@
   <url><loc>https://mltheory.dev/p/sharp-generalization-bounds-for-stable-learners-at-a-fixed-distribution.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-measurement-allocation-for-wasserstein-barycenters.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-confidence-curve-of-leave-one-out-cross-validation.pdf</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-variance-cost-of-exact-calibration-across-coverage-levels.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-alternatives-make-uniformity-testing-hard.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-times-must-we-rerun-a-data-analyst.pdf</loc><lastmod>2026-12-28</lastmod></url>

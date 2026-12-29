@@ -35,6 +35,7 @@ https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.ht
 https://mltheory.dev/p/sharp-generalization-bounds-for-stable-learners-at-a-fixed-distribution.html
 https://mltheory.dev/p/optimal-measurement-allocation-for-wasserstein-barycenters.html
 https://mltheory.dev/p/the-confidence-curve-of-leave-one-out-cross-validation.html
+https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.html
 https://mltheory.dev/p/the-variance-cost-of-exact-calibration-across-coverage-levels.html
 https://mltheory.dev/p/how-many-alternatives-make-uniformity-testing-hard.html
 https://mltheory.dev/p/how-many-times-must-we-rerun-a-data-analyst.html
@@ -242,6 +243,7 @@ https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pd
 https://mltheory.dev/p/sharp-generalization-bounds-for-stable-learners-at-a-fixed-distribution.pdf
 https://mltheory.dev/p/optimal-measurement-allocation-for-wasserstein-barycenters.pdf
 https://mltheory.dev/p/the-confidence-curve-of-leave-one-out-cross-validation.pdf
+https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.pdf
 https://mltheory.dev/p/the-variance-cost-of-exact-calibration-across-coverage-levels.pdf
 https://mltheory.dev/p/how-many-alternatives-make-uniformity-testing-hard.pdf
 https://mltheory.dev/p/how-many-times-must-we-rerun-a-data-analyst.pdf
