@@ -18,6 +18,7 @@ https://mltheory.dev/p/optimal-early-termination-vector-search-stored-norm-query
 https://mltheory.dev/p/minimax-missing-outcomes-known-strata.html
 https://mltheory.dev/p/parallel-noisy-threshold-search.html
 https://mltheory.dev/p/the-exact-temperature-of-exponential-weight-aggregation.html
+https://mltheory.dev/p/the-price-of-speed-in-best-arm-identification-with-graph-feedback.html
 https://mltheory.dev/p/vc-one-contextual-bandits.html
 https://mltheory.dev/p/where-to-clip-importance-weights-minimax-threshold.html
 https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.html
@@ -59,7 +60,6 @@ https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html
 https://mltheory.dev/p/noisy-expected-improvement-forgets-objective.html
 https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-threshold.html
 https://mltheory.dev/p/markov-missing-mass-sharp-concentration-and-high-confidence-estimation.html
-https://mltheory.dev/p/the-price-of-speed-in-best-arm-identification-with-graph-feedback.html
 https://mltheory.dev/p/a-collision-staircase-for-replicable-sampling-from-smooth-densities.html
 https://mltheory.dev/p/sharing-weights-instead-of-data-transfer-learning.html
 https://mltheory.dev/p/adapting-to-the-fraction-of-optimal-arms-with-a-reward-target.html
@@ -251,6 +251,7 @@ https://mltheory.dev/p/optimal-early-termination-vector-search-stored-norm-query
 https://mltheory.dev/p/minimax-missing-outcomes-known-strata.pdf
 https://mltheory.dev/p/parallel-noisy-threshold-search.pdf
 https://mltheory.dev/p/the-exact-temperature-of-exponential-weight-aggregation.pdf
+https://mltheory.dev/p/the-price-of-speed-in-best-arm-identification-with-graph-feedback.pdf
 https://mltheory.dev/p/vc-one-contextual-bandits.pdf
 https://mltheory.dev/p/where-to-clip-importance-weights-minimax-threshold.pdf
 https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.pdf
@@ -292,7 +293,6 @@ https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf
 https://mltheory.dev/p/noisy-expected-improvement-forgets-objective.pdf
 https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-threshold.pdf
 https://mltheory.dev/p/markov-missing-mass-sharp-concentration-and-high-confidence-estimation.pdf
-https://mltheory.dev/p/the-price-of-speed-in-best-arm-identification-with-graph-feedback.pdf
 https://mltheory.dev/p/a-collision-staircase-for-replicable-sampling-from-smooth-densities.pdf
 https://mltheory.dev/p/sharing-weights-instead-of-data-transfer-learning.pdf
 https://mltheory.dev/p/adapting-to-the-fraction-of-optimal-arms-with-a-reward-target.pdf
