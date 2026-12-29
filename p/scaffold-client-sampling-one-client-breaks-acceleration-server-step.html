@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SCAFFOLD with Client Sampling: One Client Breaks the Acceleration, a Smaller Server Step Restores It</title>
+<meta name="citation_title" content="SCAFFOLD with Client Sampling: One Client Breaks the Acceleration, a Smaller Server Step Restores It">
+<meta name="citation_publication_date" content="2026/12/29">
+<meta name="citation_online_date" content="2026/12/29">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.html">
+<meta name="description" content="Do local steps accelerate SCAFFOLD when only some clients participate in each round?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25772043">
+<link rel="canonical" href="https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.html">
+<meta name="DC.title" content="SCAFFOLD with Client Sampling: One Client Breaks the Acceleration, a Smaller Server Step Restores It">
+<meta name="DC.date" content="2026-12-29">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SCAFFOLD with Client Sampling: One Client Breaks the Acceleration, a Smaller Server Step Restores It">
+<meta property="og:url" content="https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.html">
+<meta property="og:description" content="Do local steps accelerate SCAFFOLD when only some clients participate in each round?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25772043">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "SCAFFOLD with Client Sampling: One Client Breaks the Acceleration, a Smaller Server Step Restores It", "name": "SCAFFOLD with Client Sampling: One Client Breaks the Acceleration, a Smaller Server Step Restores It", "abstract": "SCAFFOLD is a standard method for federated learning with heterogeneous clients. If all clients participate, a fixed number of local steps reduces its number of communication rounds from the order of the condition number $\\kappa$ to $\\sqrt\\kappa$. We study what happens if only $S$ of $N$ clients are sampled in each round, where the known guarantee is $\\kappa+\\frac NS$ rounds. The answer depends on whether one or more clients are sampled. With one sampled client and the usual server step $1$ the acceleration is lost. For $N\\ge16$ the expected error can grow exponentially, although each local run is a contraction, and no step size and no number of local steps gives fewer than the order of $\\kappa+N$ rounds in the worst case. With $S\\ge2$ sampled clients, $N\\ge500S$ and quadratic functions the same method is accelerated and needs the order of $\\sqrt{\\kappa N/S}+\\frac NS$ rounds per digit of accuracy. The proof uses a Lyapunov function with a cross term between the server point and the control variates. We also show that a smaller server step gives the acceleration for every $S$. The step $\\frac12$ is sufficient for quadratic functions and the step $\\frac14$ for separable functions. A step of the order $\\frac1{\\log\\kappa}$ is sufficient for all smooth and strongly convex functions, with one more factor $\\sqrt{\\log\\kappa}$ in the rate. The reason for the instability is that a run of gradient descent is not a proximal step. Exact computations for $N=40$ show that the effect is relevant only for large $\\kappa$. For $\\kappa\\le10^5$ the full step is nearly as good as the step $\\frac12$, and on a small logistic regression problem it is faster. For $\\kappa=10^8$ and one sampled client the step $\\frac12$ needs $14$ times fewer rounds.", "inLanguage": "en", "datePublished": "2026-12-29", "url": "https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.html", "mainEntityOfPage": "https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.pdf", "encodingFormat": "application/pdf"}, "keywords": ["federated learning", "SCAFFOLD", "client sampling", "partial participation", "server step size", "local steps", "communication complexity", "control variates", "Point-SAGA", "strongly convex optimization", "condition number"], "identifier": "https://doi.org/10.5281/zenodo.25772043", "sameAs": ["https://doi.org/10.5281/zenodo.25772043", "https://github.com/andotheror/scaffold-client-sampling-server-step-acceleration"]}</script>
+<meta name="citation_keywords" content="federated learning;SCAFFOLD;client sampling;partial participation;server step size;local steps;communication complexity;control variates;Point-SAGA;strongly convex optimization;condition number">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>SCAFFOLD with Client Sampling: One Client Breaks the Acceleration, a Smaller Server Step Restores It</h1>
+<p class="meta">December 29, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">SCAFFOLD is a standard method for federated learning with heterogeneous clients. If all clients participate, a fixed number of local steps reduces its number of communication rounds from the order of the condition number $\kappa$ to $\sqrt\kappa$. We study what happens if only $S$ of $N$ clients are sampled in each round, where the known guarantee is $\kappa+\frac NS$ rounds. The answer depends on whether one or more clients are sampled. With one sampled client and the usual server step $1$ the acceleration is lost. For $N\ge16$ the expected error can grow exponentially, although each local run is a contraction, and no step size and no number of local steps gives fewer than the order of $\kappa+N$ rounds in the worst case. With $S\ge2$ sampled clients, $N\ge500S$ and quadratic functions the same method is accelerated and needs the order of $\sqrt{\kappa N/S}+\frac NS$ rounds per digit of accuracy. The proof uses a Lyapunov function with a cross term between the server point and the control variates. We also show that a smaller server step gives the acceleration for every $S$. The step $\frac12$ is sufficient for quadratic functions and the step $\frac14$ for separable functions. A step of the order $\frac1{\log\kappa}$ is sufficient for all smooth and strongly convex functions, with one more factor $\sqrt{\log\kappa}$ in the rate. The reason for the instability is that a run of gradient descent is not a proximal step. Exact computations for $N=40$ show that the effect is relevant only for large $\kappa$. For $\kappa\le10^5$ the full step is nearly as good as the step $\frac12$, and on a small logistic regression problem it is faster. For $\kappa=10^8$ and one sampled client the step $\frac12$ needs $14$ times fewer rounds.</p>
+
+<p class="kw">Keywords: federated learning, SCAFFOLD, client sampling, partial participation, server step size, local steps, communication complexity, control variates, Point-SAGA, strongly convex optimization, condition number</p>
+<p class="meta"><a href="https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25772043">doi:10.5281/zenodo.25772043</a> &middot; <a href="https://github.com/andotheror/scaffold-client-sampling-server-step-acceleration">GitHub repository</a></p>
+</body></html>
