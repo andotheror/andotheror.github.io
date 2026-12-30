@@ -1,4 +1,6 @@
 https://mltheory.dev/
+https://mltheory.dev/p/interaction-locally-private-testing.html
+https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html
 https://mltheory.dev/p/private-hypothesis-selection-rounds.html
 https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.html
 https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.html
@@ -8,7 +10,6 @@ https://mltheory.dev/p/gaussian-experiment-local-privacy.html
 https://mltheory.dev/p/sharp-interval-regret.html
 https://mltheory.dev/p/critical-smooth-online-learning.html
 https://mltheory.dev/p/three-batch-median-selection.html
-https://mltheory.dev/p/interaction-locally-private-testing.html
 https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.html
 https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxskip.html
 https://mltheory.dev/p/one-bit-cdf-estimation.html
@@ -85,7 +86,6 @@ https://mltheory.dev/p/when-is-pruning-better-than-random-sampling-of-neurons.ht
 https://mltheory.dev/p/how-many-labels-do-many-proxies-save-the-sharp-value-of-predictions-in-mean-estimation.html
 https://mltheory.dev/p/balanced-evaluation-with-many-proxies.html
 https://mltheory.dev/p/replicable-rare-event-estimation.html
-https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html
 https://mltheory.dev/p/markov-missing-mass-at-the-relaxation-time-scale.html
 https://mltheory.dev/p/the-price-of-folds-in-training-conditional-coverage-for-cv-plus.html
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html
@@ -259,6 +259,8 @@ https://mltheory.dev/p/dice-is-quadratic-jaccard-is-exponential-convex-calibrati
 https://mltheory.dev/p/sharp-root-anti-concentration-for-online-algorithm-configuration.html
 https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html
 https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html
+https://mltheory.dev/p/interaction-locally-private-testing.pdf
+https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf
 https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf
 https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.pdf
 https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.pdf
@@ -268,7 +270,6 @@ https://mltheory.dev/p/gaussian-experiment-local-privacy.pdf
 https://mltheory.dev/p/sharp-interval-regret.pdf
 https://mltheory.dev/p/critical-smooth-online-learning.pdf
 https://mltheory.dev/p/three-batch-median-selection.pdf
-https://mltheory.dev/p/interaction-locally-private-testing.pdf
 https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.pdf
 https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxskip.pdf
 https://mltheory.dev/p/one-bit-cdf-estimation.pdf
@@ -345,7 +346,6 @@ https://mltheory.dev/p/when-is-pruning-better-than-random-sampling-of-neurons.pd
 https://mltheory.dev/p/how-many-labels-do-many-proxies-save-the-sharp-value-of-predictions-in-mean-estimation.pdf
 https://mltheory.dev/p/balanced-evaluation-with-many-proxies.pdf
 https://mltheory.dev/p/replicable-rare-event-estimation.pdf
-https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf
 https://mltheory.dev/p/markov-missing-mass-at-the-relaxation-time-scale.pdf
 https://mltheory.dev/p/the-price-of-folds-in-training-conditional-coverage-for-cv-plus.pdf
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf
