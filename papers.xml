@@ -3,6 +3,7 @@
   <url><loc>https://mltheory.dev/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/interaction-locally-private-testing.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-hypothesis-selection-rounds.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -264,6 +265,7 @@
   <url><loc>https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/interaction-locally-private-testing.pdf</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf</loc><lastmod>2026-12-29</lastmod></url>

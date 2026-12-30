@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Langevin Monte Carlo without Convexity: First-Order Accuracy from Smoothness and Isoperimetry</title>
+<meta name="citation_title" content="Langevin Monte Carlo without Convexity: First-Order Accuracy from Smoothness and Isoperimetry">
+<meta name="citation_publication_date" content="2026/12/30">
+<meta name="citation_online_date" content="2026/12/30">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html">
+<meta name="description" content="How accurate is the unadjusted Langevin algorithm for a density that is not log-concave?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25790709">
+<link rel="canonical" href="https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html">
+<meta name="DC.title" content="Langevin Monte Carlo without Convexity: First-Order Accuracy from Smoothness and Isoperimetry">
+<meta name="DC.date" content="2026-12-30">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Langevin Monte Carlo without Convexity: First-Order Accuracy from Smoothness and Isoperimetry">
+<meta property="og:url" content="https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html">
+<meta property="og:description" content="How accurate is the unadjusted Langevin algorithm for a density that is not log-concave?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25790709">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Langevin Monte Carlo without Convexity: First-Order Accuracy from Smoothness and Isoperimetry", "name": "Langevin Monte Carlo without Convexity: First-Order Accuracy from Smoothness and Isoperimetry", "abstract": "The unadjusted Langevin algorithm is the basic method for sampling from a density $\\pi\\propto e^{-V}$ on $\\R^d$. If $V$ is not convex, but $\\nabla V$ is $\\beta$-Lipschitz and $\\pi$ satisfies a log-Sobolev inequality with constant $\\alpha$, the known bound on the number of steps for total variation error $\\varepsilon$ is of order $\\kappa^2d/\\varepsilon^2$ with $\\kappa=\\beta/\\alpha$, up to logarithms. We prove that $\\kappa^2d+\\kappa^{3/2}\\sqrt d/\\varepsilon$ steps suffice up to logarithms. No bound on third derivatives is needed. The second term is the known rate of underdamped and randomized midpoint methods, and it dominates at high accuracy. Under a Poincaré inequality the second term alone suffices from a warm start. The main tool is a comparison of the algorithm with the diffusion over a time $T$ that needs neither convexity nor isoperimetry. From a warm start the relative entropy between the two laws is of order $\\beta^2dh^2(\\beta T+\\log\\frac1{\\beta h})$ for step size $h$, while the classical estimate is $\\beta^2dhT$. The proof uses only that the diffusion is reversible. The stationary total variation bias is of order $\\beta h\\sqrt{\\kappa d}$ up to a logarithm. We show that the factor $\\sqrt\\kappa$ is necessary under a log-Sobolev inequality, although for convex potentials it is absent to first order in $h$. For constant steps this makes $\\kappa^{3/2}\\sqrt d/\\varepsilon$ steps necessary for small $\\varepsilon$. The comparison extends to stochastic gradients, whose noise is also averaged by the diffusion.", "inLanguage": "en", "datePublished": "2026-12-30", "url": "https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html", "mainEntityOfPage": "https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf", "encodingFormat": "application/pdf"}, "keywords": ["unadjusted Langevin algorithm", "Langevin Monte Carlo", "non-log-concave sampling", "log-Sobolev inequality", "Poincaré inequality", "total variation", "mixing time", "discretization bias", "stochastic gradient Langevin dynamics"], "identifier": "https://doi.org/10.5281/zenodo.25790709", "sameAs": ["https://doi.org/10.5281/zenodo.25790709", "https://github.com/andotheror/langevin-without-convexity"]}</script>
+<meta name="citation_keywords" content="unadjusted Langevin algorithm;Langevin Monte Carlo;non-log-concave sampling;log-Sobolev inequality;Poincaré inequality;total variation;mixing time;discretization bias;stochastic gradient Langevin dynamics">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Langevin Monte Carlo without Convexity: First-Order Accuracy from Smoothness and Isoperimetry</h1>
+<p class="meta">December 30, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">The unadjusted Langevin algorithm is the basic method for sampling from a density $\pi\propto e^{-V}$ on $\R^d$. If $V$ is not convex, but $\nabla V$ is $\beta$-Lipschitz and $\pi$ satisfies a log-Sobolev inequality with constant $\alpha$, the known bound on the number of steps for total variation error $\varepsilon$ is of order $\kappa^2d/\varepsilon^2$ with $\kappa=\beta/\alpha$, up to logarithms. We prove that $\kappa^2d+\kappa^{3/2}\sqrt d/\varepsilon$ steps suffice up to logarithms. No bound on third derivatives is needed. The second term is the known rate of underdamped and randomized midpoint methods, and it dominates at high accuracy. Under a Poincaré inequality the second term alone suffices from a warm start. The main tool is a comparison of the algorithm with the diffusion over a time $T$ that needs neither convexity nor isoperimetry. From a warm start the relative entropy between the two laws is of order $\beta^2dh^2(\beta T+\log\frac1{\beta h})$ for step size $h$, while the classical estimate is $\beta^2dhT$. The proof uses only that the diffusion is reversible. The stationary total variation bias is of order $\beta h\sqrt{\kappa d}$ up to a logarithm. We show that the factor $\sqrt\kappa$ is necessary under a log-Sobolev inequality, although for convex potentials it is absent to first order in $h$. For constant steps this makes $\kappa^{3/2}\sqrt d/\varepsilon$ steps necessary for small $\varepsilon$. The comparison extends to stochastic gradients, whose noise is also averaged by the diffusion.</p>
+
+<p class="kw">Keywords: unadjusted Langevin algorithm, Langevin Monte Carlo, non-log-concave sampling, log-Sobolev inequality, Poincaré inequality, total variation, mixing time, discretization bias, stochastic gradient Langevin dynamics</p>
+<p class="meta"><a href="https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25790709">doi:10.5281/zenodo.25790709</a> &middot; <a href="https://github.com/andotheror/langevin-without-convexity">GitHub repository</a></p>
+</body></html>
