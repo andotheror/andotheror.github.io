@@ -12,6 +12,7 @@ https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html
 https://mltheory.dev/p/fast-swap-agnostic-regression.html
 https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.html
 https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.html
+https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.html
 https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html
 https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.html
 https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.html
@@ -282,6 +283,7 @@ https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf
 https://mltheory.dev/p/fast-swap-agnostic-regression.pdf
 https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.pdf
 https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.pdf
+https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.pdf
 https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf
 https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.pdf
 https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.pdf
