@@ -21,6 +21,7 @@ https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.htm
 https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.html
 https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.html
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html
+https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.html
 https://mltheory.dev/p/jointly-private-bandits-with-public-action-sets.html
 https://mltheory.dev/p/private-hypothesis-selection-rounds.html
 https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.html
@@ -293,6 +294,7 @@ https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.pdf
 https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.pdf
 https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.pdf
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf
+https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.pdf
 https://mltheory.dev/p/jointly-private-bandits-with-public-action-sets.pdf
 https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf
 https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.pdf

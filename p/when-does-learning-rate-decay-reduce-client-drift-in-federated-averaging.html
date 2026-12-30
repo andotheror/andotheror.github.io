@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When Does Learning Rate Decay Reduce Client Drift in Federated Averaging?</title>
+<meta name="citation_title" content="When Does Learning Rate Decay Reduce Client Drift in Federated Averaging?">
+<meta name="citation_publication_date" content="2026/12/30">
+<meta name="citation_online_date" content="2026/12/30">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.html">
+<meta name="description" content="Can learning rate decay remove the cost of client drift in FedAvg with heterogeneous clients?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25814313">
+<link rel="canonical" href="https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.html">
+<meta name="DC.title" content="When Does Learning Rate Decay Reduce Client Drift in Federated Averaging?">
+<meta name="DC.date" content="2026-12-30">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="When Does Learning Rate Decay Reduce Client Drift in Federated Averaging?">
+<meta property="og:url" content="https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.html">
+<meta property="og:description" content="Can learning rate decay remove the cost of client drift in FedAvg with heterogeneous clients?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25814313">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "When Does Learning Rate Decay Reduce Client Drift in Federated Averaging?", "name": "When Does Learning Rate Decay Reduce Client Drift in Federated Averaging?", "abstract": "Federated averaging with several local steps is biased if the clients have different data. This client drift costs $\\frac{\\kappa\\zeta^2}{\\mu R^2}$ after $R$ rounds, where $\\zeta^2$ is the heterogeneity of the gradients at the optimum and $\\kappa$ is the condition number. The known lower bound for learning rates that change between rounds is smaller by the factor $\\kappa$. We determine what learning rate decay can do. For quadratic clients linear decay reduces the cost to $\\frac{\\nu\\zeta^2}{\\mu R^2}$ up to logarithms, where $\\nu\\le\\kappa$ measures how much the Hessians of the clients differ relative to the average Hessian. No schedule is better for any $\\nu$ up to the order $\\kappa$. Every constant learning rate pays the factor $\\kappa$ already for $\\nu=1$, and a sequence of learning rates that does not depend on $R$ also pays it for infinitely many $R$. So decay removes the condition number from the drift of quadratic clients with similar Hessians. If the Hessians also commute, then about $\\sqrt\\kappa$ rounds are enough for this, while minibatch SGD with a constant step size can need $\\kappa$ rounds. For general convex clients decay does not help in the worst case. We give two clients in two variables whose functions differ only by a linear term and for which every schedule pays the factor $\\kappa$. A similar result holds for functions that are not strongly convex. The lower bounds for all schedules hold for learning rates up to the inverse smoothness constant, also adaptive ones, and for all averages of the iterates. The reason is that drift is created in stiff directions. Decay removes it there, but not after it has moved to a flat direction. Exact calculations agree with the theory.", "inLanguage": "en", "datePublished": "2026-12-30", "url": "https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.html", "mainEntityOfPage": "https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.pdf", "encodingFormat": "application/pdf"}, "keywords": ["federated learning", "federated averaging", "FedAvg", "local SGD", "client drift", "data heterogeneity", "learning rate decay", "learning rate schedule", "lower bounds", "convex optimization"], "identifier": "https://doi.org/10.5281/zenodo.25814313", "sameAs": ["https://doi.org/10.5281/zenodo.25814313", "https://github.com/andotheror/fedavg-learning-rate-decay-client-drift"]}</script>
+<meta name="citation_keywords" content="federated learning;federated averaging;FedAvg;local SGD;client drift;data heterogeneity;learning rate decay;learning rate schedule;lower bounds;convex optimization">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>When Does Learning Rate Decay Reduce Client Drift in Federated Averaging?</h1>
+<p class="meta">December 30, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Federated averaging with several local steps is biased if the clients have different data. This client drift costs $\frac{\kappa\zeta^2}{\mu R^2}$ after $R$ rounds, where $\zeta^2$ is the heterogeneity of the gradients at the optimum and $\kappa$ is the condition number. The known lower bound for learning rates that change between rounds is smaller by the factor $\kappa$. We determine what learning rate decay can do. For quadratic clients linear decay reduces the cost to $\frac{\nu\zeta^2}{\mu R^2}$ up to logarithms, where $\nu\le\kappa$ measures how much the Hessians of the clients differ relative to the average Hessian. No schedule is better for any $\nu$ up to the order $\kappa$. Every constant learning rate pays the factor $\kappa$ already for $\nu=1$, and a sequence of learning rates that does not depend on $R$ also pays it for infinitely many $R$. So decay removes the condition number from the drift of quadratic clients with similar Hessians. If the Hessians also commute, then about $\sqrt\kappa$ rounds are enough for this, while minibatch SGD with a constant step size can need $\kappa$ rounds. For general convex clients decay does not help in the worst case. We give two clients in two variables whose functions differ only by a linear term and for which every schedule pays the factor $\kappa$. A similar result holds for functions that are not strongly convex. The lower bounds for all schedules hold for learning rates up to the inverse smoothness constant, also adaptive ones, and for all averages of the iterates. The reason is that drift is created in stiff directions. Decay removes it there, but not after it has moved to a flat direction. Exact calculations agree with the theory.</p>
+
+<p class="kw">Keywords: federated learning, federated averaging, FedAvg, local SGD, client drift, data heterogeneity, learning rate decay, learning rate schedule, lower bounds, convex optimization</p>
+<p class="meta"><a href="https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25814313">doi:10.5281/zenodo.25814313</a> &middot; <a href="https://github.com/andotheror/fedavg-learning-rate-decay-client-drift">GitHub repository</a></p>
+</body></html>
