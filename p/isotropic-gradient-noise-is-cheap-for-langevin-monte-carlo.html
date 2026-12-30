@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Isotropic Gradient Noise Is Cheap for Langevin Monte Carlo</title>
+<meta name="citation_title" content="Isotropic Gradient Noise Is Cheap for Langevin Monte Carlo">
+<meta name="citation_publication_date" content="2026/12/30">
+<meta name="citation_online_date" content="2026/12/30">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.html">
+<meta name="description" content="How much does the noise of stochastic gradients change the output of Langevin Monte Carlo?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25800802">
+<link rel="canonical" href="https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.html">
+<meta name="DC.title" content="Isotropic Gradient Noise Is Cheap for Langevin Monte Carlo">
+<meta name="DC.date" content="2026-12-30">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Isotropic Gradient Noise Is Cheap for Langevin Monte Carlo">
+<meta property="og:url" content="https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.html">
+<meta property="og:description" content="How much does the noise of stochastic gradients change the output of Langevin Monte Carlo?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25800802">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Isotropic Gradient Noise Is Cheap for Langevin Monte Carlo", "name": "Isotropic Gradient Noise Is Cheap for Langevin Monte Carlo", "abstract": "Stochastic gradient Langevin dynamics replaces the gradients of the unadjusted Langevin algorithm by noisy estimates. How much does this change the law of the output? Bounds for the total variation distance usually depend on the total variance $\\operatorname{tr}\\Sigma$ of the noise and on the square root of the step size $h$. We show that for strongly convex and smooth potentials and noise with light tails the right size is $h\\|\\Sigma\\|_{\\mathsf F}$, where $\\Sigma$ is the covariance of the noise and $\\|\\cdot\\|_{\\mathsf F}$ the Frobenius norm. If the noise does not depend on the state, the distance between the two algorithms after any number of steps is at most of this order up to a factor $\\sqrt{1+\\log\\kappa}$, where $\\kappa$ is the condition number. For noise that depends on the state in an arbitrary way, as for mini-batches, we prove the same order up to a factor $\\sqrt{1+\\log\\frac1{\\alpha h}}$, where $\\alpha$ is the convexity constant, with explicit constants and also for the relative entropy. A Gaussian example shows that the order $h\\|\\Sigma\\|_{\\mathsf F}$ is optimal. If noise of a given total variance is spread evenly over $d$ directions, the Frobenius norm is smaller than the trace by a factor $\\sqrt d$. So isotropic noise is much cheaper than noise in one direction. This gives a positive answer, for this algorithm and for light tails, to a question of Chatterji, Bartlett and Long. The proofs combine a coupling with shifts for the early steps with a new integration by parts for the last steps, which moves one derivative to the Gaussian variables of the future and one to those of the past. In numerical computations for non-Gaussian product targets the explicit bound is within a factor of $7$ of the distance for all dimensions up to $1000$.", "inLanguage": "en", "datePublished": "2026-12-30", "url": "https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.html", "mainEntityOfPage": "https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.pdf", "encodingFormat": "application/pdf"}, "keywords": ["stochastic gradient Langevin dynamics", "SGLD", "unadjusted Langevin algorithm", "total variation distance", "relative entropy", "gradient noise covariance", "mini-batches", "log-concave sampling", "shifted composition"], "identifier": "https://doi.org/10.5281/zenodo.25800802", "sameAs": ["https://doi.org/10.5281/zenodo.25800802", "https://github.com/andotheror/isotropic-gradient-noise-langevin"]}</script>
+<meta name="citation_keywords" content="stochastic gradient Langevin dynamics;SGLD;unadjusted Langevin algorithm;total variation distance;relative entropy;gradient noise covariance;mini-batches;log-concave sampling;shifted composition">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Isotropic Gradient Noise Is Cheap for Langevin Monte Carlo</h1>
+<p class="meta">December 30, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Stochastic gradient Langevin dynamics replaces the gradients of the unadjusted Langevin algorithm by noisy estimates. How much does this change the law of the output? Bounds for the total variation distance usually depend on the total variance $\operatorname{tr}\Sigma$ of the noise and on the square root of the step size $h$. We show that for strongly convex and smooth potentials and noise with light tails the right size is $h\|\Sigma\|_{\mathsf F}$, where $\Sigma$ is the covariance of the noise and $\|\cdot\|_{\mathsf F}$ the Frobenius norm. If the noise does not depend on the state, the distance between the two algorithms after any number of steps is at most of this order up to a factor $\sqrt{1+\log\kappa}$, where $\kappa$ is the condition number. For noise that depends on the state in an arbitrary way, as for mini-batches, we prove the same order up to a factor $\sqrt{1+\log\frac1{\alpha h}}$, where $\alpha$ is the convexity constant, with explicit constants and also for the relative entropy. A Gaussian example shows that the order $h\|\Sigma\|_{\mathsf F}$ is optimal. If noise of a given total variance is spread evenly over $d$ directions, the Frobenius norm is smaller than the trace by a factor $\sqrt d$. So isotropic noise is much cheaper than noise in one direction. This gives a positive answer, for this algorithm and for light tails, to a question of Chatterji, Bartlett and Long. The proofs combine a coupling with shifts for the early steps with a new integration by parts for the last steps, which moves one derivative to the Gaussian variables of the future and one to those of the past. In numerical computations for non-Gaussian product targets the explicit bound is within a factor of $7$ of the distance for all dimensions up to $1000$.</p>
+
+<p class="kw">Keywords: stochastic gradient Langevin dynamics, SGLD, unadjusted Langevin algorithm, total variation distance, relative entropy, gradient noise covariance, mini-batches, log-concave sampling, shifted composition</p>
+<p class="meta"><a href="https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25800802">doi:10.5281/zenodo.25800802</a> &middot; <a href="https://github.com/andotheror/isotropic-gradient-noise-langevin">GitHub repository</a></p>
+</body></html>
