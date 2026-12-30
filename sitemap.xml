@@ -6,10 +6,12 @@
   <url><loc>https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/interaction-locally-private-testing.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/jointly-private-bandits-with-public-action-sets.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -77,7 +79,6 @@
   <url><loc>https://mltheory.dev/p/the-value-of-early-feedback-under-random-delays.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/one-bit-bilateral-trade.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/public-seed-private-learning.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/pricing-corruption-tails.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-random-bits-in-proper-positive-only-learning.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -86,7 +87,6 @@
   <url><loc>https://mltheory.dev/p/the-minimax-value-of-a-calendar-of-observation-prices.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-minimax-price-of-expert-advice-with-costly-observations.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-unequal-histories.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/online-multicalibration-from-few-labels.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/predicting-unseen-species-under-adversarial-edits-and-privacy.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-model-evaluations-do-shapley-values-need.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -273,10 +273,12 @@
   <url><loc>https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/interaction-locally-private-testing.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.pdf</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/jointly-private-bandits-with-public-action-sets.pdf</loc><lastmod>2026-12-30</lastmod></url>
@@ -344,7 +346,6 @@
   <url><loc>https://mltheory.dev/p/the-value-of-early-feedback-under-random-delays.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/one-bit-bilateral-trade.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/public-seed-private-learning.pdf</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/pricing-corruption-tails.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-random-bits-in-proper-positive-only-learning.pdf</loc><lastmod>2026-12-28</lastmod></url>
@@ -353,7 +354,6 @@
   <url><loc>https://mltheory.dev/p/the-minimax-value-of-a-calendar-of-observation-prices.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-minimax-price-of-expert-advice-with-costly-observations.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-unequal-histories.pdf</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/online-multicalibration-from-few-labels.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/predicting-unseen-species-under-adversarial-edits-and-privacy.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-model-evaluations-do-shapley-values-need.pdf</loc><lastmod>2026-12-28</lastmod></url>
