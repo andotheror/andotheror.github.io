@@ -13,6 +13,7 @@ https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risk
 https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.html
 https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html
 https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.html
+https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.html
 https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.html
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html
 https://mltheory.dev/p/jointly-private-bandits-with-public-action-sets.html
@@ -139,7 +140,6 @@ https://mltheory.dev/p/locally-private-vector-quantization.html
 https://mltheory.dev/p/local-regret-smooth-linear-bandits.html
 https://mltheory.dev/p/the-price-of-limited-repeats-in-conditional-two-sample-testing.html
 https://mltheory.dev/p/adaptive-nested-monte-carlo.html
-https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.html
 https://mltheory.dev/p/one-bit-mean-estimation-through-an-arbitrary-binary-input-channel.html
 https://mltheory.dev/p/sharp-sample-complexity-for-i-i-d-prophets-with-corrupted-training-data.html
 https://mltheory.dev/p/the-round-complexity-of-nested-threshold-estimation.html
@@ -281,6 +281,7 @@ https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risk
 https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.pdf
 https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf
 https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.pdf
+https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.pdf
 https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.pdf
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf
 https://mltheory.dev/p/jointly-private-bandits-with-public-action-sets.pdf
@@ -407,7 +408,6 @@ https://mltheory.dev/p/locally-private-vector-quantization.pdf
 https://mltheory.dev/p/local-regret-smooth-linear-bandits.pdf
 https://mltheory.dev/p/the-price-of-limited-repeats-in-conditional-two-sample-testing.pdf
 https://mltheory.dev/p/adaptive-nested-monte-carlo.pdf
-https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.pdf
 https://mltheory.dev/p/one-bit-mean-estimation-through-an-arbitrary-binary-input-channel.pdf
 https://mltheory.dev/p/sharp-sample-complexity-for-i-i-d-prophets-with-corrupted-training-data.pdf
 https://mltheory.dev/p/the-round-complexity-of-nested-threshold-estimation.pdf
