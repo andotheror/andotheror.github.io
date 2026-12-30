@@ -17,6 +17,7 @@ https://mltheory.dev/p/noisy-sorted-top-k.html
 https://mltheory.dev/p/reporting-order-uniformity-testing.html
 https://mltheory.dev/p/minimax-switching-regret.html
 https://mltheory.dev/p/adaptive-bandit-baseline-safety.html
+https://mltheory.dev/p/scaffold-accelerated-communication-and-linear-speedup.html
 https://mltheory.dev/p/decision-value-sample-complexity.html
 https://mltheory.dev/p/certifying-coverage-covariate-shift.html
 https://mltheory.dev/p/unsigned-errors-online-regression.html
@@ -268,6 +269,7 @@ https://mltheory.dev/p/noisy-sorted-top-k.pdf
 https://mltheory.dev/p/reporting-order-uniformity-testing.pdf
 https://mltheory.dev/p/minimax-switching-regret.pdf
 https://mltheory.dev/p/adaptive-bandit-baseline-safety.pdf
+https://mltheory.dev/p/scaffold-accelerated-communication-and-linear-speedup.pdf
 https://mltheory.dev/p/decision-value-sample-complexity.pdf
 https://mltheory.dev/p/certifying-coverage-covariate-shift.pdf
 https://mltheory.dev/p/unsigned-errors-online-regression.pdf
