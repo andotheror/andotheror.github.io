@@ -1,5 +1,6 @@
 https://mltheory.dev/
 https://mltheory.dev/p/interaction-locally-private-testing.html
+https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html
 https://mltheory.dev/p/private-hypothesis-selection-rounds.html
 https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.html
@@ -58,8 +59,8 @@ https://mltheory.dev/p/the-price-of-speed-in-best-arm-identification-with-graph-
 https://mltheory.dev/p/vc-one-contextual-bandits.html
 https://mltheory.dev/p/where-to-clip-importance-weights-minimax-threshold.html
 https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.html
-https://mltheory.dev/p/optimal-replicable-mean-testing-under-a-covariance-bound.html
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html
+https://mltheory.dev/p/optimal-replicable-mean-testing-under-a-covariance-bound.html
 https://mltheory.dev/p/when-the-reference-is-hidden-sharp-regret-for-divergence-smoothed-online-learning.html
 https://mltheory.dev/p/dimension-free-exponential-bounds-for-leave-one-out-evaluation-of-local-rules.html
 https://mltheory.dev/p/sharp-cross-validation-risk-for-empirical-risk-minimization.html
@@ -68,6 +69,7 @@ https://mltheory.dev/p/one-bit-bilateral-trade.html
 https://mltheory.dev/p/public-seed-private-learning.html
 https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.html
 https://mltheory.dev/p/pricing-corruption-tails.html
+https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html
 https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.html
 https://mltheory.dev/p/the-price-of-random-bits-in-proper-positive-only-learning.html
 https://mltheory.dev/p/robust-regression-sharp-contamination-rates-and-the-price-of-unknown-d.html
@@ -88,7 +90,6 @@ https://mltheory.dev/p/balanced-evaluation-with-many-proxies.html
 https://mltheory.dev/p/replicable-rare-event-estimation.html
 https://mltheory.dev/p/markov-missing-mass-at-the-relaxation-time-scale.html
 https://mltheory.dev/p/the-price-of-folds-in-training-conditional-coverage-for-cv-plus.html
-https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html
 https://mltheory.dev/p/noisy-expected-improvement-forgets-objective.html
 https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-threshold.html
 https://mltheory.dev/p/markov-missing-mass-sharp-concentration-and-high-confidence-estimation.html
@@ -188,7 +189,6 @@ https://mltheory.dev/p/multiclass-omniprediction-unknown-context.html
 https://mltheory.dev/p/adversarial-bandit-pareto-best-fraction.html
 https://mltheory.dev/p/private-best-arm-transportation-bound.html
 https://mltheory.dev/p/the-price-of-independence-in-private-sampling.html
-https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html
 https://mltheory.dev/p/spectral-gaussian-data-selection.html
 https://mltheory.dev/p/the-exact-privacy-cost-of-adaptive-queries-to-a-secret-model.html
 https://mltheory.dev/p/same-seed-same-sample-replicable-sampling-is-cheaper-than-learning.html
@@ -260,6 +260,7 @@ https://mltheory.dev/p/sharp-root-anti-concentration-for-online-algorithm-config
 https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html
 https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html
 https://mltheory.dev/p/interaction-locally-private-testing.pdf
+https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf
 https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf
 https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.pdf
@@ -318,8 +319,8 @@ https://mltheory.dev/p/the-price-of-speed-in-best-arm-identification-with-graph-
 https://mltheory.dev/p/vc-one-contextual-bandits.pdf
 https://mltheory.dev/p/where-to-clip-importance-weights-minimax-threshold.pdf
 https://mltheory.dev/p/how-many-labels-class-wise-top-label-calibration.pdf
-https://mltheory.dev/p/optimal-replicable-mean-testing-under-a-covariance-bound.pdf
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf
+https://mltheory.dev/p/optimal-replicable-mean-testing-under-a-covariance-bound.pdf
 https://mltheory.dev/p/when-the-reference-is-hidden-sharp-regret-for-divergence-smoothed-online-learning.pdf
 https://mltheory.dev/p/dimension-free-exponential-bounds-for-leave-one-out-evaluation-of-local-rules.pdf
 https://mltheory.dev/p/sharp-cross-validation-risk-for-empirical-risk-minimization.pdf
@@ -328,6 +329,7 @@ https://mltheory.dev/p/one-bit-bilateral-trade.pdf
 https://mltheory.dev/p/public-seed-private-learning.pdf
 https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.pdf
 https://mltheory.dev/p/pricing-corruption-tails.pdf
+https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf
 https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.pdf
 https://mltheory.dev/p/the-price-of-random-bits-in-proper-positive-only-learning.pdf
 https://mltheory.dev/p/robust-regression-sharp-contamination-rates-and-the-price-of-unknown-d.pdf
@@ -348,7 +350,6 @@ https://mltheory.dev/p/balanced-evaluation-with-many-proxies.pdf
 https://mltheory.dev/p/replicable-rare-event-estimation.pdf
 https://mltheory.dev/p/markov-missing-mass-at-the-relaxation-time-scale.pdf
 https://mltheory.dev/p/the-price-of-folds-in-training-conditional-coverage-for-cv-plus.pdf
-https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf
 https://mltheory.dev/p/noisy-expected-improvement-forgets-objective.pdf
 https://mltheory.dev/p/active-learning-high-dimensional-regression-dimension-threshold.pdf
 https://mltheory.dev/p/markov-missing-mass-sharp-concentration-and-high-confidence-estimation.pdf
@@ -448,7 +449,6 @@ https://mltheory.dev/p/multiclass-omniprediction-unknown-context.pdf
 https://mltheory.dev/p/adversarial-bandit-pareto-best-fraction.pdf
 https://mltheory.dev/p/private-best-arm-transportation-bound.pdf
 https://mltheory.dev/p/the-price-of-independence-in-private-sampling.pdf
-https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf
 https://mltheory.dev/p/spectral-gaussian-data-selection.pdf
 https://mltheory.dev/p/the-exact-privacy-cost-of-adaptive-queries-to-a-secret-model.pdf
 https://mltheory.dev/p/same-seed-same-sample-replicable-sampling-is-cheaper-than-learning.pdf
