@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What a Kink Costs Langevin Monte Carlo and How to Avoid It</title>
+<meta name="citation_title" content="What a Kink Costs Langevin Monte Carlo and How to Avoid It">
+<meta name="citation_publication_date" content="2026/12/30">
+<meta name="citation_online_date" content="2026/12/30">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.html">
+<meta name="description" content="How accurate is the unadjusted Langevin algorithm for a Bayesian lasso posterior or another density whose gradient jumps?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25795812">
+<link rel="canonical" href="https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.html">
+<meta name="DC.title" content="What a Kink Costs Langevin Monte Carlo and How to Avoid It">
+<meta name="DC.date" content="2026-12-30">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What a Kink Costs Langevin Monte Carlo and How to Avoid It">
+<meta property="og:url" content="https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.html">
+<meta property="og:description" content="How accurate is the unadjusted Langevin algorithm for a Bayesian lasso posterior or another density whose gradient jumps?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25795812">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "What a Kink Costs Langevin Monte Carlo and How to Avoid It", "name": "What a Kink Costs Langevin Monte Carlo and How to Avoid It", "abstract": "Bayesian lasso posteriors and other densities with an $\\ell_1$ penalty have a gradient that jumps. How much accuracy does the unadjusted Langevin algorithm lose at these jumps if one simply uses the subgradient? For $\\pi\\propto\\exp(-V(x)-\\sum_i\\lambda_i|x_i|)$ with $\\alpha I\\preceq\\nabla^2V\\preceq\\beta I$ and step size $h$ we prove that the stationary error in relative entropy is, up to a logarithm, at most of the order $\\beta^2h^2d+h^{3/2}\\Lambda$ plus a term of order $h^2$. Here $\\Lambda=\\sum_i\\lambda_i^2p_i$, and $p_i$ is the largest density of $x_i$ within a distance of order $\\sqrt h$ from the kink. The first term is the known error for smooth potentials and the second is the price of the kinks. The power $h^{3/2}$ is optimal if the coordinates are independent with $V(x)=\\frac12|x|^2$ and equal $\\lambda_i$. For these targets the total variation error has the order $\\sqrt d\\,h^{3/4}$ in high dimension, so that the step size must shrink like $\\varepsilon^{4/3}d^{-2/3}$ for an error $\\varepsilon$. The error comes from the position of the drift within a step. On a torus of any dimension, with dependent coordinates and convex or concave kinks on hyperplanes in any direction, we determine it exactly. If the drift acts after a fixed fraction $u$ of the noise, the relative entropy is asymptotically $c_uh^{3/2}\\Lambda$, now with the density at the kinks in $\\Lambda$ and with an explicit universal constant $c_u>0$, which is $0.2375$ for ULA and $0.0201$ for the midpoint. If the fraction is drawn at random, as in a known splitting scheme, the relative entropy is only of order $h^2$, as for smooth potentials. This repair costs no additional gradient. The same holds for box constraints with reflection, where the slope at the wall takes the place of $\\lambda_i$. Computations without sampling confirm the constants, also for targets on the line. At $h=0.01$ the random position reduces the relative entropy by a factor of about $28$, and on a Bayesian lasso posterior for the diabetes data the error near the kinks falls to a third at $h=0.04$.", "inLanguage": "en", "datePublished": "2026-12-30", "url": "https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.html", "mainEntityOfPage": "https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.pdf", "encodingFormat": "application/pdf"}, "keywords": ["unadjusted Langevin algorithm", "Langevin Monte Carlo", "subgradient", "Bayesian lasso", "nonsmooth potential", "l1 penalty", "discontinuous drift", "stationary bias", "relative entropy", "randomized midpoint", "reflected Langevin"], "identifier": "https://doi.org/10.5281/zenodo.25795812", "sameAs": ["https://doi.org/10.5281/zenodo.25795812", "https://github.com/andotheror/langevin-gradient-discontinuities"]}</script>
+<meta name="citation_keywords" content="unadjusted Langevin algorithm;Langevin Monte Carlo;subgradient;Bayesian lasso;nonsmooth potential;l1 penalty;discontinuous drift;stationary bias;relative entropy;randomized midpoint;reflected Langevin">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>What a Kink Costs Langevin Monte Carlo and How to Avoid It</h1>
+<p class="meta">December 30, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Bayesian lasso posteriors and other densities with an $\ell_1$ penalty have a gradient that jumps. How much accuracy does the unadjusted Langevin algorithm lose at these jumps if one simply uses the subgradient? For $\pi\propto\exp(-V(x)-\sum_i\lambda_i|x_i|)$ with $\alpha I\preceq\nabla^2V\preceq\beta I$ and step size $h$ we prove that the stationary error in relative entropy is, up to a logarithm, at most of the order $\beta^2h^2d+h^{3/2}\Lambda$ plus a term of order $h^2$. Here $\Lambda=\sum_i\lambda_i^2p_i$, and $p_i$ is the largest density of $x_i$ within a distance of order $\sqrt h$ from the kink. The first term is the known error for smooth potentials and the second is the price of the kinks. The power $h^{3/2}$ is optimal if the coordinates are independent with $V(x)=\frac12|x|^2$ and equal $\lambda_i$. For these targets the total variation error has the order $\sqrt d\,h^{3/4}$ in high dimension, so that the step size must shrink like $\varepsilon^{4/3}d^{-2/3}$ for an error $\varepsilon$. The error comes from the position of the drift within a step. On a torus of any dimension, with dependent coordinates and convex or concave kinks on hyperplanes in any direction, we determine it exactly. If the drift acts after a fixed fraction $u$ of the noise, the relative entropy is asymptotically $c_uh^{3/2}\Lambda$, now with the density at the kinks in $\Lambda$ and with an explicit universal constant $c_u&gt;0$, which is $0.2375$ for ULA and $0.0201$ for the midpoint. If the fraction is drawn at random, as in a known splitting scheme, the relative entropy is only of order $h^2$, as for smooth potentials. This repair costs no additional gradient. The same holds for box constraints with reflection, where the slope at the wall takes the place of $\lambda_i$. Computations without sampling confirm the constants, also for targets on the line. At $h=0.01$ the random position reduces the relative entropy by a factor of about $28$, and on a Bayesian lasso posterior for the diabetes data the error near the kinks falls to a third at $h=0.04$.</p>
+
+<p class="kw">Keywords: unadjusted Langevin algorithm, Langevin Monte Carlo, subgradient, Bayesian lasso, nonsmooth potential, l1 penalty, discontinuous drift, stationary bias, relative entropy, randomized midpoint, reflected Langevin</p>
+<p class="meta"><a href="https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25795812">doi:10.5281/zenodo.25795812</a> &middot; <a href="https://github.com/andotheror/langevin-gradient-discontinuities">GitHub repository</a></p>
+</body></html>
