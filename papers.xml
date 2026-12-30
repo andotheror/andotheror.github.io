@@ -13,6 +13,7 @@
   <url><loc>https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/jointly-private-bandits-with-public-action-sets.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -175,7 +176,6 @@
   <url><loc>https://mltheory.dev/p/the-price-of-rolling-coverage-in-online-conformal-prediction.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-calibration-cost-of-finding-all-outliers-with-false-discovery-control.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-choosing-which-nash-equilibrium-to-certify.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/stopping-early-halves-the-cost-of-uniformity-testing.html</loc><lastmod>2026-12-27</lastmod></url>
@@ -281,6 +281,7 @@
   <url><loc>https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/jointly-private-bandits-with-public-action-sets.pdf</loc><lastmod>2026-12-30</lastmod></url>
@@ -443,7 +444,6 @@
   <url><loc>https://mltheory.dev/p/the-price-of-rolling-coverage-in-online-conformal-prediction.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.pdf</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-calibration-cost-of-finding-all-outliers-with-false-discovery-control.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-choosing-which-nash-equilibrium-to-certify.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/stopping-early-halves-the-cost-of-uniformity-testing.pdf</loc><lastmod>2026-12-27</lastmod></url>
