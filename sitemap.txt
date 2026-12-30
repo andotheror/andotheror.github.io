@@ -1,4 +1,5 @@
 https://mltheory.dev/
+https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.html
 https://mltheory.dev/p/interaction-locally-private-testing.html
 https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html
@@ -163,7 +164,6 @@ https://mltheory.dev/p/the-price-of-covering-only-the-optimal-policy-in-offline-
 https://mltheory.dev/p/nonadaptive-list-replicability-for-coin-bias-estimation.html
 https://mltheory.dev/p/one-bit-or-many-the-price-of-fixing-a-reporting-channel-in-locally-private-contextual-bandits.html
 https://mltheory.dev/p/the-price-of-rolling-coverage-in-online-conformal-prediction.html
-https://mltheory.dev/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.html
 https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.html
 https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.html
 https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.html
@@ -177,6 +177,7 @@ https://mltheory.dev/p/exact-replicable-sampling-with-adaptive-stopping.html
 https://mltheory.dev/p/how-many-seeds-choosing-the-best-of-n-models-with-unknown-noise-levels.html
 https://mltheory.dev/p/the-query-complexity-of-auditing-replicability.html
 https://mltheory.dev/p/adaptive-fixed-size-group-testing.html
+https://mltheory.dev/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.html
 https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.html
 https://mltheory.dev/p/report-the-runner-up-correcting-best-of-n-results-when-n-is-unknown.html
 https://mltheory.dev/p/the-price-of-choosing-what-to-certify.html
@@ -259,6 +260,7 @@ https://mltheory.dev/p/dice-is-quadratic-jaccard-is-exponential-convex-calibrati
 https://mltheory.dev/p/sharp-root-anti-concentration-for-online-algorithm-configuration.html
 https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html
 https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html
+https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.pdf
 https://mltheory.dev/p/interaction-locally-private-testing.pdf
 https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf
@@ -423,7 +425,6 @@ https://mltheory.dev/p/the-price-of-covering-only-the-optimal-policy-in-offline-
 https://mltheory.dev/p/nonadaptive-list-replicability-for-coin-bias-estimation.pdf
 https://mltheory.dev/p/one-bit-or-many-the-price-of-fixing-a-reporting-channel-in-locally-private-contextual-bandits.pdf
 https://mltheory.dev/p/the-price-of-rolling-coverage-in-online-conformal-prediction.pdf
-https://mltheory.dev/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.pdf
 https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.pdf
 https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.pdf
 https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.pdf
@@ -437,6 +438,7 @@ https://mltheory.dev/p/exact-replicable-sampling-with-adaptive-stopping.pdf
 https://mltheory.dev/p/how-many-seeds-choosing-the-best-of-n-models-with-unknown-noise-levels.pdf
 https://mltheory.dev/p/the-query-complexity-of-auditing-replicability.pdf
 https://mltheory.dev/p/adaptive-fixed-size-group-testing.pdf
+https://mltheory.dev/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.pdf
 https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.pdf
 https://mltheory.dev/p/report-the-runner-up-correcting-best-of-n-results-when-n-is-unknown.pdf
 https://mltheory.dev/p/the-price-of-choosing-what-to-certify.pdf
