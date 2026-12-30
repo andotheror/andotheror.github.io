@@ -10,6 +10,7 @@
   <url><loc>https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/shrinking-the-constraint-set-removes-the-boundary-bias-of-projected-langevin-monte-carlo.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/fast-swap-agnostic-regression.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -36,7 +37,6 @@
   <url><loc>https://mltheory.dev/p/one-bit-cdf-estimation.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/locally-private-quantile-lists.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/small-loss-contextual-search.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-randomized-scheduling-with-a-predicted-order.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/sale-decision-audits.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/noisy-sorted-top-k.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -281,6 +281,7 @@
   <url><loc>https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/shrinking-the-constraint-set-removes-the-boundary-bias-of-projected-langevin-monte-carlo.pdf</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/fast-swap-agnostic-regression.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.pdf</loc><lastmod>2026-12-30</lastmod></url>
@@ -307,7 +308,6 @@
   <url><loc>https://mltheory.dev/p/one-bit-cdf-estimation.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/locally-private-quantile-lists.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/small-loss-contextual-search.pdf</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-randomized-scheduling-with-a-predicted-order.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/sale-decision-audits.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/noisy-sorted-top-k.pdf</loc><lastmod>2026-12-29</lastmod></url>

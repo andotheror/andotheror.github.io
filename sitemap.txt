@@ -8,6 +8,7 @@ https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibrat
 https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.html
 https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.html
 https://mltheory.dev/p/shrinking-the-constraint-set-removes-the-boundary-bias-of-projected-langevin-monte-carlo.html
+https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.html
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html
 https://mltheory.dev/p/fast-swap-agnostic-regression.html
 https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.html
@@ -34,7 +35,6 @@ https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxs
 https://mltheory.dev/p/one-bit-cdf-estimation.html
 https://mltheory.dev/p/locally-private-quantile-lists.html
 https://mltheory.dev/p/small-loss-contextual-search.html
-https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.html
 https://mltheory.dev/p/optimal-randomized-scheduling-with-a-predicted-order.html
 https://mltheory.dev/p/sale-decision-audits.html
 https://mltheory.dev/p/noisy-sorted-top-k.html
@@ -279,6 +279,7 @@ https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibrat
 https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.pdf
 https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.pdf
 https://mltheory.dev/p/shrinking-the-constraint-set-removes-the-boundary-bias-of-projected-langevin-monte-carlo.pdf
+https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.pdf
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf
 https://mltheory.dev/p/fast-swap-agnostic-regression.pdf
 https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.pdf
@@ -305,7 +306,6 @@ https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxs
 https://mltheory.dev/p/one-bit-cdf-estimation.pdf
 https://mltheory.dev/p/locally-private-quantile-lists.pdf
 https://mltheory.dev/p/small-loss-contextual-search.pdf
-https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.pdf
 https://mltheory.dev/p/optimal-randomized-scheduling-with-a-predicted-order.pdf
 https://mltheory.dev/p/sale-decision-audits.pdf
 https://mltheory.dev/p/noisy-sorted-top-k.pdf
