@@ -1,7 +1,6 @@
 https://mltheory.dev/
 https://mltheory.dev/p/private-hypothesis-selection-rounds.html
 https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.html
-https://mltheory.dev/p/interaction-locally-private-testing.html
 https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.html
 https://mltheory.dev/p/private-kolmogorov-smirnov-testing.html
 https://mltheory.dev/p/bandits-hidden-feedback-graphs.html
@@ -9,6 +8,7 @@ https://mltheory.dev/p/gaussian-experiment-local-privacy.html
 https://mltheory.dev/p/sharp-interval-regret.html
 https://mltheory.dev/p/critical-smooth-online-learning.html
 https://mltheory.dev/p/three-batch-median-selection.html
+https://mltheory.dev/p/interaction-locally-private-testing.html
 https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.html
 https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxskip.html
 https://mltheory.dev/p/one-bit-cdf-estimation.html
@@ -46,6 +46,7 @@ https://mltheory.dev/p/the-exponential-kl-boundary-in-robust-pac-learning.html
 https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.html
 https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.html
 https://mltheory.dev/p/smoothed-convex-gradient-learning.html
+https://mltheory.dev/p/bias-of-random-reshuffling-second-order-and-richardson-extrapolation.html
 https://mltheory.dev/p/minimax-missing-outcomes-known-strata.html
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.html
 https://mltheory.dev/p/the-confidence-curve-of-leave-one-out-cross-validation.html
@@ -259,7 +260,6 @@ https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-tr
 https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html
 https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf
 https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.pdf
-https://mltheory.dev/p/interaction-locally-private-testing.pdf
 https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.pdf
 https://mltheory.dev/p/private-kolmogorov-smirnov-testing.pdf
 https://mltheory.dev/p/bandits-hidden-feedback-graphs.pdf
@@ -267,6 +267,7 @@ https://mltheory.dev/p/gaussian-experiment-local-privacy.pdf
 https://mltheory.dev/p/sharp-interval-regret.pdf
 https://mltheory.dev/p/critical-smooth-online-learning.pdf
 https://mltheory.dev/p/three-batch-median-selection.pdf
+https://mltheory.dev/p/interaction-locally-private-testing.pdf
 https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.pdf
 https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxskip.pdf
 https://mltheory.dev/p/one-bit-cdf-estimation.pdf
@@ -304,6 +305,7 @@ https://mltheory.dev/p/the-exponential-kl-boundary-in-robust-pac-learning.pdf
 https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.pdf
 https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.pdf
 https://mltheory.dev/p/smoothed-convex-gradient-learning.pdf
+https://mltheory.dev/p/bias-of-random-reshuffling-second-order-and-richardson-extrapolation.pdf
 https://mltheory.dev/p/minimax-missing-outcomes-known-strata.pdf
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.pdf
 https://mltheory.dev/p/the-confidence-curve-of-leave-one-out-cross-validation.pdf

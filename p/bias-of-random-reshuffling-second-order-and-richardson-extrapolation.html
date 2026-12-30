@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Bias of Random Reshuffling to Second Order and Beyond</title>
+<meta name="citation_title" content="The Bias of Random Reshuffling to Second Order and Beyond">
+<meta name="citation_publication_date" content="2026/12/29">
+<meta name="citation_online_date" content="2026/12/29">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/bias-of-random-reshuffling-second-order-and-richardson-extrapolation.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/bias-of-random-reshuffling-second-order-and-richardson-extrapolation.html">
+<meta name="description" content="How large is the bias of SGD with random reshuffling and a constant step size, and how much of it does Richardson-Romberg extrapolation remove?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25781071">
+<link rel="canonical" href="https://mltheory.dev/p/bias-of-random-reshuffling-second-order-and-richardson-extrapolation.html">
+<meta name="DC.title" content="The Bias of Random Reshuffling to Second Order and Beyond">
+<meta name="DC.date" content="2026-12-29">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Bias of Random Reshuffling to Second Order and Beyond">
+<meta property="og:url" content="https://mltheory.dev/p/bias-of-random-reshuffling-second-order-and-richardson-extrapolation.html">
+<meta property="og:description" content="How large is the bias of SGD with random reshuffling and a constant step size, and how much of it does Richardson-Romberg extrapolation remove?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25781071">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "The Bias of Random Reshuffling to Second Order and Beyond", "name": "The Bias of Random Reshuffling to Second Order and Beyond", "abstract": "Stochastic gradient descent with random reshuffling and a constant step size $\\eta$ does not converge to the solution on average, but to a point at a distance of order $\\eta$. Richardson-Romberg extrapolation with the step sizes $\\eta$ and $2\\eta$ removes the leading term. A published theorem states that the remaining bias has the order $\\eta^3$, but a counterexample with two scalar quadratic functions is known. We determine what is true in general. For smooth quasi-strongly monotone finite sums, which include strongly convex minimization and games, we give the expansion of the bias with explicit coefficients of $\\eta$ and $\\eta^2$ and a remainder that does not depend on the dimension. The second coefficient contains the second derivatives and the variance of the points within an epoch. It grows in proportion to the number $n$ of components, so the bias after the extrapolation has the order $n\\eta^2$, and this is tight. We also give both coefficients for the stochastic extragradient method and for a variant with one additional gradient per epoch. We prove that an expansion to every order exists, so that $m$ step sizes give the bias $O(\\eta^m)$. This answers an open problem of a recent survey, which asks for the tight orders, the dependence on $n$ and the extension to extragradient methods. Finally we show when the higher order helps in a single run. For the average of one run of $K$ epochs two step sizes already improve the error from the order $\\frac1K$ to $K^{-3/2}$ up to logarithms, and our bound for more step sizes is not better. Deterministic computations without sampling confirm all coefficients.", "inLanguage": "en", "datePublished": "2026-12-29", "url": "https://mltheory.dev/p/bias-of-random-reshuffling-second-order-and-richardson-extrapolation.html", "mainEntityOfPage": "https://mltheory.dev/p/bias-of-random-reshuffling-second-order-and-richardson-extrapolation.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/bias-of-random-reshuffling-second-order-and-richardson-extrapolation.pdf", "encodingFormat": "application/pdf"}, "keywords": ["random reshuffling", "stochastic gradient descent", "constant step size", "bias expansion", "Richardson-Romberg extrapolation", "stochastic extragradient", "shuffling SGD", "minibatch order", "quasi-strongly monotone", "variational inequalities"], "identifier": "https://doi.org/10.5281/zenodo.25781071", "sameAs": ["https://doi.org/10.5281/zenodo.25781071", "https://github.com/andotheror/random-reshuffling-bias"]}</script>
+<meta name="citation_keywords" content="random reshuffling;stochastic gradient descent;constant step size;bias expansion;Richardson-Romberg extrapolation;stochastic extragradient;shuffling SGD;minibatch order;quasi-strongly monotone;variational inequalities">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>The Bias of Random Reshuffling to Second Order and Beyond</h1>
+<p class="meta">December 29, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Stochastic gradient descent with random reshuffling and a constant step size $\eta$ does not converge to the solution on average, but to a point at a distance of order $\eta$. Richardson-Romberg extrapolation with the step sizes $\eta$ and $2\eta$ removes the leading term. A published theorem states that the remaining bias has the order $\eta^3$, but a counterexample with two scalar quadratic functions is known. We determine what is true in general. For smooth quasi-strongly monotone finite sums, which include strongly convex minimization and games, we give the expansion of the bias with explicit coefficients of $\eta$ and $\eta^2$ and a remainder that does not depend on the dimension. The second coefficient contains the second derivatives and the variance of the points within an epoch. It grows in proportion to the number $n$ of components, so the bias after the extrapolation has the order $n\eta^2$, and this is tight. We also give both coefficients for the stochastic extragradient method and for a variant with one additional gradient per epoch. We prove that an expansion to every order exists, so that $m$ step sizes give the bias $O(\eta^m)$. This answers an open problem of a recent survey, which asks for the tight orders, the dependence on $n$ and the extension to extragradient methods. Finally we show when the higher order helps in a single run. For the average of one run of $K$ epochs two step sizes already improve the error from the order $\frac1K$ to $K^{-3/2}$ up to logarithms, and our bound for more step sizes is not better. Deterministic computations without sampling confirm all coefficients.</p>
+
+<p class="kw">Keywords: random reshuffling, stochastic gradient descent, constant step size, bias expansion, Richardson-Romberg extrapolation, stochastic extragradient, shuffling SGD, minibatch order, quasi-strongly monotone, variational inequalities</p>
+<p class="meta"><a href="https://mltheory.dev/p/bias-of-random-reshuffling-second-order-and-richardson-extrapolation.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25781071">doi:10.5281/zenodo.25781071</a> &middot; <a href="https://github.com/andotheror/random-reshuffling-bias">GitHub repository</a></p>
+</body></html>
