@@ -43,9 +43,9 @@ https://mltheory.dev/p/adaptive-apple-tasting.html
 https://mltheory.dev/p/the-exact-temperature-of-exponential-weight-aggregation.html
 https://mltheory.dev/p/optimal-early-termination-vector-search-stored-norm-query-order.html
 https://mltheory.dev/p/the-exponential-kl-boundary-in-robust-pac-learning.html
+https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.html
 https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.html
 https://mltheory.dev/p/smoothed-convex-gradient-learning.html
-https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.html
 https://mltheory.dev/p/minimax-missing-outcomes-known-strata.html
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.html
 https://mltheory.dev/p/the-confidence-curve-of-leave-one-out-cross-validation.html
@@ -301,9 +301,9 @@ https://mltheory.dev/p/adaptive-apple-tasting.pdf
 https://mltheory.dev/p/the-exact-temperature-of-exponential-weight-aggregation.pdf
 https://mltheory.dev/p/optimal-early-termination-vector-search-stored-norm-query-order.pdf
 https://mltheory.dev/p/the-exponential-kl-boundary-in-robust-pac-learning.pdf
+https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.pdf
 https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.pdf
 https://mltheory.dev/p/smoothed-convex-gradient-learning.pdf
-https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.pdf
 https://mltheory.dev/p/minimax-missing-outcomes-known-strata.pdf
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.pdf
 https://mltheory.dev/p/the-confidence-curve-of-leave-one-out-cross-validation.pdf
