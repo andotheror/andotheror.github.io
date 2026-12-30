@@ -7,6 +7,7 @@ https://mltheory.dev/p/interaction-locally-private-testing.html
 https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html
 https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.html
 https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.html
+https://mltheory.dev/p/three-batch-median-selection.html
 https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.html
 https://mltheory.dev/p/shrinking-the-constraint-set-removes-the-boundary-bias-of-projected-langevin-monte-carlo.html
 https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.html
@@ -34,7 +35,6 @@ https://mltheory.dev/p/critical-smooth-online-learning.html
 https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.html
 https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxskip.html
 https://mltheory.dev/p/one-bit-cdf-estimation.html
-https://mltheory.dev/p/three-batch-median-selection.html
 https://mltheory.dev/p/locally-private-quantile-lists.html
 https://mltheory.dev/p/small-loss-contextual-search.html
 https://mltheory.dev/p/optimal-randomized-scheduling-with-a-predicted-order.html
@@ -280,6 +280,7 @@ https://mltheory.dev/p/interaction-locally-private-testing.pdf
 https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf
 https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.pdf
 https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.pdf
+https://mltheory.dev/p/three-batch-median-selection.pdf
 https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.pdf
 https://mltheory.dev/p/shrinking-the-constraint-set-removes-the-boundary-bias-of-projected-langevin-monte-carlo.pdf
 https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.pdf
@@ -307,7 +308,6 @@ https://mltheory.dev/p/critical-smooth-online-learning.pdf
 https://mltheory.dev/p/price-of-a-kink-optimal-estimation-nested-expectations.pdf
 https://mltheory.dev/p/fixed-local-steps-accelerate-communication-scaffold-proxskip.pdf
 https://mltheory.dev/p/one-bit-cdf-estimation.pdf
-https://mltheory.dev/p/three-batch-median-selection.pdf
 https://mltheory.dev/p/locally-private-quantile-lists.pdf
 https://mltheory.dev/p/small-loss-contextual-search.pdf
 https://mltheory.dev/p/optimal-randomized-scheduling-with-a-predicted-order.pdf
