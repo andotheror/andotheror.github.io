@@ -9,6 +9,7 @@
   <url><loc>https://mltheory.dev/p/one-bit-private-means-all-norms.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/locally-private-rl-actions-as-signals.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/multiple-optimal-arms-rank-offset.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/langevin-sampling-with-infinite-variance-gradient-noise-needs-no-clipping.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/reporting-order-uniformity-testing.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -60,8 +61,8 @@
   <url><loc>https://mltheory.dev/p/more-chains-can-shorten-the-burn-in-of-reversible-mcmc.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/jointly-private-bandits-with-public-action-sets.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/bandits-hidden-feedback-graphs.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -308,6 +309,7 @@
   <url><loc>https://mltheory.dev/p/one-bit-private-means-all-norms.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/locally-private-rl-actions-as-signals.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/multiple-optimal-arms-rank-offset.pdf</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/langevin-sampling-with-infinite-variance-gradient-noise-needs-no-clipping.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/reporting-order-uniformity-testing.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf</loc><lastmod>2026-12-31</lastmod></url>
@@ -359,8 +361,8 @@
   <url><loc>https://mltheory.dev/p/more-chains-can-shorten-the-burn-in-of-reversible-mcmc.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.pdf</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/jointly-private-bandits-with-public-action-sets.pdf</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/bandits-hidden-feedback-graphs.pdf</loc><lastmod>2026-12-29</lastmod></url>

@@ -7,6 +7,7 @@ https://mltheory.dev/p/prefixes-private-linear-query-release.html
 https://mltheory.dev/p/one-bit-private-means-all-norms.html
 https://mltheory.dev/p/locally-private-rl-actions-as-signals.html
 https://mltheory.dev/p/multiple-optimal-arms-rank-offset.html
+https://mltheory.dev/p/langevin-sampling-with-infinite-variance-gradient-noise-needs-no-clipping.html
 https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.html
 https://mltheory.dev/p/reporting-order-uniformity-testing.html
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html
@@ -58,8 +59,8 @@ https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-i
 https://mltheory.dev/p/more-chains-can-shorten-the-burn-in-of-reversible-mcmc.html
 https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.html
 https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.html
-https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.html
 https://mltheory.dev/p/jointly-private-bandits-with-public-action-sets.html
+https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.html
 https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.html
 https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.html
 https://mltheory.dev/p/bandits-hidden-feedback-graphs.html
@@ -306,6 +307,7 @@ https://mltheory.dev/p/prefixes-private-linear-query-release.pdf
 https://mltheory.dev/p/one-bit-private-means-all-norms.pdf
 https://mltheory.dev/p/locally-private-rl-actions-as-signals.pdf
 https://mltheory.dev/p/multiple-optimal-arms-rank-offset.pdf
+https://mltheory.dev/p/langevin-sampling-with-infinite-variance-gradient-noise-needs-no-clipping.pdf
 https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.pdf
 https://mltheory.dev/p/reporting-order-uniformity-testing.pdf
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf
@@ -357,8 +359,8 @@ https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-i
 https://mltheory.dev/p/more-chains-can-shorten-the-burn-in-of-reversible-mcmc.pdf
 https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.pdf
 https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.pdf
-https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.pdf
 https://mltheory.dev/p/jointly-private-bandits-with-public-action-sets.pdf
+https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.pdf
 https://mltheory.dev/p/optimal-online-multicalibration-in-lp-for-all-p.pdf
 https://mltheory.dev/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.pdf
 https://mltheory.dev/p/bandits-hidden-feedback-graphs.pdf
