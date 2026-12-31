@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Sample Complexity of Smooth Multicalibration</title>
+<meta name="citation_title" content="The Sample Complexity of Smooth Multicalibration">
+<meta name="citation_publication_date" content="2026/12/31">
+<meta name="citation_online_date" content="2026/12/31">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.html">
+<meta name="description" content="How many samples does smooth multicalibration need, and how much does it save compared with full multicalibration?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25853266">
+<link rel="canonical" href="https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.html">
+<meta name="DC.title" content="The Sample Complexity of Smooth Multicalibration">
+<meta name="DC.date" content="2026-12-31">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Sample Complexity of Smooth Multicalibration">
+<meta property="og:url" content="https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.html">
+<meta property="og:description" content="How many samples does smooth multicalibration need, and how much does it save compared with full multicalibration?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25853266">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "The Sample Complexity of Smooth Multicalibration", "name": "The Sample Complexity of Smooth Multicalibration", "abstract": "A predictor is multicalibrated if its errors are uncorrelated with every function of its own prediction, on each of many groups. With $K$ classes this needs about $\\varepsilon^{-(K+1)}$ samples for the error $\\varepsilon$. Smooth multicalibration only asks for Lipschitz functions of the prediction. This is enough for users who react continuously to a forecast. We determine how many samples it saves, up to logarithmic factors. For the Lipschitz constant $1$ and a fixed number of classes the sample complexity is $\\varepsilon^{-\\max\\{2,(K+1)/2\\}}$. So smoothness halves the exponent for $K\\ge3$, and up to three classes there is no price for calibration beyond that for unbiased predictions on all groups. Before, the best upper bound was that for the full notion. For a general Lipschitz constant $\\Lambda\\le1/\\varepsilon$ the answer is the maximum of $\\Lambda^{K-1}\\varepsilon^{-2}$ and $(\\Lambda/\\varepsilon)^{(K+1)/2}$, which interpolates between the smooth and the full notion. We also treat Hölder continuous tests with any exponent $s\\le1$. As $s$ decreases to $0$ the exponent increases continuously to that of full multicalibration. The learner predicts on a coarse grid and rounds at random such that the mean is preserved. Against tests with exponent $s$ this costs only $r^{1+s}$ on a grid of width $r$. Rounding to the nearest point can cost $r$, and our bound for it has a larger exponent for $K\\ge4$. A deterministic predictor attains the same rate, since it is enough to round once for each context, if frequent contexts are treated separately. The matching lower bound holds for randomized predictors, small $\\varepsilon$ and families of polylogarithmic or larger size. The number of groups enters only through an additional term $\\varepsilon^{-2}\\log|\\mathcal G|$, as for multiaccuracy.", "inLanguage": "en", "datePublished": "2026-12-31", "url": "https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.html", "mainEntityOfPage": "https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.pdf", "encodingFormat": "application/pdf"}, "keywords": ["smooth multicalibration", "multicalibration", "smooth calibration", "multiaccuracy", "sample complexity", "multiclass calibration", "Lipschitz tests", "Hölder functions", "randomized rounding", "deterministic predictors", "quantal response", "algorithmic fairness"], "identifier": "https://doi.org/10.5281/zenodo.25853266", "sameAs": ["https://doi.org/10.5281/zenodo.25853266", "https://github.com/andotheror/smooth-multicalibration-sample-complexity"]}</script>
+<meta name="citation_keywords" content="smooth multicalibration;multicalibration;smooth calibration;multiaccuracy;sample complexity;multiclass calibration;Lipschitz tests;Hölder functions;randomized rounding;deterministic predictors;quantal response;algorithmic fairness">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>The Sample Complexity of Smooth Multicalibration</h1>
+<p class="meta">December 31, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">A predictor is multicalibrated if its errors are uncorrelated with every function of its own prediction, on each of many groups. With $K$ classes this needs about $\varepsilon^{-(K+1)}$ samples for the error $\varepsilon$. Smooth multicalibration only asks for Lipschitz functions of the prediction. This is enough for users who react continuously to a forecast. We determine how many samples it saves, up to logarithmic factors. For the Lipschitz constant $1$ and a fixed number of classes the sample complexity is $\varepsilon^{-\max\{2,(K+1)/2\}}$. So smoothness halves the exponent for $K\ge3$, and up to three classes there is no price for calibration beyond that for unbiased predictions on all groups. Before, the best upper bound was that for the full notion. For a general Lipschitz constant $\Lambda\le1/\varepsilon$ the answer is the maximum of $\Lambda^{K-1}\varepsilon^{-2}$ and $(\Lambda/\varepsilon)^{(K+1)/2}$, which interpolates between the smooth and the full notion. We also treat Hölder continuous tests with any exponent $s\le1$. As $s$ decreases to $0$ the exponent increases continuously to that of full multicalibration. The learner predicts on a coarse grid and rounds at random such that the mean is preserved. Against tests with exponent $s$ this costs only $r^{1+s}$ on a grid of width $r$. Rounding to the nearest point can cost $r$, and our bound for it has a larger exponent for $K\ge4$. A deterministic predictor attains the same rate, since it is enough to round once for each context, if frequent contexts are treated separately. The matching lower bound holds for randomized predictors, small $\varepsilon$ and families of polylogarithmic or larger size. The number of groups enters only through an additional term $\varepsilon^{-2}\log|\mathcal G|$, as for multiaccuracy.</p>
+
+<p class="kw">Keywords: smooth multicalibration, multicalibration, smooth calibration, multiaccuracy, sample complexity, multiclass calibration, Lipschitz tests, Hölder functions, randomized rounding, deterministic predictors, quantal response, algorithmic fairness</p>
+<p class="meta"><a href="https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25853266">doi:10.5281/zenodo.25853266</a> &middot; <a href="https://github.com/andotheror/smooth-multicalibration-sample-complexity">GitHub repository</a></p>
+</body></html>
