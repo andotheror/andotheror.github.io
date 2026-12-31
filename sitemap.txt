@@ -5,6 +5,7 @@ https://mltheory.dev/p/the-logarithmic-price-of-bandit-feedback-binary-policies-
 https://mltheory.dev/p/interaction-locally-private-testing.html
 https://mltheory.dev/p/private-kolmogorov-smirnov-testing.html
 https://mltheory.dev/p/prefixes-private-linear-query-release.html
+https://mltheory.dev/p/when-does-multicalibration-need-randomized-predictions-sample-complexity-for-every-lp-error.html
 https://mltheory.dev/p/one-bit-private-means-all-norms.html
 https://mltheory.dev/p/locally-private-rl-actions-as-signals.html
 https://mltheory.dev/p/multiple-optimal-arms-rank-offset.html
@@ -314,6 +315,7 @@ https://mltheory.dev/p/the-logarithmic-price-of-bandit-feedback-binary-policies-
 https://mltheory.dev/p/interaction-locally-private-testing.pdf
 https://mltheory.dev/p/private-kolmogorov-smirnov-testing.pdf
 https://mltheory.dev/p/prefixes-private-linear-query-release.pdf
+https://mltheory.dev/p/when-does-multicalibration-need-randomized-predictions-sample-complexity-for-every-lp-error.pdf
 https://mltheory.dev/p/one-bit-private-means-all-norms.pdf
 https://mltheory.dev/p/locally-private-rl-actions-as-signals.pdf
 https://mltheory.dev/p/multiple-optimal-arms-rank-offset.pdf
