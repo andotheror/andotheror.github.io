@@ -16,6 +16,7 @@ https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html
 https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.html
 https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.html
 https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-finite-sample-guarantees.html
+https://mltheory.dev/p/second-order-total-variation-bias-with-one-gradient-per-step-the-leimkuhler-matthews-method.html
 https://mltheory.dev/p/testing-the-cluster-assumption-a-sharp-tradeoff-between-labels-and-unlabeled-data.html
 https://mltheory.dev/p/the-price-of-nonconvexity-in-smoothed-online-optimization.html
 https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.html
@@ -324,6 +325,7 @@ https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf
 https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.pdf
 https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.pdf
 https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-finite-sample-guarantees.pdf
+https://mltheory.dev/p/second-order-total-variation-bias-with-one-gradient-per-step-the-leimkuhler-matthews-method.pdf
 https://mltheory.dev/p/testing-the-cluster-assumption-a-sharp-tradeoff-between-labels-and-unlabeled-data.pdf
 https://mltheory.dev/p/the-price-of-nonconvexity-in-smoothed-online-optimization.pdf
 https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.pdf

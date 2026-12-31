@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Second-Order Total Variation Bias with One Gradient per Step: The Leimkuhler–Matthews Method</title>
+<meta name="citation_title" content="Second-Order Total Variation Bias with One Gradient per Step: The Leimkuhler–Matthews Method">
+<meta name="citation_publication_date" content="2026/12/31">
+<meta name="citation_online_date" content="2026/12/31">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/second-order-total-variation-bias-with-one-gradient-per-step-the-leimkuhler-matthews-method.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/second-order-total-variation-bias-with-one-gradient-per-step-the-leimkuhler-matthews-method.html">
+<meta name="description" content="How biased is the Leimkuhler–Matthews method, the variant of the unadjusted Langevin algorithm (ULA) that averages two consecutive noise vectors, in high dimension?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25848202">
+<link rel="canonical" href="https://mltheory.dev/p/second-order-total-variation-bias-with-one-gradient-per-step-the-leimkuhler-matthews-method.html">
+<meta name="DC.title" content="Second-Order Total Variation Bias with One Gradient per Step: The Leimkuhler–Matthews Method">
+<meta name="DC.date" content="2026-12-31">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Second-Order Total Variation Bias with One Gradient per Step: The Leimkuhler–Matthews Method">
+<meta property="og:url" content="https://mltheory.dev/p/second-order-total-variation-bias-with-one-gradient-per-step-the-leimkuhler-matthews-method.html">
+<meta property="og:description" content="How biased is the Leimkuhler–Matthews method, the variant of the unadjusted Langevin algorithm (ULA) that averages two consecutive noise vectors, in high dimension?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25848202">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Second-Order Total Variation Bias with One Gradient per Step: The Leimkuhler–Matthews Method", "name": "Second-Order Total Variation Bias with One Gradient per Step: The Leimkuhler–Matthews Method", "abstract": "The Leimkuhler--Matthews method samples from a density $\\pi\\propto e^{-V}$ on $\\mathbb R^d$ like the unadjusted Langevin algorithm, but it averages two consecutive Gaussian vectors in each step. It is known that this free change raises the order of the bias of smooth averages in the step size $h$ from one to two. We prove that it has the same effect for the total variation distance, with an explicit dependence on the dimension. Let $V$ be strongly convex, smooth, and a sum of terms in which every coordinate interacts with a bounded number of others. If $h^3d$ is at most a constant, the total variation error in the stationary phase is of order $h^2\\sqrt d$. So about $d^{1/3}+d^{1/4}\\varepsilon^{-1/2}$ gradients give the accuracy $\\varepsilon$ up to logarithms. The known bounds for the unadjusted Langevin algorithm need about $\\sqrt d/\\varepsilon$. The order $h^2\\sqrt d$ is sharp for every product of equal factors that is not Gaussian. The proof is short. Given the point at which the gradient is evaluated, the states before and after a step are almost exchangeable. The logarithm of the ratio of their joint densities starts at order $h^{3/2}$, its odd orders have mean zero, and its mean at order $h^2$ cancels identically. Numerical computations for product targets with up to $4000$ coordinates and simulations of an interacting chain confirm the order, and a logistic regression posterior shows the same gain. At $h=0.1$ and $d=1000$ the total variation bias of the first target is $0.04$, compared with $0.83$ for the unadjusted Langevin algorithm.", "inLanguage": "en", "datePublished": "2026-12-31", "url": "https://mltheory.dev/p/second-order-total-variation-bias-with-one-gradient-per-step-the-leimkuhler-matthews-method.html", "mainEntityOfPage": "https://mltheory.dev/p/second-order-total-variation-bias-with-one-gradient-per-step-the-leimkuhler-matthews-method.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/second-order-total-variation-bias-with-one-gradient-per-step-the-leimkuhler-matthews-method.pdf", "encodingFormat": "application/pdf"}, "keywords": ["Leimkuhler-Matthews method", "Langevin Monte Carlo", "unadjusted Langevin algorithm", "ULA", "total variation", "discretization bias", "second-order integrator", "high-dimensional sampling", "log-concave sampling", "molecular dynamics", "Bayesian inference"], "identifier": "https://doi.org/10.5281/zenodo.25848202", "sameAs": ["https://doi.org/10.5281/zenodo.25848202", "https://github.com/andotheror/leimkuhler-matthews-total-variation-bias"]}</script>
+<meta name="citation_keywords" content="Leimkuhler-Matthews method;Langevin Monte Carlo;unadjusted Langevin algorithm;ULA;total variation;discretization bias;second-order integrator;high-dimensional sampling;log-concave sampling;molecular dynamics;Bayesian inference">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Second-Order Total Variation Bias with One Gradient per Step: The Leimkuhler–Matthews Method</h1>
+<p class="meta">December 31, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">The Leimkuhler--Matthews method samples from a density $\pi\propto e^{-V}$ on $\mathbb R^d$ like the unadjusted Langevin algorithm, but it averages two consecutive Gaussian vectors in each step. It is known that this free change raises the order of the bias of smooth averages in the step size $h$ from one to two. We prove that it has the same effect for the total variation distance, with an explicit dependence on the dimension. Let $V$ be strongly convex, smooth, and a sum of terms in which every coordinate interacts with a bounded number of others. If $h^3d$ is at most a constant, the total variation error in the stationary phase is of order $h^2\sqrt d$. So about $d^{1/3}+d^{1/4}\varepsilon^{-1/2}$ gradients give the accuracy $\varepsilon$ up to logarithms. The known bounds for the unadjusted Langevin algorithm need about $\sqrt d/\varepsilon$. The order $h^2\sqrt d$ is sharp for every product of equal factors that is not Gaussian. The proof is short. Given the point at which the gradient is evaluated, the states before and after a step are almost exchangeable. The logarithm of the ratio of their joint densities starts at order $h^{3/2}$, its odd orders have mean zero, and its mean at order $h^2$ cancels identically. Numerical computations for product targets with up to $4000$ coordinates and simulations of an interacting chain confirm the order, and a logistic regression posterior shows the same gain. At $h=0.1$ and $d=1000$ the total variation bias of the first target is $0.04$, compared with $0.83$ for the unadjusted Langevin algorithm.</p>
+
+<p class="kw">Keywords: Leimkuhler-Matthews method, Langevin Monte Carlo, unadjusted Langevin algorithm, ULA, total variation, discretization bias, second-order integrator, high-dimensional sampling, log-concave sampling, molecular dynamics, Bayesian inference</p>
+<p class="meta"><a href="https://mltheory.dev/p/second-order-total-variation-bias-with-one-gradient-per-step-the-leimkuhler-matthews-method.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25848202">doi:10.5281/zenodo.25848202</a> &middot; <a href="https://github.com/andotheror/leimkuhler-matthews-total-variation-bias">GitHub repository</a></p>
+</body></html>
