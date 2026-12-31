@@ -12,6 +12,7 @@ https://mltheory.dev/p/reporting-order-uniformity-testing.html
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html
 https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.html
 https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-finite-sample-guarantees.html
+https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.html
 https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.html
 https://mltheory.dev/p/replicable-cdf-wasserstein-estimation.html
 https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.html
@@ -46,8 +47,8 @@ https://mltheory.dev/p/three-batch-median-selection.html
 https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.html
 https://mltheory.dev/p/shrinking-the-constraint-set-removes-the-boundary-bias-of-projected-langevin-monte-carlo.html
 https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.html
-https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.html
 https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.html
+https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.html
 https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.html
 https://mltheory.dev/p/the-temperature-of-low-precision-langevin-dynamics.html
 https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.html
@@ -182,7 +183,6 @@ https://mltheory.dev/p/radial-packing-characterizes-time-uniform-estimation.html
 https://mltheory.dev/p/robust-gaussian-estimation-from-unequal-reports.html
 https://mltheory.dev/p/testing-closeness-and-reversibility-of-rapidly-mixing-markov-chains.html
 https://mltheory.dev/p/markov-context-sample-complexity.html
-https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.html
 https://mltheory.dev/p/rank-audit-best-of-n.html
 https://mltheory.dev/p/realized-multiclass-u-calibration-uniform-regret-and-a-three-label-separation.html
 https://mltheory.dev/p/the-price-of-rounds-for-estimating-rare-coin-mixtures.html
@@ -311,6 +311,7 @@ https://mltheory.dev/p/reporting-order-uniformity-testing.pdf
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf
 https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.pdf
 https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-finite-sample-guarantees.pdf
+https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.pdf
 https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.pdf
 https://mltheory.dev/p/replicable-cdf-wasserstein-estimation.pdf
 https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.pdf
@@ -345,8 +346,8 @@ https://mltheory.dev/p/three-batch-median-selection.pdf
 https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.pdf
 https://mltheory.dev/p/shrinking-the-constraint-set-removes-the-boundary-bias-of-projected-langevin-monte-carlo.pdf
 https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.pdf
-https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.pdf
 https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.pdf
+https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.pdf
 https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.pdf
 https://mltheory.dev/p/the-temperature-of-low-precision-langevin-dynamics.pdf
 https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.pdf
@@ -481,7 +482,6 @@ https://mltheory.dev/p/radial-packing-characterizes-time-uniform-estimation.pdf
 https://mltheory.dev/p/robust-gaussian-estimation-from-unequal-reports.pdf
 https://mltheory.dev/p/testing-closeness-and-reversibility-of-rapidly-mixing-markov-chains.pdf
 https://mltheory.dev/p/markov-context-sample-complexity.pdf
-https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.pdf
 https://mltheory.dev/p/rank-audit-best-of-n.pdf
 https://mltheory.dev/p/realized-multiclass-u-calibration-uniform-regret-and-a-three-label-separation.pdf
 https://mltheory.dev/p/the-price-of-rounds-for-estimating-rare-coin-mixtures.pdf
