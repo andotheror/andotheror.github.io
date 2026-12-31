@@ -5,6 +5,7 @@ https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-princi
 https://mltheory.dev/p/what-step-size-schedules-can-and-cannot-do-for-random-reshuffling.html
 https://mltheory.dev/p/interaction-locally-private-testing.html
 https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html
+https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html
 https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.html
 https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.html
 https://mltheory.dev/p/three-batch-median-selection.html
@@ -17,7 +18,6 @@ https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risk
 https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.html
 https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.html
 https://mltheory.dev/p/the-temperature-of-low-precision-langevin-dynamics.html
-https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html
 https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.html
 https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.html
 https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.html
@@ -282,6 +282,7 @@ https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-princi
 https://mltheory.dev/p/what-step-size-schedules-can-and-cannot-do-for-random-reshuffling.pdf
 https://mltheory.dev/p/interaction-locally-private-testing.pdf
 https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf
+https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf
 https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.pdf
 https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.pdf
 https://mltheory.dev/p/three-batch-median-selection.pdf
@@ -294,7 +295,6 @@ https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risk
 https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.pdf
 https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.pdf
 https://mltheory.dev/p/the-temperature-of-low-precision-langevin-dynamics.pdf
-https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf
 https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.pdf
 https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.pdf
 https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.pdf
