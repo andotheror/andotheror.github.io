@@ -23,6 +23,7 @@ https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-s
 https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.html
 https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.html
 https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.html
+https://mltheory.dev/p/more-chains-can-shorten-the-burn-in-of-reversible-mcmc.html
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html
 https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.html
 https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.html
@@ -299,6 +300,7 @@ https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-s
 https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.pdf
 https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.pdf
 https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.pdf
+https://mltheory.dev/p/more-chains-can-shorten-the-burn-in-of-reversible-mcmc.pdf
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf
 https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.pdf
 https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.pdf
