@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparing Two Models by Average Precision: How Many Positives Does a Shared Test Set Need?</title>
+<meta name="citation_title" content="Comparing Two Models by Average Precision: How Many Positives Does a Shared Test Set Need?">
+<meta name="citation_publication_date" content="2026/12/31">
+<meta name="citation_online_date" content="2026/12/31">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.html">
+<meta name="description" content="How many positive examples does a shared test set need to compare two models by average precision (AUPRC)?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25837875">
+<link rel="canonical" href="https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.html">
+<meta name="DC.title" content="Comparing Two Models by Average Precision: How Many Positives Does a Shared Test Set Need?">
+<meta name="DC.date" content="2026-12-31">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Comparing Two Models by Average Precision: How Many Positives Does a Shared Test Set Need?">
+<meta property="og:url" content="https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.html">
+<meta property="og:description" content="How many positive examples does a shared test set need to compare two models by average precision (AUPRC)?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25837875">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Comparing Two Models by Average Precision: How Many Positives Does a Shared Test Set Need?", "name": "Comparing Two Models by Average Precision: How Many Positives Does a Shared Test Set Need?", "abstract": "Two models are usually compared by the difference of their average precisions on a shared test set. How many positive examples does this comparison need? For a single model the variance is at most $0.3876/\\kappa$ to first order, where $\\kappa$ is the expected number of positives. We show that for the difference the sharp constant is $1.198\\pm0.006$. This is more than three times the constant for one model, and more than for two separate test sets of the same size. With a fixed number of labels, sharing them is still never worse to first order than splitting them. A nearly worst case is natural. Two equally good models find complementary halves of the positives. The upper bound uses an inequality for pairs that is tight on this example, and certificates in exact rational arithmetic. It holds for every finite test set up to a term of order $\\log^2\\kappa/\\kappa^2$, and $4900$ expected positives guarantee an error of at most $0.05$ with probability 95% for every pair of models at a prevalence of 1%. Comparisons become much cheaper when the models are nearly identical. If the two rankings coincide after some examples are removed, whose number is $\\varepsilon$ times the number of positives, then the constant falls to the order $\\varepsilon\\log^2(1/\\varepsilon)$, and this order is sharp. In experiments with rare classes, models of the same task gained from the shared test set in all $60$ comparisons. Models that specialize in different subtypes of the positives lost in all $8$ comparisons, with up to $1.76$ times the variance of separate test sets. For a pair of models the exact paired leave-one-out interval has asymptotically correct coverage, and it was reliable in both situations.", "inLanguage": "en", "datePublished": "2026-12-31", "url": "https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.html", "mainEntityOfPage": "https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.pdf", "encodingFormat": "application/pdf"}, "keywords": ["average precision", "AUPRC", "model comparison", "paired test", "shared test set", "benchmark", "confidence interval", "sample size", "class imbalance", "rare events", "precision-recall curve", "jackknife", "statistical significance"], "identifier": "https://doi.org/10.5281/zenodo.25837875", "sameAs": ["https://doi.org/10.5281/zenodo.25837875", "https://github.com/andotheror/comparing-models-average-precision"]}</script>
+<meta name="citation_keywords" content="average precision;AUPRC;model comparison;paired test;shared test set;benchmark;confidence interval;sample size;class imbalance;rare events;precision-recall curve;jackknife;statistical significance">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Comparing Two Models by Average Precision: How Many Positives Does a Shared Test Set Need?</h1>
+<p class="meta">December 31, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Two models are usually compared by the difference of their average precisions on a shared test set. How many positive examples does this comparison need? For a single model the variance is at most $0.3876/\kappa$ to first order, where $\kappa$ is the expected number of positives. We show that for the difference the sharp constant is $1.198\pm0.006$. This is more than three times the constant for one model, and more than for two separate test sets of the same size. With a fixed number of labels, sharing them is still never worse to first order than splitting them. A nearly worst case is natural. Two equally good models find complementary halves of the positives. The upper bound uses an inequality for pairs that is tight on this example, and certificates in exact rational arithmetic. It holds for every finite test set up to a term of order $\log^2\kappa/\kappa^2$, and $4900$ expected positives guarantee an error of at most $0.05$ with probability 95% for every pair of models at a prevalence of 1%. Comparisons become much cheaper when the models are nearly identical. If the two rankings coincide after some examples are removed, whose number is $\varepsilon$ times the number of positives, then the constant falls to the order $\varepsilon\log^2(1/\varepsilon)$, and this order is sharp. In experiments with rare classes, models of the same task gained from the shared test set in all $60$ comparisons. Models that specialize in different subtypes of the positives lost in all $8$ comparisons, with up to $1.76$ times the variance of separate test sets. For a pair of models the exact paired leave-one-out interval has asymptotically correct coverage, and it was reliable in both situations.</p>
+
+<p class="kw">Keywords: average precision, AUPRC, model comparison, paired test, shared test set, benchmark, confidence interval, sample size, class imbalance, rare events, precision-recall curve, jackknife, statistical significance</p>
+<p class="meta"><a href="https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25837875">doi:10.5281/zenodo.25837875</a> &middot; <a href="https://github.com/andotheror/comparing-models-average-precision">GitHub repository</a></p>
+</body></html>
