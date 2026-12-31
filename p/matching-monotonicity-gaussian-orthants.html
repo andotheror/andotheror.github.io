@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sharp Tests for One-Sided Violations on Matchings and Gaussian Orthants</title>
+<meta name="citation_title" content="Sharp Tests for One-Sided Violations on Matchings and Gaussian Orthants">
+<meta name="citation_publication_date" content="2026/12/31">
+<meta name="citation_online_date" content="2026/12/31">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.html">
+<meta name="description" content="How many samples suffice to test inequalities between disjoint pairs of probabilities, and how does the same test handle Gaussian observations?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25836769">
+<link rel="canonical" href="https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.html">
+<meta name="DC.title" content="Sharp Tests for One-Sided Violations on Matchings and Gaussian Orthants">
+<meta name="DC.date" content="2026-12-31">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Sharp Tests for One-Sided Violations on Matchings and Gaussian Orthants">
+<meta property="og:url" content="https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.html">
+<meta property="og:description" content="How many samples suffice to test inequalities between disjoint pairs of probabilities, and how does the same test handle Gaussian observations?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25836769">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Sharp Tests for One-Sided Violations on Matchings and Gaussian Orthants", "name": "Sharp Tests for One-Sided Violations on Matchings and Gaussian Orthants", "abstract": "A distribution on k disjoint ordered pairs is monotone if the second outcome in every pair is at least as likely as the first. We show that testing monotonicity at total variation separation ε requires and suffices to use order k/(ε log k)+k/(ε² log³ k) observations, for all sufficiently small ε and k ≥ 2. The known constant-separation rate thus has two different continuations as accuracy increases. The crossover occurs at ε ≍ 1/log² k. For the upper bound a pilot sample localizes each probability difference. On the resulting intervals we estimate polynomials that stay bounded on the null side but grow quadratically in degree per unit violation. For the lower bound, a sparse construction with bounded average mass gives the first term. For the second, even with equal known pair masses, a positive atom outside a quadratic grid can be hidden by matching moments on the null side. The rate also governs the worst case over bounded-degree height-two orders. In the Gaussian sequence model, a single test attains the minimax separation from the negative orthant simultaneously in every ℓ_p norm, matching the earlier Euclidean lower bound. We characterize the radius for arbitrary known unequal variances as a norm of the ranked noise levels with explicit logarithmic weights.", "inLanguage": "en", "datePublished": "2026-12-31", "url": "https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.html", "mainEntityOfPage": "https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.pdf", "encodingFormat": "application/pdf"}, "keywords": ["distribution testing", "monotonicity", "matching poset", "Gaussian orthant", "heteroscedastic Gaussian sequence", "minimax rates", "polynomial approximation"], "identifier": "https://doi.org/10.5281/zenodo.25836769", "sameAs": ["https://doi.org/10.5281/zenodo.25836769", "https://github.com/andotheror/matching-monotonicity-gaussian-orthants"]}</script>
+<meta name="citation_keywords" content="distribution testing;monotonicity;matching poset;Gaussian orthant;heteroscedastic Gaussian sequence;minimax rates;polynomial approximation">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Sharp Tests for One-Sided Violations on Matchings and Gaussian Orthants</h1>
+<p class="meta">December 31, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">A distribution on k disjoint ordered pairs is monotone if the second outcome in every pair is at least as likely as the first. We show that testing monotonicity at total variation separation ε requires and suffices to use order k/(ε log k)+k/(ε² log³ k) observations, for all sufficiently small ε and k ≥ 2. The known constant-separation rate thus has two different continuations as accuracy increases. The crossover occurs at ε ≍ 1/log² k. For the upper bound a pilot sample localizes each probability difference. On the resulting intervals we estimate polynomials that stay bounded on the null side but grow quadratically in degree per unit violation. For the lower bound, a sparse construction with bounded average mass gives the first term. For the second, even with equal known pair masses, a positive atom outside a quadratic grid can be hidden by matching moments on the null side. The rate also governs the worst case over bounded-degree height-two orders. In the Gaussian sequence model, a single test attains the minimax separation from the negative orthant simultaneously in every ℓ_p norm, matching the earlier Euclidean lower bound. We characterize the radius for arbitrary known unequal variances as a norm of the ranked noise levels with explicit logarithmic weights.</p>
+
+<p class="kw">Keywords: distribution testing, monotonicity, matching poset, Gaussian orthant, heteroscedastic Gaussian sequence, minimax rates, polynomial approximation</p>
+<p class="meta"><a href="https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25836769">doi:10.5281/zenodo.25836769</a> &middot; <a href="https://github.com/andotheror/matching-monotonicity-gaussian-orthants">GitHub repository</a></p>
+</body></html>

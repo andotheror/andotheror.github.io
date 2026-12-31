@@ -4,18 +4,27 @@
   <url><loc>https://mltheory.dev/p/private-hypothesis-selection-rounds.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/interaction-locally-private-testing.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-kolmogorov-smirnov-testing.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/locally-private-rl-actions-as-signals.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/multiple-optimal-arms-rank-offset.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-finite-sample-guarantees.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/fast-swap-agnostic-regression.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/block-preview-online-learning.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-large-should-a-shuffle-buffer-be-convergence-rates-of-sgd.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/fast-answers-pure-exploration.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/fixed-confidence-to-fixed-budget.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/one-bit-private-mean-estimation.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/testing-conditional-models.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/one-positive-reference.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/batch-active-learning-unspecified-confidence.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/jackknife-plus-joint-laws.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -63,7 +72,6 @@
   <url><loc>https://mltheory.dev/p/decision-value-sample-complexity.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/shared-randomness-replicable-estimation.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/certifying-coverage-covariate-shift.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/unsigned-errors-online-regression.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -168,7 +176,6 @@
   <url><loc>https://mltheory.dev/p/radial-packing-characterizes-time-uniform-estimation.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/robust-gaussian-estimation-from-unequal-reports.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/testing-closeness-and-reversibility-of-rapidly-mixing-markov-chains.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/markov-context-sample-complexity.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/rank-audit-best-of-n.html</loc><lastmod>2026-12-27</lastmod></url>
@@ -289,18 +296,27 @@
   <url><loc>https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/interaction-locally-private-testing.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-kolmogorov-smirnov-testing.pdf</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/locally-private-rl-actions-as-signals.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/multiple-optimal-arms-rank-offset.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-finite-sample-guarantees.pdf</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/fast-swap-agnostic-regression.pdf</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/block-preview-online-learning.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-large-should-a-shuffle-buffer-be-convergence-rates-of-sgd.pdf</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/fast-answers-pure-exploration.pdf</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/fixed-confidence-to-fixed-budget.pdf</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/one-bit-private-mean-estimation.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.pdf</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.pdf</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/testing-conditional-models.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/one-positive-reference.pdf</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/batch-active-learning-unspecified-confidence.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/jackknife-plus-joint-laws.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf</loc><lastmod>2026-12-30</lastmod></url>
@@ -348,7 +364,6 @@
   <url><loc>https://mltheory.dev/p/decision-value-sample-complexity.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/shared-randomness-replicable-estimation.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/certifying-coverage-covariate-shift.pdf</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/unsigned-errors-online-regression.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.pdf</loc><lastmod>2026-12-29</lastmod></url>
@@ -453,7 +468,6 @@
   <url><loc>https://mltheory.dev/p/radial-packing-characterizes-time-uniform-estimation.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/robust-gaussian-estimation-from-unequal-reports.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/testing-closeness-and-reversibility-of-rapidly-mixing-markov-chains.pdf</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/markov-context-sample-complexity.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/rank-audit-best-of-n.pdf</loc><lastmod>2026-12-27</lastmod></url>

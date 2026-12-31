@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sharp Batch Active Learning and the Price of Unspecified Confidence</title>
+<meta name="citation_title" content="Sharp Batch Active Learning and the Price of Unspecified Confidence">
+<meta name="citation_publication_date" content="2026/12/31">
+<meta name="citation_online_date" content="2026/12/31">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/batch-active-learning-unspecified-confidence.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/batch-active-learning-unspecified-confidence.html">
+<meta name="description" content="How much accuracy does a batch active learner lose if it must serve all confidence levels with one output?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25836737">
+<link rel="canonical" href="https://mltheory.dev/p/batch-active-learning-unspecified-confidence.html">
+<meta name="DC.title" content="Sharp Batch Active Learning and the Price of Unspecified Confidence">
+<meta name="DC.date" content="2026-12-31">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Sharp Batch Active Learning and the Price of Unspecified Confidence">
+<meta property="og:url" content="https://mltheory.dev/p/batch-active-learning-unspecified-confidence.html">
+<meta property="og:description" content="How much accuracy does a batch active learner lose if it must serve all confidence levels with one output?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25836737">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Sharp Batch Active Learning and the Price of Unspecified Confidence", "name": "Sharp Batch Active Learning and the Price of Unspecified Confidence", "abstract": "Can one active learner attain the optimal error at every confidence level? For thresholds we determine the exact order of the penalty for committing to one strategy and output. Suppose excess risk grows at least as disagreement to the power 1+a, where a>0, and put β=1/(1+2a). With n labels from a pool of M examples in any fixed number r ≥ 2 of batches, the worst-case disagreement radius inflates by a factor of order (1+log min{n,M/n})^(β^(r−1)). Only the second batch needs to pay for all scales. Later batches exploit the observed movement of the estimated threshold. For a specified failure probability δ, the optimal radius is of order (L/n)^(β+⋯+β^r)+(L/M)^β, capped at one, where L=log(1/δ). We attain this benchmark without knowing the growth parameters, with constants uniform in the batch count. The corresponding excess risk rates are the radii raised to the power 1+a.", "inLanguage": "en", "datePublished": "2026-12-31", "url": "https://mltheory.dev/p/batch-active-learning-unspecified-confidence.html", "mainEntityOfPage": "https://mltheory.dev/p/batch-active-learning-unspecified-confidence.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/batch-active-learning-unspecified-confidence.pdf", "encodingFormat": "application/pdf"}, "keywords": ["batch active learning", "threshold classification", "Tsybakov noise", "finite pools", "minimax rates"], "identifier": "https://doi.org/10.5281/zenodo.25836737", "sameAs": ["https://doi.org/10.5281/zenodo.25836737", "https://github.com/andotheror/batch-active-learning-unspecified-confidence"]}</script>
+<meta name="citation_keywords" content="batch active learning;threshold classification;Tsybakov noise;finite pools;minimax rates">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Sharp Batch Active Learning and the Price of Unspecified Confidence</h1>
+<p class="meta">December 31, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Can one active learner attain the optimal error at every confidence level? For thresholds we determine the exact order of the penalty for committing to one strategy and output. Suppose excess risk grows at least as disagreement to the power 1+a, where a&gt;0, and put β=1/(1+2a). With n labels from a pool of M examples in any fixed number r ≥ 2 of batches, the worst-case disagreement radius inflates by a factor of order (1+log min{n,M/n})^(β^(r−1)). Only the second batch needs to pay for all scales. Later batches exploit the observed movement of the estimated threshold. For a specified failure probability δ, the optimal radius is of order (L/n)^(β+⋯+β^r)+(L/M)^β, capped at one, where L=log(1/δ). We attain this benchmark without knowing the growth parameters, with constants uniform in the batch count. The corresponding excess risk rates are the radii raised to the power 1+a.</p>
+
+<p class="kw">Keywords: batch active learning, threshold classification, Tsybakov noise, finite pools, minimax rates</p>
+<p class="meta"><a href="https://mltheory.dev/p/batch-active-learning-unspecified-confidence.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25836737">doi:10.5281/zenodo.25836737</a> &middot; <a href="https://github.com/andotheror/batch-active-learning-unspecified-confidence">GitHub repository</a></p>
+</body></html>
