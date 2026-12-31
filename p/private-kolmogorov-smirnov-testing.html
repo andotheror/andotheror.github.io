@@ -2,27 +2,27 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Testing Ordered Distributions under Local Privacy</title>
 <meta name="citation_title" content="Testing Ordered Distributions under Local Privacy">
-<meta name="citation_publication_date" content="2026/12/29">
-<meta name="citation_online_date" content="2026/12/29">
+<meta name="citation_publication_date" content="2026/12/31">
+<meta name="citation_online_date" content="2026/12/31">
 <meta name="citation_pdf_url" content="https://mltheory.dev/p/private-kolmogorov-smirnov-testing.pdf">
 <meta name="citation_abstract_html_url" content="https://mltheory.dev/p/private-kolmogorov-smirnov-testing.html">
-<meta name="description" content="How much does interaction help a locally private two-sample test for equality of ordered distributions?">
+<meta name="description" content="How much does interaction reduce the sample complexity of locally private two-sample Kolmogorov–Smirnov testing?">
 <meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
 <meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
-<meta name="citation_doi" content="10.5281/zenodo.25775758">
+<meta name="citation_doi" content="10.5281/zenodo.25832074">
 <link rel="canonical" href="https://mltheory.dev/p/private-kolmogorov-smirnov-testing.html">
 <meta name="DC.title" content="Testing Ordered Distributions under Local Privacy">
-<meta name="DC.date" content="2026-12-29">
+<meta name="DC.date" content="2026-12-31">
 <meta name="DC.type" content="Text">
 <meta name="DC.format" content="application/pdf">
 <meta name="DC.language" content="en">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Testing Ordered Distributions under Local Privacy">
 <meta property="og:url" content="https://mltheory.dev/p/private-kolmogorov-smirnov-testing.html">
-<meta property="og:description" content="How much does interaction help a locally private two-sample test for equality of ordered distributions?">
-<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25775758">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Testing Ordered Distributions under Local Privacy", "name": "Testing Ordered Distributions under Local Privacy", "abstract": "How much does interaction help a locally private two-sample test for equality of ordered distributions? Two unknown distributions on m sites are either identical or separated by a fixed positive Kolmogorov–Smirnov distance. At privacy level α ≤ 1, simultaneous channels need order (log m)²/α² users from each law, compared with order (log m)^(2/3)/α² under interaction. Four batches of one-bit reports attain the interactive rate by locating heavy prefixes and selectively recovering parts of their addresses. The lower bound allows repeated visits to users and controls the information revealed about a hidden cut. At constant advantage this also separates interactive refutation from agnostic learning of thresholds.", "inLanguage": "en", "datePublished": "2026-12-29", "url": "https://mltheory.dev/p/private-kolmogorov-smirnov-testing.html", "mainEntityOfPage": "https://mltheory.dev/p/private-kolmogorov-smirnov-testing.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/private-kolmogorov-smirnov-testing.pdf", "encodingFormat": "application/pdf"}, "keywords": ["Kolmogorov-Smirnov distance", "local differential privacy", "closeness testing", "sample complexity", "agnostic refutation"], "identifier": "https://doi.org/10.5281/zenodo.25775758", "sameAs": ["https://doi.org/10.5281/zenodo.25775758", "https://github.com/andotheror/private-kolmogorov-smirnov-testing"]}</script>
-<meta name="citation_keywords" content="Kolmogorov-Smirnov distance;local differential privacy;closeness testing;sample complexity;agnostic refutation">
+<meta property="og:description" content="How much does interaction reduce the sample complexity of locally private two-sample Kolmogorov–Smirnov testing?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25832074">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Testing Ordered Distributions under Local Privacy", "name": "Testing Ordered Distributions under Local Privacy", "abstract": "Two unknown distributions on m ordered sites are either equal or differ by a constant on some prefix. With local privacy budget α ≤ 1, we prove that testing requires and suffices with order (log m)^(2/3)/α² users per distribution under interaction, compared to (log m)²/α² with fixed channels. The lower bound permits repeated visits. Four batches of one-bit reports suffice. For every separation 0 \u003c ε ≤ 1/8 the interactive complexity is of order ((log m)^(2/3)+log²(2 min{m,1/ε}))/(αε)². The algorithm recovers a tree of heavy prefixes without their addresses, then selectively decodes digits where mass leaves a dominant branch. For the converse a hidden cut separates two harmonic tails. Privacy limits how much of the cut a protocol can learn, and an exponential tail inequality converts that limit into a bound on how well the protocol can distinguish the two sides. This yields a separation between interactive agnostic refutation and learning of thresholds. At constant accuracy learning requires order (log m)/α² users even with improper output.", "inLanguage": "en", "datePublished": "2026-12-31", "url": "https://mltheory.dev/p/private-kolmogorov-smirnov-testing.html", "mainEntityOfPage": "https://mltheory.dev/p/private-kolmogorov-smirnov-testing.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/private-kolmogorov-smirnov-testing.pdf", "encodingFormat": "application/pdf"}, "keywords": ["distribution testing", "Kolmogorov distance", "two-sample testing", "local differential privacy", "interactive inference"], "identifier": "https://doi.org/10.5281/zenodo.25832074", "sameAs": ["https://doi.org/10.5281/zenodo.25832074", "https://github.com/andotheror/private-kolmogorov-smirnov-testing"]}</script>
+<meta name="citation_keywords" content="distribution testing;Kolmogorov distance;two-sample testing;local differential privacy;interactive inference">
 <script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 <style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
@@ -38,8 +38,8 @@ code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
 <h1>Testing Ordered Distributions under Local Privacy</h1>
 <p class="meta">December 29, 2026</p>
 <h2>Abstract</h2>
-<p class="abs">How much does interaction help a locally private two-sample test for equality of ordered distributions? Two unknown distributions on m sites are either identical or separated by a fixed positive Kolmogorov–Smirnov distance. At privacy level α ≤ 1, simultaneous channels need order (log m)²/α² users from each law, compared with order (log m)^(2/3)/α² under interaction. Four batches of one-bit reports attain the interactive rate by locating heavy prefixes and selectively recovering parts of their addresses. The lower bound allows repeated visits to users and controls the information revealed about a hidden cut. At constant advantage this also separates interactive refutation from agnostic learning of thresholds.</p>
+<p class="abs">Two unknown distributions on m ordered sites are either equal or differ by a constant on some prefix. With local privacy budget α ≤ 1, we prove that testing requires and suffices with order (log m)^(2/3)/α² users per distribution under interaction, compared to (log m)²/α² with fixed channels. The lower bound permits repeated visits. Four batches of one-bit reports suffice. For every separation 0 &lt; ε ≤ 1/8 the interactive complexity is of order ((log m)^(2/3)+log²(2 min{m,1/ε}))/(αε)². The algorithm recovers a tree of heavy prefixes without their addresses, then selectively decodes digits where mass leaves a dominant branch. For the converse a hidden cut separates two harmonic tails. Privacy limits how much of the cut a protocol can learn, and an exponential tail inequality converts that limit into a bound on how well the protocol can distinguish the two sides. This yields a separation between interactive agnostic refutation and learning of thresholds. At constant accuracy learning requires order (log m)/α² users even with improper output.</p>
 
-<p class="kw">Keywords: Kolmogorov-Smirnov distance, local differential privacy, closeness testing, sample complexity, agnostic refutation</p>
-<p class="meta"><a href="https://mltheory.dev/p/private-kolmogorov-smirnov-testing.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25775758">doi:10.5281/zenodo.25775758</a> &middot; <a href="https://github.com/andotheror/private-kolmogorov-smirnov-testing">GitHub repository</a></p>
+<p class="kw">Keywords: distribution testing, Kolmogorov distance, two-sample testing, local differential privacy, interactive inference</p>
+<p class="meta"><a href="https://mltheory.dev/p/private-kolmogorov-smirnov-testing.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25832074">doi:10.5281/zenodo.25832074</a> &middot; <a href="https://github.com/andotheror/private-kolmogorov-smirnov-testing">GitHub repository</a></p>
 </body></html>
