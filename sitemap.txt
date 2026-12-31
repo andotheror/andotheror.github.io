@@ -1,6 +1,7 @@
 https://mltheory.dev/
 https://mltheory.dev/p/private-hypothesis-selection-rounds.html
 https://mltheory.dev/p/robust-mean-symmetric-norms.html
+https://mltheory.dev/p/the-logarithmic-price-of-bandit-feedback-binary-policies-and-agnostic-apple-tasting.html
 https://mltheory.dev/p/interaction-locally-private-testing.html
 https://mltheory.dev/p/private-kolmogorov-smirnov-testing.html
 https://mltheory.dev/p/prefixes-private-linear-query-release.html
@@ -9,16 +10,20 @@ https://mltheory.dev/p/locally-private-rl-actions-as-signals.html
 https://mltheory.dev/p/multiple-optimal-arms-rank-offset.html
 https://mltheory.dev/p/langevin-sampling-with-infinite-variance-gradient-noise-needs-no-clipping.html
 https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.html
+https://mltheory.dev/p/sample-amplification-at-the-interpolation-threshold-in-gaussian-regression.html
 https://mltheory.dev/p/reporting-order-uniformity-testing.html
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html
+https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.html
 https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.html
 https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-finite-sample-guarantees.html
+https://mltheory.dev/p/testing-the-cluster-assumption-a-sharp-tradeoff-between-labels-and-unlabeled-data.html
 https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.html
 https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.html
 https://mltheory.dev/p/replicable-cdf-wasserstein-estimation.html
 https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.html
 https://mltheory.dev/p/fast-swap-agnostic-regression.html
 https://mltheory.dev/p/block-preview-online-learning.html
+https://mltheory.dev/p/instance-optimal-estimation-of-the-squared-mean-norm.html
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html
 https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.html
 https://mltheory.dev/p/how-large-should-a-shuffle-buffer-be-convergence-rates-of-sgd.html
@@ -26,6 +31,8 @@ https://mltheory.dev/p/mean-estimation-extreme-confidence.html
 https://mltheory.dev/p/fast-answers-pure-exploration.html
 https://mltheory.dev/p/fixed-confidence-to-fixed-budget.html
 https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.html
+https://mltheory.dev/p/when-is-no-match-enough-instance-optimal-testing-of-cross-population-agreement.html
+https://mltheory.dev/p/when-random-repetitions-beat-every-fixed-schedule-for-testing-paired-comparisons.html
 https://mltheory.dev/p/one-bit-private-mean-estimation.html
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.html
 https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.html
@@ -33,7 +40,9 @@ https://mltheory.dev/p/testing-conditional-models.html
 https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.html
 https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.html
 https://mltheory.dev/p/one-positive-reference.html
+https://mltheory.dev/p/the-price-of-confidence-in-instance-optimal-collision-estimation.html
 https://mltheory.dev/p/exact-steps-for-the-penalty-in-langevin-monte-carlo.html
+https://mltheory.dev/p/how-many-answers-per-prompt-to-estimate-average-entropy.html
 https://mltheory.dev/p/momentum-between-epochs-accelerates-random-reshuffling.html
 https://mltheory.dev/p/batch-active-learning-unspecified-confidence.html
 https://mltheory.dev/p/jackknife-plus-joint-laws.html
@@ -49,7 +58,6 @@ https://mltheory.dev/p/three-batch-median-selection.html
 https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.html
 https://mltheory.dev/p/shrinking-the-constraint-set-removes-the-boundary-bias-of-projected-langevin-monte-carlo.html
 https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.html
-https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.html
 https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.html
 https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.html
 https://mltheory.dev/p/the-temperature-of-low-precision-langevin-dynamics.html
@@ -279,7 +287,6 @@ https://mltheory.dev/p/the-dimension-price-of-private-linear-bandits.html
 https://mltheory.dev/p/the-price-of-private-online-confidence-in-linear-bandits.html
 https://mltheory.dev/p/which-rewards-are-private-in-a-bandit-sharp-regret-separations-between-views-and-tables.html
 https://mltheory.dev/p/estimating-the-best-linear-value-with-arbitrary-adaptive-measurements.html
-https://mltheory.dev/p/the-logarithmic-price-of-bandit-feedback-binary-policies-and-agnostic-apple-tasting.html
 https://mltheory.dev/p/replicable-linear-mdps-without-accuracy-or-horizon-inflation.html
 https://mltheory.dev/p/hidden-correspondences-the-price-of-learning-a-direction-and-its-scale.html
 https://mltheory.dev/p/how-many-clean-inputs-does-robust-learning-need.html
@@ -302,6 +309,7 @@ https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-tr
 https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html
 https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf
 https://mltheory.dev/p/robust-mean-symmetric-norms.pdf
+https://mltheory.dev/p/the-logarithmic-price-of-bandit-feedback-binary-policies-and-agnostic-apple-tasting.pdf
 https://mltheory.dev/p/interaction-locally-private-testing.pdf
 https://mltheory.dev/p/private-kolmogorov-smirnov-testing.pdf
 https://mltheory.dev/p/prefixes-private-linear-query-release.pdf
@@ -310,16 +318,20 @@ https://mltheory.dev/p/locally-private-rl-actions-as-signals.pdf
 https://mltheory.dev/p/multiple-optimal-arms-rank-offset.pdf
 https://mltheory.dev/p/langevin-sampling-with-infinite-variance-gradient-noise-needs-no-clipping.pdf
 https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.pdf
+https://mltheory.dev/p/sample-amplification-at-the-interpolation-threshold-in-gaussian-regression.pdf
 https://mltheory.dev/p/reporting-order-uniformity-testing.pdf
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf
+https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.pdf
 https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.pdf
 https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-finite-sample-guarantees.pdf
+https://mltheory.dev/p/testing-the-cluster-assumption-a-sharp-tradeoff-between-labels-and-unlabeled-data.pdf
 https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.pdf
 https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.pdf
 https://mltheory.dev/p/replicable-cdf-wasserstein-estimation.pdf
 https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.pdf
 https://mltheory.dev/p/fast-swap-agnostic-regression.pdf
 https://mltheory.dev/p/block-preview-online-learning.pdf
+https://mltheory.dev/p/instance-optimal-estimation-of-the-squared-mean-norm.pdf
 https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf
 https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.pdf
 https://mltheory.dev/p/how-large-should-a-shuffle-buffer-be-convergence-rates-of-sgd.pdf
@@ -327,6 +339,8 @@ https://mltheory.dev/p/mean-estimation-extreme-confidence.pdf
 https://mltheory.dev/p/fast-answers-pure-exploration.pdf
 https://mltheory.dev/p/fixed-confidence-to-fixed-budget.pdf
 https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.pdf
+https://mltheory.dev/p/when-is-no-match-enough-instance-optimal-testing-of-cross-population-agreement.pdf
+https://mltheory.dev/p/when-random-repetitions-beat-every-fixed-schedule-for-testing-paired-comparisons.pdf
 https://mltheory.dev/p/one-bit-private-mean-estimation.pdf
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.pdf
 https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.pdf
@@ -334,7 +348,9 @@ https://mltheory.dev/p/testing-conditional-models.pdf
 https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.pdf
 https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.pdf
 https://mltheory.dev/p/one-positive-reference.pdf
+https://mltheory.dev/p/the-price-of-confidence-in-instance-optimal-collision-estimation.pdf
 https://mltheory.dev/p/exact-steps-for-the-penalty-in-langevin-monte-carlo.pdf
+https://mltheory.dev/p/how-many-answers-per-prompt-to-estimate-average-entropy.pdf
 https://mltheory.dev/p/momentum-between-epochs-accelerates-random-reshuffling.pdf
 https://mltheory.dev/p/batch-active-learning-unspecified-confidence.pdf
 https://mltheory.dev/p/jackknife-plus-joint-laws.pdf
@@ -350,7 +366,6 @@ https://mltheory.dev/p/three-batch-median-selection.pdf
 https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.pdf
 https://mltheory.dev/p/shrinking-the-constraint-set-removes-the-boundary-bias-of-projected-langevin-monte-carlo.pdf
 https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.pdf
-https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.pdf
 https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.pdf
 https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.pdf
 https://mltheory.dev/p/the-temperature-of-low-precision-langevin-dynamics.pdf
@@ -580,7 +595,6 @@ https://mltheory.dev/p/the-dimension-price-of-private-linear-bandits.pdf
 https://mltheory.dev/p/the-price-of-private-online-confidence-in-linear-bandits.pdf
 https://mltheory.dev/p/which-rewards-are-private-in-a-bandit-sharp-regret-separations-between-views-and-tables.pdf
 https://mltheory.dev/p/estimating-the-best-linear-value-with-arbitrary-adaptive-measurements.pdf
-https://mltheory.dev/p/the-logarithmic-price-of-bandit-feedback-binary-policies-and-agnostic-apple-tasting.pdf
 https://mltheory.dev/p/replicable-linear-mdps-without-accuracy-or-horizon-inflation.pdf
 https://mltheory.dev/p/hidden-correspondences-the-price-of-learning-a-direction-and-its-scale.pdf
 https://mltheory.dev/p/how-many-clean-inputs-does-robust-learning-need.pdf
