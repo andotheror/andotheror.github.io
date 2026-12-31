@@ -20,6 +20,7 @@
   <url><loc>https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-temperature-of-low-precision-langevin-dynamics.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -295,6 +296,7 @@
   <url><loc>https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-temperature-of-low-precision-langevin-dynamics.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.pdf</loc><lastmod>2026-12-30</lastmod></url>

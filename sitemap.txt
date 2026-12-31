@@ -18,6 +18,7 @@ https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.html
 https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.html
 https://mltheory.dev/p/the-temperature-of-low-precision-langevin-dynamics.html
 https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html
+https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.html
 https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.html
 https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.html
 https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.html
@@ -293,6 +294,7 @@ https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.pdf
 https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.pdf
 https://mltheory.dev/p/the-temperature-of-low-precision-langevin-dynamics.pdf
 https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf
+https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.pdf
 https://mltheory.dev/p/how-often-must-a-forecaster-say-not-yet-calibration-and-swap-regret-with-a-finite-warm-up.pdf
 https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.pdf
 https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.pdf

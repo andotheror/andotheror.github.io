@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cancelling the Bias of Stale Gradients in Langevin Sampling</title>
+<meta name="citation_title" content="Cancelling the Bias of Stale Gradients in Langevin Sampling">
+<meta name="citation_publication_date" content="2026/12/30">
+<meta name="citation_online_date" content="2026/12/30">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.html">
+<meta name="description" content="How do stale gradients change the target of stochastic gradient Langevin dynamics, and can this be corrected?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25819170">
+<link rel="canonical" href="https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.html">
+<meta name="DC.title" content="Cancelling the Bias of Stale Gradients in Langevin Sampling">
+<meta name="DC.date" content="2026-12-30">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cancelling the Bias of Stale Gradients in Langevin Sampling">
+<meta property="og:url" content="https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.html">
+<meta property="og:description" content="How do stale gradients change the target of stochastic gradient Langevin dynamics, and can this be corrected?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25819170">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Cancelling the Bias of Stale Gradients in Langevin Sampling", "name": "Cancelling the Bias of Stale Gradients in Langevin Sampling", "abstract": "Parallel implementations of stochastic gradient Langevin dynamics use stale gradients, which were computed at the state of several steps ago. Known bounds on the resulting bias are linear in the staleness $s$, the delay measured in the time of the diffusion. We compute this bias exactly to first order and show that it can be removed at no cost in gradient evaluations. The sampler generates its own noise, so the noise of the steps between the evaluation and the use of a gradient can be known in advance. We evaluate each gradient at the stale state plus half of this noise, minus half of the noise in an equally long window before. After a simple correction of the output, the bias is of order $s^2$ for smooth dissipative potentials, which need not be convex, plus the usual effect of gradient noise, which is linear in the step size $h$. This second effect can be removed as well. We reduce the injected noise by an estimate of the covariance of the gradient noise. The estimate is taken from the minibatch of the previous step, since it then does not depend on the current injected noise. The total bias is of order $s^2+h^2\\sigma^4$, where $\\sigma^2$ is the variance of the gradient noise. Without delay this needs half of the gradients of the known method of this order. Among all methods that shift the evaluation points linearly by known noise, a second-order method must use past noise of at least twice the delay, and in this minimal case the evaluation points are unique. For a bias of $\\varepsilon$ the number of gradients per unit of time decreases from $\\sigma^2/\\varepsilon$ to $\\sigma^2/\\sqrt\\varepsilon$, and about $\\sigma^2$ of them can be computed in parallel. Exact calculations, Bayesian logistic regression and a Bayesian neural network confirm the predictions.", "inLanguage": "en", "datePublished": "2026-12-30", "url": "https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.html", "mainEntityOfPage": "https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.pdf", "encodingFormat": "application/pdf"}, "keywords": ["stochastic gradient Langevin dynamics", "SGLD", "stale gradients", "delayed gradients", "asynchronous MCMC", "parallel sampling", "pipeline parallelism", "Bayesian inference", "gradient noise", "covariance correction", "Leimkuhler-Matthews method", "weak second order", "discretization bias", "Bayesian neural networks"], "identifier": "https://doi.org/10.5281/zenodo.25819170", "sameAs": ["https://doi.org/10.5281/zenodo.25819170", "https://github.com/andotheror/langevin-stale-gradients"]}</script>
+<meta name="citation_keywords" content="stochastic gradient Langevin dynamics;SGLD;stale gradients;delayed gradients;asynchronous MCMC;parallel sampling;pipeline parallelism;Bayesian inference;gradient noise;covariance correction;Leimkuhler-Matthews method;weak second order;discretization bias;Bayesian neural networks">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Cancelling the Bias of Stale Gradients in Langevin Sampling</h1>
+<p class="meta">December 30, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Parallel implementations of stochastic gradient Langevin dynamics use stale gradients, which were computed at the state of several steps ago. Known bounds on the resulting bias are linear in the staleness $s$, the delay measured in the time of the diffusion. We compute this bias exactly to first order and show that it can be removed at no cost in gradient evaluations. The sampler generates its own noise, so the noise of the steps between the evaluation and the use of a gradient can be known in advance. We evaluate each gradient at the stale state plus half of this noise, minus half of the noise in an equally long window before. After a simple correction of the output, the bias is of order $s^2$ for smooth dissipative potentials, which need not be convex, plus the usual effect of gradient noise, which is linear in the step size $h$. This second effect can be removed as well. We reduce the injected noise by an estimate of the covariance of the gradient noise. The estimate is taken from the minibatch of the previous step, since it then does not depend on the current injected noise. The total bias is of order $s^2+h^2\sigma^4$, where $\sigma^2$ is the variance of the gradient noise. Without delay this needs half of the gradients of the known method of this order. Among all methods that shift the evaluation points linearly by known noise, a second-order method must use past noise of at least twice the delay, and in this minimal case the evaluation points are unique. For a bias of $\varepsilon$ the number of gradients per unit of time decreases from $\sigma^2/\varepsilon$ to $\sigma^2/\sqrt\varepsilon$, and about $\sigma^2$ of them can be computed in parallel. Exact calculations, Bayesian logistic regression and a Bayesian neural network confirm the predictions.</p>
+
+<p class="kw">Keywords: stochastic gradient Langevin dynamics, SGLD, stale gradients, delayed gradients, asynchronous MCMC, parallel sampling, pipeline parallelism, Bayesian inference, gradient noise, covariance correction, Leimkuhler-Matthews method, weak second order, discretization bias, Bayesian neural networks</p>
+<p class="meta"><a href="https://mltheory.dev/p/cancelling-the-bias-of-stale-gradients-in-langevin-sampling.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25819170">doi:10.5281/zenodo.25819170</a> &middot; <a href="https://github.com/andotheror/langevin-stale-gradients">GitHub repository</a></p>
+</body></html>
