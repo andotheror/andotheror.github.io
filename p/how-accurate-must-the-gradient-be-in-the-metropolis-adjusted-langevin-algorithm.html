@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Accurate Must the Gradient Be in the Metropolis-Adjusted Langevin Algorithm?</title>
+<meta name="citation_title" content="How Accurate Must the Gradient Be in the Metropolis-Adjusted Langevin Algorithm?">
+<meta name="citation_publication_date" content="2026/12/31">
+<meta name="citation_online_date" content="2026/12/31">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.html">
+<meta name="description" content="How accurate must the gradient be in the Metropolis-adjusted Langevin algorithm (MALA)?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25828428">
+<link rel="canonical" href="https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.html">
+<meta name="DC.title" content="How Accurate Must the Gradient Be in the Metropolis-Adjusted Langevin Algorithm?">
+<meta name="DC.date" content="2026-12-31">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How Accurate Must the Gradient Be in the Metropolis-Adjusted Langevin Algorithm?">
+<meta property="og:url" content="https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.html">
+<meta property="og:description" content="How accurate must the gradient be in the Metropolis-adjusted Langevin algorithm (MALA)?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25828428">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "How Accurate Must the Gradient Be in the Metropolis-Adjusted Langevin Algorithm?", "name": "How Accurate Must the Gradient Be in the Metropolis-Adjusted Langevin Algorithm?", "abstract": "The Metropolis-adjusted Langevin algorithm (MALA) samples from a density $\\pi\\propto e^{-V}$ with gradient steps and an accept-reject test. If the gradient in the proposal is replaced by an approximation, the test still makes $\\pi$ the exact stationary law, so an error costs only speed. We determine how much. For a potential with $\\beta$-Lipschitz gradient in dimension $d$ and a gradient error $e$, the average rejection rate with step size $h$ is at most $(\\beta^2h^2d+h\\,\\mathbb E_\\pi|e|^2)^{1/2}$. For strongly log-concave targets with condition number $\\kappa$ this leads to a mixing time of order $\\kappa\\max\\{\\sqrt d,\\delta^2/\\beta\\}$ from a warm start, up to logarithms, where $\\delta$ bounds the error. Both terms are necessary. So errors up to $\\sqrt\\beta\\,d^{1/4}$ do not change the worst-case order, while the unadjusted algorithm needs an error that goes to zero with the accuracy. The formula connects MALA with the random walk Metropolis algorithm, which is the case where the error is the whole gradient. It also helps to choose approximations. For a posterior the scaled gradient on a random half of the data typically has the same mean squared error as no gradient, and it is not faster in our experiments. On the other hand, surrogates that are built once at the posterior mode keep most of the speed of MALA without any gradient evaluation. In an inverse problem with a differential equation such a surrogate needs $43$ times fewer solver calls per independent sample than finite differences. For Hamiltonian Monte Carlo with a surrogate force we show that the average rejection rate for the integration time $T$ is at most $T\\,\\mathbb E_\\pi|e|/\\sqrt{2\\pi}$ plus the integration error.", "inLanguage": "en", "datePublished": "2026-12-31", "url": "https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.html", "mainEntityOfPage": "https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.pdf", "encodingFormat": "application/pdf"}, "keywords": ["Metropolis-adjusted Langevin algorithm", "MALA", "inexact gradients", "surrogate gradients", "mixing time", "random walk Metropolis", "Markov chain Monte Carlo", "acceptance rate", "preconditioned Crank-Nicolson", "Bayesian inverse problems", "stochastic gradients"], "identifier": "https://doi.org/10.5281/zenodo.25828428", "sameAs": ["https://doi.org/10.5281/zenodo.25828428", "https://github.com/andotheror/mala-inexact-gradient"]}</script>
+<meta name="citation_keywords" content="Metropolis-adjusted Langevin algorithm;MALA;inexact gradients;surrogate gradients;mixing time;random walk Metropolis;Markov chain Monte Carlo;acceptance rate;preconditioned Crank-Nicolson;Bayesian inverse problems;stochastic gradients">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>How Accurate Must the Gradient Be in the Metropolis-Adjusted Langevin Algorithm?</h1>
+<p class="meta">December 31, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">The Metropolis-adjusted Langevin algorithm (MALA) samples from a density $\pi\propto e^{-V}$ with gradient steps and an accept-reject test. If the gradient in the proposal is replaced by an approximation, the test still makes $\pi$ the exact stationary law, so an error costs only speed. We determine how much. For a potential with $\beta$-Lipschitz gradient in dimension $d$ and a gradient error $e$, the average rejection rate with step size $h$ is at most $(\beta^2h^2d+h\,\mathbb E_\pi|e|^2)^{1/2}$. For strongly log-concave targets with condition number $\kappa$ this leads to a mixing time of order $\kappa\max\{\sqrt d,\delta^2/\beta\}$ from a warm start, up to logarithms, where $\delta$ bounds the error. Both terms are necessary. So errors up to $\sqrt\beta\,d^{1/4}$ do not change the worst-case order, while the unadjusted algorithm needs an error that goes to zero with the accuracy. The formula connects MALA with the random walk Metropolis algorithm, which is the case where the error is the whole gradient. It also helps to choose approximations. For a posterior the scaled gradient on a random half of the data typically has the same mean squared error as no gradient, and it is not faster in our experiments. On the other hand, surrogates that are built once at the posterior mode keep most of the speed of MALA without any gradient evaluation. In an inverse problem with a differential equation such a surrogate needs $43$ times fewer solver calls per independent sample than finite differences. For Hamiltonian Monte Carlo with a surrogate force we show that the average rejection rate for the integration time $T$ is at most $T\,\mathbb E_\pi|e|/\sqrt{2\pi}$ plus the integration error.</p>
+
+<p class="kw">Keywords: Metropolis-adjusted Langevin algorithm, MALA, inexact gradients, surrogate gradients, mixing time, random walk Metropolis, Markov chain Monte Carlo, acceptance rate, preconditioned Crank-Nicolson, Bayesian inverse problems, stochastic gradients</p>
+<p class="meta"><a href="https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25828428">doi:10.5281/zenodo.25828428</a> &middot; <a href="https://github.com/andotheror/mala-inexact-gradient">GitHub repository</a></p>
+</body></html>
