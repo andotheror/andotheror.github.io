@@ -19,6 +19,7 @@
   <url><loc>https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-finite-sample-guarantees.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/testing-the-cluster-assumption-a-sharp-tradeoff-between-labels-and-unlabeled-data.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-price-of-nonconvexity-in-smoothed-online-optimization.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/replicable-cdf-wasserstein-estimation.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -200,7 +201,6 @@
   <url><loc>https://mltheory.dev/p/the-price-of-rounds-for-estimating-rare-coin-mixtures.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/fishers-linear-discriminant-is-asymptotically-minimax.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-correlation-in-distributed-gaussian-mean-estimation.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mltheory.dev/p/the-price-of-nonconvexity-in-smoothed-online-optimization.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-sharp-value-of-unlabeled-data-in-linear-regression.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-batches-does-replicable-mean-estimation-need.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/two-dimensions-govern-agnostic-multiclass-transduction.html</loc><lastmod>2026-12-27</lastmod></url>
@@ -327,6 +327,7 @@
   <url><loc>https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-finite-sample-guarantees.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/testing-the-cluster-assumption-a-sharp-tradeoff-between-labels-and-unlabeled-data.pdf</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-price-of-nonconvexity-in-smoothed-online-optimization.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/replicable-cdf-wasserstein-estimation.pdf</loc><lastmod>2026-12-31</lastmod></url>
@@ -508,7 +509,6 @@
   <url><loc>https://mltheory.dev/p/the-price-of-rounds-for-estimating-rare-coin-mixtures.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/fishers-linear-discriminant-is-asymptotically-minimax.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-correlation-in-distributed-gaussian-mean-estimation.pdf</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mltheory.dev/p/the-price-of-nonconvexity-in-smoothed-online-optimization.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-sharp-value-of-unlabeled-data-in-linear-regression.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-batches-does-replicable-mean-estimation-need.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/two-dimensions-govern-agnostic-multiclass-transduction.pdf</loc><lastmod>2026-12-27</lastmod></url>
