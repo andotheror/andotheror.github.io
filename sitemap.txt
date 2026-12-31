@@ -7,6 +7,7 @@ https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.htm
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html
 https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.html
 https://mltheory.dev/p/fast-swap-agnostic-regression.html
+https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.html
 https://mltheory.dev/p/how-large-should-a-shuffle-buffer-be-convergence-rates-of-sgd.html
 https://mltheory.dev/p/one-bit-private-mean-estimation.html
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.html
@@ -59,6 +60,7 @@ https://mltheory.dev/p/adaptive-bandit-baseline-safety.html
 https://mltheory.dev/p/decision-value-sample-complexity.html
 https://mltheory.dev/p/shared-randomness-replicable-estimation.html
 https://mltheory.dev/p/certifying-coverage-covariate-shift.html
+https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.html
 https://mltheory.dev/p/unsigned-errors-online-regression.html
 https://mltheory.dev/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.html
 https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.html
@@ -67,7 +69,6 @@ https://mltheory.dev/p/replicable-estimation-private-reports.html
 https://mltheory.dev/p/blocking-bandits-periodic-regret.html
 https://mltheory.dev/p/faithful-generators-must-reveal-their-training-records.html
 https://mltheory.dev/p/incomplete-conditional-independence.html
-https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.html
 https://mltheory.dev/p/removing-the-leading-bias-of-random-reshuffling.html
 https://mltheory.dev/p/bandit-regret-littlestone-dimension-two.html
 https://mltheory.dev/p/hundred-negatives-cannot-see-top-ten-sampled-ranking-metrics.html
@@ -109,7 +110,6 @@ https://mltheory.dev/p/online-multicalibration-from-few-labels.html
 https://mltheory.dev/p/predicting-unseen-species-under-adversarial-edits-and-privacy.html
 https://mltheory.dev/p/how-many-model-evaluations-do-shapley-values-need.html
 https://mltheory.dev/p/label-efficient-alternating-regret.html
-https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.html
 https://mltheory.dev/p/the-price-of-an-unknown-design-in-bounded-linear-regression.html
 https://mltheory.dev/p/when-is-pruning-better-than-random-sampling-of-neurons.html
 https://mltheory.dev/p/how-many-labels-do-many-proxies-save-the-sharp-value-of-predictions-in-mean-estimation.html
@@ -165,6 +165,7 @@ https://mltheory.dev/p/private-bernoulli-factories-acting-on-a-probability-witho
 https://mltheory.dev/p/radial-packing-characterizes-time-uniform-estimation.html
 https://mltheory.dev/p/robust-gaussian-estimation-from-unequal-reports.html
 https://mltheory.dev/p/testing-closeness-and-reversibility-of-rapidly-mixing-markov-chains.html
+https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.html
 https://mltheory.dev/p/markov-context-sample-complexity.html
 https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.html
 https://mltheory.dev/p/rank-audit-best-of-n.html
@@ -188,7 +189,6 @@ https://mltheory.dev/p/the-price-of-covering-only-the-optimal-policy-in-offline-
 https://mltheory.dev/p/nonadaptive-list-replicability-for-coin-bias-estimation.html
 https://mltheory.dev/p/one-bit-or-many-the-price-of-fixing-a-reporting-channel-in-locally-private-contextual-bandits.html
 https://mltheory.dev/p/the-price-of-rolling-coverage-in-online-conformal-prediction.html
-https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.html
 https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.html
 https://mltheory.dev/p/the-calibration-cost-of-finding-all-outliers-with-false-discovery-control.html
 https://mltheory.dev/p/stopping-early-halves-the-cost-of-uniformity-testing.html
@@ -291,6 +291,7 @@ https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.pdf
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf
 https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.pdf
 https://mltheory.dev/p/fast-swap-agnostic-regression.pdf
+https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.pdf
 https://mltheory.dev/p/how-large-should-a-shuffle-buffer-be-convergence-rates-of-sgd.pdf
 https://mltheory.dev/p/one-bit-private-mean-estimation.pdf
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.pdf
@@ -343,6 +344,7 @@ https://mltheory.dev/p/adaptive-bandit-baseline-safety.pdf
 https://mltheory.dev/p/decision-value-sample-complexity.pdf
 https://mltheory.dev/p/shared-randomness-replicable-estimation.pdf
 https://mltheory.dev/p/certifying-coverage-covariate-shift.pdf
+https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.pdf
 https://mltheory.dev/p/unsigned-errors-online-regression.pdf
 https://mltheory.dev/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.pdf
 https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.pdf
@@ -351,7 +353,6 @@ https://mltheory.dev/p/replicable-estimation-private-reports.pdf
 https://mltheory.dev/p/blocking-bandits-periodic-regret.pdf
 https://mltheory.dev/p/faithful-generators-must-reveal-their-training-records.pdf
 https://mltheory.dev/p/incomplete-conditional-independence.pdf
-https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.pdf
 https://mltheory.dev/p/removing-the-leading-bias-of-random-reshuffling.pdf
 https://mltheory.dev/p/bandit-regret-littlestone-dimension-two.pdf
 https://mltheory.dev/p/hundred-negatives-cannot-see-top-ten-sampled-ranking-metrics.pdf
@@ -393,7 +394,6 @@ https://mltheory.dev/p/online-multicalibration-from-few-labels.pdf
 https://mltheory.dev/p/predicting-unseen-species-under-adversarial-edits-and-privacy.pdf
 https://mltheory.dev/p/how-many-model-evaluations-do-shapley-values-need.pdf
 https://mltheory.dev/p/label-efficient-alternating-regret.pdf
-https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.pdf
 https://mltheory.dev/p/the-price-of-an-unknown-design-in-bounded-linear-regression.pdf
 https://mltheory.dev/p/when-is-pruning-better-than-random-sampling-of-neurons.pdf
 https://mltheory.dev/p/how-many-labels-do-many-proxies-save-the-sharp-value-of-predictions-in-mean-estimation.pdf
@@ -449,6 +449,7 @@ https://mltheory.dev/p/private-bernoulli-factories-acting-on-a-probability-witho
 https://mltheory.dev/p/radial-packing-characterizes-time-uniform-estimation.pdf
 https://mltheory.dev/p/robust-gaussian-estimation-from-unequal-reports.pdf
 https://mltheory.dev/p/testing-closeness-and-reversibility-of-rapidly-mixing-markov-chains.pdf
+https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.pdf
 https://mltheory.dev/p/markov-context-sample-complexity.pdf
 https://mltheory.dev/p/self-bounding-regret-matching-in-potential-games-and-product-simplex-optimization.pdf
 https://mltheory.dev/p/rank-audit-best-of-n.pdf
@@ -472,7 +473,6 @@ https://mltheory.dev/p/the-price-of-covering-only-the-optimal-policy-in-offline-
 https://mltheory.dev/p/nonadaptive-list-replicability-for-coin-bias-estimation.pdf
 https://mltheory.dev/p/one-bit-or-many-the-price-of-fixing-a-reporting-channel-in-locally-private-contextual-bandits.pdf
 https://mltheory.dev/p/the-price-of-rolling-coverage-in-online-conformal-prediction.pdf
-https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identification.pdf
 https://mltheory.dev/p/how-many-extra-proposals-does-a-batch-sampler-need.pdf
 https://mltheory.dev/p/the-calibration-cost-of-finding-all-outliers-with-false-discovery-control.pdf
 https://mltheory.dev/p/stopping-early-halves-the-cost-of-uniformity-testing.pdf
