@@ -6,6 +6,7 @@ https://mltheory.dev/p/multiple-optimal-arms-rank-offset.html
 https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.html
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html
 https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.html
+https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-finite-sample-guarantees.html
 https://mltheory.dev/p/fast-swap-agnostic-regression.html
 https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.html
 https://mltheory.dev/p/how-large-should-a-shuffle-buffer-be-convergence-rates-of-sgd.html
@@ -290,6 +291,7 @@ https://mltheory.dev/p/multiple-optimal-arms-rank-offset.pdf
 https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.pdf
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf
 https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.pdf
+https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-finite-sample-guarantees.pdf
 https://mltheory.dev/p/fast-swap-agnostic-regression.pdf
 https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.pdf
 https://mltheory.dev/p/how-large-should-a-shuffle-buffer-be-convergence-rates-of-sgd.pdf
