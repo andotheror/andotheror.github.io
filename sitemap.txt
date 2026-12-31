@@ -36,6 +36,7 @@ https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identificati
 https://mltheory.dev/p/when-is-no-match-enough-instance-optimal-testing-of-cross-population-agreement.html
 https://mltheory.dev/p/when-random-repetitions-beat-every-fixed-schedule-for-testing-paired-comparisons.html
 https://mltheory.dev/p/one-bit-private-mean-estimation.html
+https://mltheory.dev/p/two-dimensions-govern-agnostic-multiclass-transduction.html
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.html
 https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.html
 https://mltheory.dev/p/testing-conditional-models.html
@@ -51,8 +52,8 @@ https://mltheory.dev/p/batch-active-learning-unspecified-confidence.html
 https://mltheory.dev/p/jackknife-plus-joint-laws.html
 https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.html
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html
-https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.html
 https://mltheory.dev/p/what-step-size-schedules-can-and-cannot-do-for-random-reshuffling.html
+https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.html
 https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html
 https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html
 https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.html
@@ -202,7 +203,6 @@ https://mltheory.dev/p/fishers-linear-discriminant-is-asymptotically-minimax.htm
 https://mltheory.dev/p/the-price-of-correlation-in-distributed-gaussian-mean-estimation.html
 https://mltheory.dev/p/the-sharp-value-of-unlabeled-data-in-linear-regression.html
 https://mltheory.dev/p/how-many-batches-does-replicable-mean-estimation-need.html
-https://mltheory.dev/p/two-dimensions-govern-agnostic-multiclass-transduction.html
 https://mltheory.dev/p/the-missing-mass-after-adversarial-edits.html
 https://mltheory.dev/p/the-price-of-unknown-noise-directions-in-replicable-gaussian-mean-estimation.html
 https://mltheory.dev/p/the-value-of-each-privacy-budget-in-distribution-testing.html
@@ -210,6 +210,7 @@ https://mltheory.dev/p/sample-amplification-birthday-scale.html
 https://mltheory.dev/p/effective-rank-does-not-control-replicable-covariance-estimation.html
 https://mltheory.dev/p/estimating-the-optimal-value-over-products-of-euclidean-balls.html
 https://mltheory.dev/p/the-optimal-allocation-of-error-in-replicable-linear-decisions.html
+https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.html
 https://mltheory.dev/p/sharp-rates-for-replicable-distribution-estimation.html
 https://mltheory.dev/p/the-price-of-covering-only-the-optimal-policy-in-offline-learning.html
 https://mltheory.dev/p/nonadaptive-list-replicability-for-coin-bias-estimation.html
@@ -226,7 +227,6 @@ https://mltheory.dev/p/how-many-seeds-choosing-the-best-of-n-models-with-unknown
 https://mltheory.dev/p/the-query-complexity-of-auditing-replicability.html
 https://mltheory.dev/p/adaptive-fixed-size-group-testing.html
 https://mltheory.dev/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.html
-https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.html
 https://mltheory.dev/p/report-the-runner-up-correcting-best-of-n-results-when-n-is-unknown.html
 https://mltheory.dev/p/the-price-of-choosing-which-nash-equilibrium-to-certify.html
 https://mltheory.dev/p/the-price-of-choosing-what-to-certify.html
@@ -345,6 +345,7 @@ https://mltheory.dev/p/when-approximate-privacy-is-free-in-best-arm-identificati
 https://mltheory.dev/p/when-is-no-match-enough-instance-optimal-testing-of-cross-population-agreement.pdf
 https://mltheory.dev/p/when-random-repetitions-beat-every-fixed-schedule-for-testing-paired-comparisons.pdf
 https://mltheory.dev/p/one-bit-private-mean-estimation.pdf
+https://mltheory.dev/p/two-dimensions-govern-agnostic-multiclass-transduction.pdf
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.pdf
 https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.pdf
 https://mltheory.dev/p/testing-conditional-models.pdf
@@ -360,8 +361,8 @@ https://mltheory.dev/p/batch-active-learning-unspecified-confidence.pdf
 https://mltheory.dev/p/jackknife-plus-joint-laws.pdf
 https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.pdf
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf
-https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.pdf
 https://mltheory.dev/p/what-step-size-schedules-can-and-cannot-do-for-random-reshuffling.pdf
+https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.pdf
 https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf
 https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf
 https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.pdf
@@ -511,7 +512,6 @@ https://mltheory.dev/p/fishers-linear-discriminant-is-asymptotically-minimax.pdf
 https://mltheory.dev/p/the-price-of-correlation-in-distributed-gaussian-mean-estimation.pdf
 https://mltheory.dev/p/the-sharp-value-of-unlabeled-data-in-linear-regression.pdf
 https://mltheory.dev/p/how-many-batches-does-replicable-mean-estimation-need.pdf
-https://mltheory.dev/p/two-dimensions-govern-agnostic-multiclass-transduction.pdf
 https://mltheory.dev/p/the-missing-mass-after-adversarial-edits.pdf
 https://mltheory.dev/p/the-price-of-unknown-noise-directions-in-replicable-gaussian-mean-estimation.pdf
 https://mltheory.dev/p/the-value-of-each-privacy-budget-in-distribution-testing.pdf
@@ -519,6 +519,7 @@ https://mltheory.dev/p/sample-amplification-birthday-scale.pdf
 https://mltheory.dev/p/effective-rank-does-not-control-replicable-covariance-estimation.pdf
 https://mltheory.dev/p/estimating-the-optimal-value-over-products-of-euclidean-balls.pdf
 https://mltheory.dev/p/the-optimal-allocation-of-error-in-replicable-linear-decisions.pdf
+https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.pdf
 https://mltheory.dev/p/sharp-rates-for-replicable-distribution-estimation.pdf
 https://mltheory.dev/p/the-price-of-covering-only-the-optimal-policy-in-offline-learning.pdf
 https://mltheory.dev/p/nonadaptive-list-replicability-for-coin-bias-estimation.pdf
@@ -535,7 +536,6 @@ https://mltheory.dev/p/how-many-seeds-choosing-the-best-of-n-models-with-unknown
 https://mltheory.dev/p/the-query-complexity-of-auditing-replicability.pdf
 https://mltheory.dev/p/adaptive-fixed-size-group-testing.pdf
 https://mltheory.dev/p/what-are-m-guesses-worth-the-sharp-minimax-risk-of-list-estimation.pdf
-https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.pdf
 https://mltheory.dev/p/report-the-runner-up-correcting-best-of-n-results-when-n-is-unknown.pdf
 https://mltheory.dev/p/the-price-of-choosing-which-nash-equilibrium-to-certify.pdf
 https://mltheory.dev/p/the-price-of-choosing-what-to-certify.pdf
