@@ -7,6 +7,7 @@ https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.htm
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html
 https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.html
 https://mltheory.dev/p/fast-swap-agnostic-regression.html
+https://mltheory.dev/p/how-large-should-a-shuffle-buffer-be-convergence-rates-of-sgd.html
 https://mltheory.dev/p/one-bit-private-mean-estimation.html
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.html
 https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.html
@@ -290,6 +291,7 @@ https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.pdf
 https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf
 https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.pdf
 https://mltheory.dev/p/fast-swap-agnostic-regression.pdf
+https://mltheory.dev/p/how-large-should-a-shuffle-buffer-be-convergence-rates-of-sgd.pdf
 https://mltheory.dev/p/one-bit-private-mean-estimation.pdf
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.pdf
 https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.pdf
