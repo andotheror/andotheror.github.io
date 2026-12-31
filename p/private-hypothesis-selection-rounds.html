@@ -2,27 +2,27 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Round Complexity of Locally Private Hypothesis Selection</title>
 <meta name="citation_title" content="The Round Complexity of Locally Private Hypothesis Selection">
-<meta name="citation_publication_date" content="2026/12/29">
-<meta name="citation_online_date" content="2026/12/29">
+<meta name="citation_publication_date" content="2026/12/31">
+<meta name="citation_online_date" content="2026/12/31">
 <meta name="citation_pdf_url" content="https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf">
 <meta name="citation_abstract_html_url" content="https://mltheory.dev/p/private-hypothesis-selection-rounds.html">
-<meta name="description" content="How many rounds of interaction are needed for locally private hypothesis selection with a linear number of samples?">
+<meta name="description" content="How many rounds and users does locally private hypothesis selection need, and can it attain approximation factor three?">
 <meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
 <meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
-<meta name="citation_doi" content="10.5281/zenodo.25770204">
+<meta name="citation_doi" content="10.5281/zenodo.25826935">
 <link rel="canonical" href="https://mltheory.dev/p/private-hypothesis-selection-rounds.html">
 <meta name="DC.title" content="The Round Complexity of Locally Private Hypothesis Selection">
-<meta name="DC.date" content="2026-12-29">
+<meta name="DC.date" content="2026-12-31">
 <meta name="DC.type" content="Text">
 <meta name="DC.format" content="application/pdf">
 <meta name="DC.language" content="en">
 <meta property="og:type" content="article">
 <meta property="og:title" content="The Round Complexity of Locally Private Hypothesis Selection">
 <meta property="og:url" content="https://mltheory.dev/p/private-hypothesis-selection-rounds.html">
-<meta property="og:description" content="How many rounds of interaction are needed for locally private hypothesis selection with a linear number of samples?">
-<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25770204">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "The Round Complexity of Locally Private Hypothesis Selection", "name": "The Round Complexity of Locally Private Hypothesis Selection", "abstract": "How many rounds of interaction are needed for locally private hypothesis selection with a linear number of samples? Given k candidate distributions, the goal is to select a candidate whose total variation distance from the population is close to the best available distance. For fixed privacy, accuracy and confidence parameters, the necessary and sufficient number of rounds for linear sample complexity is log* k up to an additive constant. This iterated logarithm counts how many times one takes logarithms to reach a constant. The selection algorithm concentrates candidates on a shared family of tests before applying one additional test per survivor. The lower bound allows arbitrary local randomizers.", "inLanguage": "en", "datePublished": "2026-12-29", "url": "https://mltheory.dev/p/private-hypothesis-selection-rounds.html", "mainEntityOfPage": "https://mltheory.dev/p/private-hypothesis-selection-rounds.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf", "encodingFormat": "application/pdf"}, "keywords": ["local differential privacy", "hypothesis selection", "total variation distance", "round complexity", "interactive protocols"], "identifier": "https://doi.org/10.5281/zenodo.25770204", "sameAs": ["https://doi.org/10.5281/zenodo.25770204", "https://github.com/andotheror/private-hypothesis-selection-rounds"]}</script>
-<meta name="citation_keywords" content="local differential privacy;hypothesis selection;total variation distance;round complexity;interactive protocols">
+<meta property="og:description" content="How many rounds and users does locally private hypothesis selection need, and can it attain approximation factor three?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25826935">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "The Round Complexity of Locally Private Hypothesis Selection", "name": "The Round Complexity of Locally Private Hypothesis Selection", "abstract": "Given k candidate distributions, how much interaction is necessary to privately select one nearly as close to the population as the best candidate? We prove that log* k+O(1) rounds suffice and log* k-O(1) are necessary for linear sample complexity at fixed accuracy, privacy and confidence. More generally, a lower bound with the r-fold iterated logarithm of k in r rounds is attained with one additional round. The approximation factor is 13+γ, or 9+γ with at most r+2 rounds, for any fixed γ>0. The constants are uniform in r. The algorithm uses a common set of events to make the surviving candidates concentrate on every test, with a small exceptional set that can depend on the test. One further event per candidate, chosen before observing any answers in the round, then suffices for a large reduction. The lower bound allows arbitrary local randomizers. With more interaction we attain factor three using the optimal number of users up to constants. We vary the confidence of each comparison according to the two candidates' previous wins and charge its cost to the loser.", "inLanguage": "en", "datePublished": "2026-12-31", "url": "https://mltheory.dev/p/private-hypothesis-selection-rounds.html", "mainEntityOfPage": "https://mltheory.dev/p/private-hypothesis-selection-rounds.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf", "encodingFormat": "application/pdf"}, "keywords": ["hypothesis selection", "local differential privacy", "batch complexity", "statistical queries"], "identifier": "https://doi.org/10.5281/zenodo.25826935", "sameAs": ["https://doi.org/10.5281/zenodo.25826935", "https://github.com/andotheror/private-hypothesis-selection-rounds"]}</script>
+<meta name="citation_keywords" content="hypothesis selection;local differential privacy;batch complexity;statistical queries">
 <script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 <style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
@@ -38,8 +38,8 @@ code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
 <h1>The Round Complexity of Locally Private Hypothesis Selection</h1>
 <p class="meta">December 29, 2026</p>
 <h2>Abstract</h2>
-<p class="abs">How many rounds of interaction are needed for locally private hypothesis selection with a linear number of samples? Given k candidate distributions, the goal is to select a candidate whose total variation distance from the population is close to the best available distance. For fixed privacy, accuracy and confidence parameters, the necessary and sufficient number of rounds for linear sample complexity is log* k up to an additive constant. This iterated logarithm counts how many times one takes logarithms to reach a constant. The selection algorithm concentrates candidates on a shared family of tests before applying one additional test per survivor. The lower bound allows arbitrary local randomizers.</p>
+<p class="abs">Given k candidate distributions, how much interaction is necessary to privately select one nearly as close to the population as the best candidate? We prove that log* k+O(1) rounds suffice and log* k-O(1) are necessary for linear sample complexity at fixed accuracy, privacy and confidence. More generally, a lower bound with the r-fold iterated logarithm of k in r rounds is attained with one additional round. The approximation factor is 13+γ, or 9+γ with at most r+2 rounds, for any fixed γ&gt;0. The constants are uniform in r. The algorithm uses a common set of events to make the surviving candidates concentrate on every test, with a small exceptional set that can depend on the test. One further event per candidate, chosen before observing any answers in the round, then suffices for a large reduction. The lower bound allows arbitrary local randomizers. With more interaction we attain factor three using the optimal number of users up to constants. We vary the confidence of each comparison according to the two candidates&#x27; previous wins and charge its cost to the loser.</p>
 
-<p class="kw">Keywords: local differential privacy, hypothesis selection, total variation distance, round complexity, interactive protocols</p>
-<p class="meta"><a href="https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25770204">doi:10.5281/zenodo.25770204</a> &middot; <a href="https://github.com/andotheror/private-hypothesis-selection-rounds">GitHub repository</a></p>
+<p class="kw">Keywords: hypothesis selection, local differential privacy, batch complexity, statistical queries</p>
+<p class="meta"><a href="https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25826935">doi:10.5281/zenodo.25826935</a> &middot; <a href="https://github.com/andotheror/private-hypothesis-selection-rounds">GitHub repository</a></p>
 </body></html>
