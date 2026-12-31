@@ -41,6 +41,7 @@
   <url><loc>https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/testing-conditional-models.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-exact-temperature-of-exponential-weight-aggregation.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/one-positive-reference.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-confidence-in-instance-optimal-collision-estimation.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -106,7 +107,6 @@
   <url><loc>https://mltheory.dev/p/scaffold-accelerated-communication-and-linear-speedup.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/active-learning-repeated-labels.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/adaptive-apple-tasting.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mltheory.dev/p/the-exact-temperature-of-exponential-weight-aggregation.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-early-termination-vector-search-stored-norm-query-order.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-exponential-kl-boundary-in-robust-pac-learning.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/averaging-shuffled-stochastic-extragradient-monotone-variational-inequalities.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -349,6 +349,7 @@
   <url><loc>https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/testing-conditional-models.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.pdf</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-exact-temperature-of-exponential-weight-aggregation.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/one-positive-reference.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-confidence-in-instance-optimal-collision-estimation.pdf</loc><lastmod>2026-12-31</lastmod></url>
@@ -414,7 +415,6 @@
   <url><loc>https://mltheory.dev/p/scaffold-accelerated-communication-and-linear-speedup.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/active-learning-repeated-labels.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/adaptive-apple-tasting.pdf</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mltheory.dev/p/the-exact-temperature-of-exponential-weight-aggregation.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-early-termination-vector-search-stored-norm-query-order.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-exponential-kl-boundary-in-robust-pac-learning.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/averaging-shuffled-stochastic-extragradient-monotone-variational-inequalities.pdf</loc><lastmod>2026-12-29</lastmod></url>
