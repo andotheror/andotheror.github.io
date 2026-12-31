@@ -35,6 +35,7 @@
   <url><loc>https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/one-positive-reference.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/exact-steps-for-the-penalty-in-langevin-monte-carlo.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/momentum-between-epochs-accelerates-random-reshuffling.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/batch-active-learning-unspecified-confidence.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/jackknife-plus-joint-laws.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -335,6 +336,7 @@
   <url><loc>https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/one-positive-reference.pdf</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/exact-steps-for-the-penalty-in-langevin-monte-carlo.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/momentum-between-epochs-accelerates-random-reshuffling.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/batch-active-learning-unspecified-confidence.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/jackknife-plus-joint-laws.pdf</loc><lastmod>2026-12-31</lastmod></url>
