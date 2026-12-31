@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Noise Floor of Low-Precision SGD</title>
+<meta name="citation_title" content="The Noise Floor of Low-Precision SGD">
+<meta name="citation_publication_date" content="2026/12/30">
+<meta name="citation_online_date" content="2026/12/30">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.html">
+<meta name="description" content="Is the error floor of SGD with low-precision weights caused by the rounding rule or by the memory?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25818386">
+<link rel="canonical" href="https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.html">
+<meta name="DC.title" content="The Noise Floor of Low-Precision SGD">
+<meta name="DC.date" content="2026-12-30">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Noise Floor of Low-Precision SGD">
+<meta property="og:url" content="https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.html">
+<meta property="og:description" content="Is the error floor of SGD with low-precision weights caused by the rounding rule or by the memory?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25818386">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "The Noise Floor of Low-Precision SGD", "name": "The Noise Floor of Low-Precision SGD", "abstract": "If the weights of SGD are stored on a grid with spacing $\\Delta$ and updated with stochastic rounding, then the error does not go to zero with the step size. It stays at order $\\sigma\\Delta$, where $\\sigma$ is the noise of the gradients. We ask what is needed to do better. We prove a lower bound for every algorithm that applies a fixed update rule to a state with finitely many values. If the noise has a smooth density with a bounded score, as for logistic noise, then no rounding rule improves the floor $\\sigma\\Delta$ by more than a constant. For Gaussian noise no such algorithm can keep the error after $T$ steps below the order $\\sigma\\Delta/\\sqrt{\\log T}$. Rounding to nearest, which is usually avoided because it is biased and loses small updates, attains this rate for all smooth functions with a Polyak--{\\L}ojasiewicz condition. A clock and a flag with three values for each weight lead below both floors. The agreement rule keeps the weights fixed for $m$ steps and moves a weight by $\\Delta$ if the signs of its $m$ gradients agree. For symmetric noise with a bounded density that is positive near zero its floor is of order $\\sigma\\Delta/m$, and $m$ can grow like $\\log T$. In differentially private training of small models, where Gaussian noise is added to every coordinate, rounding to nearest has a lower loss than stochastic rounding at the same precision, and the agreement rule is better than both on the coarser grid. With the noise of small minibatches alone, stochastic rounding is the better rule.", "inLanguage": "en", "datePublished": "2026-12-30", "url": "https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.html", "mainEntityOfPage": "https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.pdf", "encodingFormat": "application/pdf"}, "keywords": ["low-precision training", "quantized SGD", "stochastic rounding", "round to nearest", "fixed-point weights", "error floor", "finite memory estimation", "lower bound", "van Trees inequality", "differentially private SGD", "sign agreement", "Polyak-Lojasiewicz condition"], "identifier": "https://doi.org/10.5281/zenodo.25818386", "sameAs": ["https://doi.org/10.5281/zenodo.25818386", "https://github.com/andotheror/noise-floor-low-precision-sgd"]}</script>
+<meta name="citation_keywords" content="low-precision training;quantized SGD;stochastic rounding;round to nearest;fixed-point weights;error floor;finite memory estimation;lower bound;van Trees inequality;differentially private SGD;sign agreement;Polyak-Lojasiewicz condition">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>The Noise Floor of Low-Precision SGD</h1>
+<p class="meta">December 30, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">If the weights of SGD are stored on a grid with spacing $\Delta$ and updated with stochastic rounding, then the error does not go to zero with the step size. It stays at order $\sigma\Delta$, where $\sigma$ is the noise of the gradients. We ask what is needed to do better. We prove a lower bound for every algorithm that applies a fixed update rule to a state with finitely many values. If the noise has a smooth density with a bounded score, as for logistic noise, then no rounding rule improves the floor $\sigma\Delta$ by more than a constant. For Gaussian noise no such algorithm can keep the error after $T$ steps below the order $\sigma\Delta/\sqrt{\log T}$. Rounding to nearest, which is usually avoided because it is biased and loses small updates, attains this rate for all smooth functions with a Polyak--{\L}ojasiewicz condition. A clock and a flag with three values for each weight lead below both floors. The agreement rule keeps the weights fixed for $m$ steps and moves a weight by $\Delta$ if the signs of its $m$ gradients agree. For symmetric noise with a bounded density that is positive near zero its floor is of order $\sigma\Delta/m$, and $m$ can grow like $\log T$. In differentially private training of small models, where Gaussian noise is added to every coordinate, rounding to nearest has a lower loss than stochastic rounding at the same precision, and the agreement rule is better than both on the coarser grid. With the noise of small minibatches alone, stochastic rounding is the better rule.</p>
+
+<p class="kw">Keywords: low-precision training, quantized SGD, stochastic rounding, round to nearest, fixed-point weights, error floor, finite memory estimation, lower bound, van Trees inequality, differentially private SGD, sign agreement, Polyak-Lojasiewicz condition</p>
+<p class="meta"><a href="https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25818386">doi:10.5281/zenodo.25818386</a> &middot; <a href="https://github.com/andotheror/noise-floor-low-precision-sgd">GitHub repository</a></p>
+</body></html>
