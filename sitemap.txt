@@ -11,6 +11,7 @@ https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-fini
 https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.html
 https://mltheory.dev/p/fast-swap-agnostic-regression.html
 https://mltheory.dev/p/block-preview-online-learning.html
+https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html
 https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.html
 https://mltheory.dev/p/how-large-should-a-shuffle-buffer-be-convergence-rates-of-sgd.html
 https://mltheory.dev/p/fast-answers-pure-exploration.html
@@ -47,7 +48,6 @@ https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.htm
 https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.html
 https://mltheory.dev/p/more-chains-can-shorten-the-burn-in-of-reversible-mcmc.html
 https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.html
-https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.html
 https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.html
 https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.html
 https://mltheory.dev/p/jointly-private-bandits-with-public-action-sets.html
@@ -69,11 +69,11 @@ https://mltheory.dev/p/reporting-order-uniformity-testing.html
 https://mltheory.dev/p/minimax-switching-regret.html
 https://mltheory.dev/p/adaptive-bandit-baseline-safety.html
 https://mltheory.dev/p/decision-value-sample-complexity.html
+https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.html
 https://mltheory.dev/p/shared-randomness-replicable-estimation.html
 https://mltheory.dev/p/certifying-coverage-covariate-shift.html
 https://mltheory.dev/p/unsigned-errors-online-regression.html
 https://mltheory.dev/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.html
-https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.html
 https://mltheory.dev/p/noisy-previews-online-convex-optimization.html
 https://mltheory.dev/p/replicable-estimation-private-reports.html
 https://mltheory.dev/p/blocking-bandits-periodic-regret.html
@@ -304,6 +304,7 @@ https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-fini
 https://mltheory.dev/p/the-price-of-obliviousness-in-noisy-linear-reconstruction.pdf
 https://mltheory.dev/p/fast-swap-agnostic-regression.pdf
 https://mltheory.dev/p/block-preview-online-learning.pdf
+https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf
 https://mltheory.dev/p/learning-unknown-partitions-in-three-and-four-rounds.pdf
 https://mltheory.dev/p/how-large-should-a-shuffle-buffer-be-convergence-rates-of-sgd.pdf
 https://mltheory.dev/p/fast-answers-pure-exploration.pdf
@@ -340,7 +341,6 @@ https://mltheory.dev/p/measure-twice-the-exact-price-of-unknown-noise-levels.pdf
 https://mltheory.dev/p/what-a-kink-costs-langevin-monte-carlo-and-how-to-avoid-it.pdf
 https://mltheory.dev/p/more-chains-can-shorten-the-burn-in-of-reversible-mcmc.pdf
 https://mltheory.dev/p/isotropic-gradient-noise-is-cheap-for-langevin-monte-carlo.pdf
-https://mltheory.dev/p/normalization-last-iterate-limits-large-adaptive-steps.pdf
 https://mltheory.dev/p/the-noise-floor-of-low-precision-sgd.pdf
 https://mltheory.dev/p/when-does-learning-rate-decay-reduce-client-drift-in-federated-averaging.pdf
 https://mltheory.dev/p/jointly-private-bandits-with-public-action-sets.pdf
@@ -362,11 +362,11 @@ https://mltheory.dev/p/reporting-order-uniformity-testing.pdf
 https://mltheory.dev/p/minimax-switching-regret.pdf
 https://mltheory.dev/p/adaptive-bandit-baseline-safety.pdf
 https://mltheory.dev/p/decision-value-sample-complexity.pdf
+https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.pdf
 https://mltheory.dev/p/shared-randomness-replicable-estimation.pdf
 https://mltheory.dev/p/certifying-coverage-covariate-shift.pdf
 https://mltheory.dev/p/unsigned-errors-online-regression.pdf
 https://mltheory.dev/p/sgd-tracks-a-drifting-regression-within-a-factor-4-e-of-optimal.pdf
-https://mltheory.dev/p/anytime-last-iterates-in-fixed-dimension.pdf
 https://mltheory.dev/p/noisy-previews-online-convex-optimization.pdf
 https://mltheory.dev/p/replicable-estimation-private-reports.pdf
 https://mltheory.dev/p/blocking-bandits-periodic-regret.pdf
