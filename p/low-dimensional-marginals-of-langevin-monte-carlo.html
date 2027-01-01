@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Low-Dimensional Marginals of Langevin Monte Carlo Are Accurate to First Order in the Step Size</title>
+<meta name="citation_title" content="Low-Dimensional Marginals of Langevin Monte Carlo Are Accurate to First Order in the Step Size">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/01">
+<meta name="citation_online_date" content="2027/01/01">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.html">
+<meta name="description" content="How accurate is the unadjusted Langevin algorithm for a few coordinates of a high-dimensional distribution?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25877408">
+<link rel="canonical" href="https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.html">
+<meta name="DC.title" content="Low-Dimensional Marginals of Langevin Monte Carlo Are Accurate to First Order in the Step Size">
+<meta name="DC.date" content="2027-01-01">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Low-Dimensional Marginals of Langevin Monte Carlo Are Accurate to First Order in the Step Size">
+<meta property="og:url" content="https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.html">
+<meta property="og:description" content="How accurate is the unadjusted Langevin algorithm for a few coordinates of a high-dimensional distribution?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25877408">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Low-Dimensional Marginals of Langevin Monte Carlo Are Accurate to First Order in the Step Size", "name": "Low-Dimensional Marginals of Langevin Monte Carlo Are Accurate to First Order in the Step Size", "abstract": "The unadjusted Langevin algorithm samples from a density on $\\mathbb R^n$ with a bias that grows with $n$. Often only a few coordinates matter. If the coordinates interact weakly or along a sparse graph, the bias of the joint law of $K$ coordinates is known to depend on $K$ and not on $n$. This effect is called delocalization of bias. For a strongly log-concave density with a bounded Hessian the available bounds are of order $\\sqrt{hK}$ in the step size $h$, both in total variation and in the Wasserstein distance, up to logarithms. We prove the order $h\\sqrt K$ for both distances under the same bound on second derivatives, without a condition on third derivatives. For total variation with a constant step size the bound also contains the root of a logarithm of $h$. The order is sharp. With decreasing steps, about $\\sqrt K/\\varepsilon$ steps give the accuracy $\\varepsilon$ for every set of $K$ coordinates, instead of $K/\\varepsilon^2$. If the interactions are small compared with the convexity, the bound contains the dimension $n$ nowhere, and it depends on the condition number $\\kappa$ only through the scaled step size and a logarithm. For interactions of any strength on a graph with polynomial growth of degree $p$ there is an additional factor of order $\\kappa^{p/4}$. The bounds hold for the relative entropy of the marginals. The proof steers the algorithm towards a corrected copy of the stationary diffusion. The new element is that each coordinate has its own schedule. The chosen coordinates are steered strongly at the end, and the others less the further away they are. Exact computations for Gaussian fields and simulations of a nonlinear chain show an error that is proportional to $h$ and does not change with $n$.", "inLanguage": "en", "datePublished": "2027-01-01", "url": "https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.html", "mainEntityOfPage": "https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.pdf", "encodingFormat": "application/pdf"}, "keywords": ["unadjusted Langevin algorithm", "Langevin Monte Carlo", "delocalization of bias", "low-dimensional marginals", "MCMC", "high-dimensional sampling", "discretization bias", "total variation", "relative entropy", "Wasserstein distance", "log-concave sampling", "sparse interactions", "weak interactions", "graphical models", "shifted composition"], "identifier": "https://doi.org/10.5281/zenodo.25877408", "sameAs": ["https://doi.org/10.5281/zenodo.25877408", "https://github.com/andotheror/langevin-monte-carlo-marginal-bias"]}</script>
+<meta name="citation_keywords" content="unadjusted Langevin algorithm;Langevin Monte Carlo;delocalization of bias;low-dimensional marginals;MCMC;high-dimensional sampling;discretization bias;total variation;relative entropy;Wasserstein distance;log-concave sampling;sparse interactions;weak interactions;graphical models;shifted composition">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Low-Dimensional Marginals of Langevin Monte Carlo Are Accurate to First Order in the Step Size</h1>
+<p class="meta">January 1, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">The unadjusted Langevin algorithm samples from a density on $\mathbb R^n$ with a bias that grows with $n$. Often only a few coordinates matter. If the coordinates interact weakly or along a sparse graph, the bias of the joint law of $K$ coordinates is known to depend on $K$ and not on $n$. This effect is called delocalization of bias. For a strongly log-concave density with a bounded Hessian the available bounds are of order $\sqrt{hK}$ in the step size $h$, both in total variation and in the Wasserstein distance, up to logarithms. We prove the order $h\sqrt K$ for both distances under the same bound on second derivatives, without a condition on third derivatives. For total variation with a constant step size the bound also contains the root of a logarithm of $h$. The order is sharp. With decreasing steps, about $\sqrt K/\varepsilon$ steps give the accuracy $\varepsilon$ for every set of $K$ coordinates, instead of $K/\varepsilon^2$. If the interactions are small compared with the convexity, the bound contains the dimension $n$ nowhere, and it depends on the condition number $\kappa$ only through the scaled step size and a logarithm. For interactions of any strength on a graph with polynomial growth of degree $p$ there is an additional factor of order $\kappa^{p/4}$. The bounds hold for the relative entropy of the marginals. The proof steers the algorithm towards a corrected copy of the stationary diffusion. The new element is that each coordinate has its own schedule. The chosen coordinates are steered strongly at the end, and the others less the further away they are. Exact computations for Gaussian fields and simulations of a nonlinear chain show an error that is proportional to $h$ and does not change with $n$.</p>
+
+<p class="kw">Keywords: unadjusted Langevin algorithm, Langevin Monte Carlo, delocalization of bias, low-dimensional marginals, MCMC, high-dimensional sampling, discretization bias, total variation, relative entropy, Wasserstein distance, log-concave sampling, sparse interactions, weak interactions, graphical models, shifted composition</p>
+<p class="meta"><a href="https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25877408">doi:10.5281/zenodo.25877408</a> &middot; <a href="https://github.com/andotheror/langevin-monte-carlo-marginal-bias">GitHub repository</a></p>
+</body></html>
