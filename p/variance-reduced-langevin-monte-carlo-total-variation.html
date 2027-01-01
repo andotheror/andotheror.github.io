@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Faster Rates for Variance-Reduced Langevin Monte Carlo in Total Variation</title>
+<meta name="citation_title" content="Faster Rates for Variance-Reduced Langevin Monte Carlo in Total Variation">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/01">
+<meta name="citation_online_date" content="2027/01/01">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/variance-reduced-langevin-monte-carlo-total-variation.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/variance-reduced-langevin-monte-carlo-total-variation.html">
+<meta name="description" content="How many gradients does variance-reduced (SVRG) Langevin Monte Carlo need to sample from a posterior with n observations?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25875753">
+<link rel="canonical" href="https://mltheory.dev/p/variance-reduced-langevin-monte-carlo-total-variation.html">
+<meta name="DC.title" content="Faster Rates for Variance-Reduced Langevin Monte Carlo in Total Variation">
+<meta name="DC.date" content="2027-01-01">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Faster Rates for Variance-Reduced Langevin Monte Carlo in Total Variation">
+<meta property="og:url" content="https://mltheory.dev/p/variance-reduced-langevin-monte-carlo-total-variation.html">
+<meta property="og:description" content="How many gradients does variance-reduced (SVRG) Langevin Monte Carlo need to sample from a posterior with n observations?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25875753">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Faster Rates for Variance-Reduced Langevin Monte Carlo in Total Variation", "name": "Faster Rates for Variance-Reduced Langevin Monte Carlo in Total Variation", "abstract": "Stochastic variance-reduced gradient (SVRG) Langevin dynamics samples from a density $\\pi\\propto e^{-V}$ with $V=\\frac1n\\sum_if_i$. It computes a full gradient once per epoch and uses small batches in between. Known bounds suggest batches and epochs of length $\\sqrt n$ and need of the order $\\sqrt n\\,d/\\varepsilon^2$ component gradients for total variation error $\\varepsilon$ in dimension $d$. We prove much smaller bounds for strongly log-concave $\\pi$. For Bayesian logistic regression and other generalized linear models with observations of comparable size and a fixed condition number, $n+\\sqrt d/\\varepsilon+d^{3/4}\\sqrt{n/\\varepsilon}+d\\sqrt n$ component gradients are enough, up to logarithms and terms without $n$. In particular, a logarithmic number of passes over the data suffices if $n\\ge\\max\\{d^2,d^{3/2}/\\varepsilon\\}$ up to logarithms. For logistic regression only the condition number at the mode matters in this range, although the density is not strongly log-concave without a prior. After a logarithmic number of passes, each further nearly independent sample costs only $d^{3/2}/\\varepsilon+d^2+d^{5/2}\\varepsilon$ component gradients, independently of $n$. The known guarantee of samplers with rejection steps for this case is $n+d^{3/2}\\sqrt n$. For general finite sums we obtain $n+\\sqrt d/\\varepsilon+\\tau\\sqrt{nd/\\varepsilon}+\\rho\\sqrt{nd}$, where $\\rho$ compares the smoothness of a single $f_i$ with that of $V$, and $\\tau\\le\\rho$ measures how the gradient noise is spread over the directions. The reason for the improvement is that the noise of the batches has mean zero, so that the law of the output feels it only to second order. We also show that the iterates have the same law at each time as a Markov chain in which the noise is averaged over the unknown start of the epoch. For quadratic $f_i$ this improves the rate once more. Exact computations for a Gaussian target agree with the dependence on step size, dimension, epoch length and batch size.", "inLanguage": "en", "datePublished": "2027-01-01", "url": "https://mltheory.dev/p/variance-reduced-langevin-monte-carlo-total-variation.html", "mainEntityOfPage": "https://mltheory.dev/p/variance-reduced-langevin-monte-carlo-total-variation.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/variance-reduced-langevin-monte-carlo-total-variation.pdf", "encodingFormat": "application/pdf"}, "keywords": ["SVRG Langevin dynamics", "SVRG-LD", "variance-reduced stochastic gradient Langevin dynamics", "SGLD", "stochastic gradient MCMC", "finite-sum sampling", "log-concave sampling", "total variation", "gradient complexity", "mini-batch size", "Bayesian logistic regression", "control variates"], "identifier": "https://doi.org/10.5281/zenodo.25875753", "sameAs": ["https://doi.org/10.5281/zenodo.25875753", "https://github.com/andotheror/variance-reduced-langevin-monte-carlo"]}</script>
+<meta name="citation_keywords" content="SVRG Langevin dynamics;SVRG-LD;variance-reduced stochastic gradient Langevin dynamics;SGLD;stochastic gradient MCMC;finite-sum sampling;log-concave sampling;total variation;gradient complexity;mini-batch size;Bayesian logistic regression;control variates">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Faster Rates for Variance-Reduced Langevin Monte Carlo in Total Variation</h1>
+<p class="meta">January 1, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Stochastic variance-reduced gradient (SVRG) Langevin dynamics samples from a density $\pi\propto e^{-V}$ with $V=\frac1n\sum_if_i$. It computes a full gradient once per epoch and uses small batches in between. Known bounds suggest batches and epochs of length $\sqrt n$ and need of the order $\sqrt n\,d/\varepsilon^2$ component gradients for total variation error $\varepsilon$ in dimension $d$. We prove much smaller bounds for strongly log-concave $\pi$. For Bayesian logistic regression and other generalized linear models with observations of comparable size and a fixed condition number, $n+\sqrt d/\varepsilon+d^{3/4}\sqrt{n/\varepsilon}+d\sqrt n$ component gradients are enough, up to logarithms and terms without $n$. In particular, a logarithmic number of passes over the data suffices if $n\ge\max\{d^2,d^{3/2}/\varepsilon\}$ up to logarithms. For logistic regression only the condition number at the mode matters in this range, although the density is not strongly log-concave without a prior. After a logarithmic number of passes, each further nearly independent sample costs only $d^{3/2}/\varepsilon+d^2+d^{5/2}\varepsilon$ component gradients, independently of $n$. The known guarantee of samplers with rejection steps for this case is $n+d^{3/2}\sqrt n$. For general finite sums we obtain $n+\sqrt d/\varepsilon+\tau\sqrt{nd/\varepsilon}+\rho\sqrt{nd}$, where $\rho$ compares the smoothness of a single $f_i$ with that of $V$, and $\tau\le\rho$ measures how the gradient noise is spread over the directions. The reason for the improvement is that the noise of the batches has mean zero, so that the law of the output feels it only to second order. We also show that the iterates have the same law at each time as a Markov chain in which the noise is averaged over the unknown start of the epoch. For quadratic $f_i$ this improves the rate once more. Exact computations for a Gaussian target agree with the dependence on step size, dimension, epoch length and batch size.</p>
+
+<p class="kw">Keywords: SVRG Langevin dynamics, SVRG-LD, variance-reduced stochastic gradient Langevin dynamics, SGLD, stochastic gradient MCMC, finite-sum sampling, log-concave sampling, total variation, gradient complexity, mini-batch size, Bayesian logistic regression, control variates</p>
+<p class="meta"><a href="https://mltheory.dev/p/variance-reduced-langevin-monte-carlo-total-variation.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25875753">doi:10.5281/zenodo.25875753</a> &middot; <a href="https://github.com/andotheror/variance-reduced-langevin-monte-carlo">GitHub repository</a></p>
+</body></html>

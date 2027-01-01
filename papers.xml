@@ -12,6 +12,7 @@
   <url><loc>https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/online-smooth-multicalibration-optimal-rates.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/variance-reduced-langevin-monte-carlo-total-variation.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-sample-cost-of-replicable-hockey-stick-divergence-estimation.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -336,6 +337,7 @@
   <url><loc>https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/online-smooth-multicalibration-optimal-rates.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.pdf</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/variance-reduced-langevin-monte-carlo-total-variation.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-sample-cost-of-replicable-hockey-stick-divergence-estimation.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.pdf</loc><lastmod>2027-01-01</lastmod></url>
