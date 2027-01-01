@@ -51,6 +51,7 @@ https://mltheory.dev/p/one-positive-reference.html
 https://mltheory.dev/p/the-price-of-confidence-in-instance-optimal-collision-estimation.html
 https://mltheory.dev/p/exact-steps-for-the-penalty-in-langevin-monte-carlo.html
 https://mltheory.dev/p/how-many-answers-per-prompt-to-estimate-average-entropy.html
+https://mltheory.dev/p/how-many-test-labels-does-the-risk-coverage-curve-need.html
 https://mltheory.dev/p/momentum-between-epochs-accelerates-random-reshuffling.html
 https://mltheory.dev/p/batch-active-learning-unspecified-confidence.html
 https://mltheory.dev/p/jackknife-plus-joint-laws.html
@@ -363,6 +364,7 @@ https://mltheory.dev/p/one-positive-reference.pdf
 https://mltheory.dev/p/the-price-of-confidence-in-instance-optimal-collision-estimation.pdf
 https://mltheory.dev/p/exact-steps-for-the-penalty-in-langevin-monte-carlo.pdf
 https://mltheory.dev/p/how-many-answers-per-prompt-to-estimate-average-entropy.pdf
+https://mltheory.dev/p/how-many-test-labels-does-the-risk-coverage-curve-need.pdf
 https://mltheory.dev/p/momentum-between-epochs-accelerates-random-reshuffling.pdf
 https://mltheory.dev/p/batch-active-learning-unspecified-confidence.pdf
 https://mltheory.dev/p/jackknife-plus-joint-laws.pdf

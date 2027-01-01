@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Many Test Labels Does the Risk-Coverage Curve Need?</title>
+<meta name="citation_title" content="How Many Test Labels Does the Risk-Coverage Curve Need?">
+<meta name="citation_publication_date" content="2026/12/31">
+<meta name="citation_online_date" content="2026/12/31">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/how-many-test-labels-does-the-risk-coverage-curve-need.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/how-many-test-labels-does-the-risk-coverage-curve-need.html">
+<meta name="description" content="How many labeled test examples are needed to estimate the area under the risk-coverage curve (AURC) of a selective classifier, and how can one attach an error bar to it?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25856367">
+<link rel="canonical" href="https://mltheory.dev/p/how-many-test-labels-does-the-risk-coverage-curve-need.html">
+<meta name="DC.title" content="How Many Test Labels Does the Risk-Coverage Curve Need?">
+<meta name="DC.date" content="2026-12-31">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How Many Test Labels Does the Risk-Coverage Curve Need?">
+<meta property="og:url" content="https://mltheory.dev/p/how-many-test-labels-does-the-risk-coverage-curve-need.html">
+<meta property="og:description" content="How many labeled test examples are needed to estimate the area under the risk-coverage curve (AURC) of a selective classifier, and how can one attach an error bar to it?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25856367">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "How Many Test Labels Does the Risk-Coverage Curve Need?", "name": "How Many Test Labels Does the Risk-Coverage Curve Need?", "abstract": "Selective classifiers and confidence scores are compared by the area under the risk-coverage curve (AURC), often without error bars. The metric averages the error rate over all coverages, and the error rates at low coverage are computed from a few examples. So it is not clear how precise it is. We give bounds that hold for every distribution and every number $n$ of labels. The bias is at most $\\frac1n$, and the variance is at most $\\frac{0.61}n$ up to a term of order $\\frac{\\ln^2n}{n^2}$, which removes a logarithm from the known rate. We also find the exact constant of the worst case, which is $0.5422$. For an accuracy it is $\\frac14$. The proofs use an identity for the weighted counts of errors and correct examples, which turns the worst case into a variational problem in one dimension. The same bound gives confidence intervals with a guarantee for every $n$. For the generalized version AUGRC the constant is $\\frac{27}{256}$. The jackknife has a closed form that costs one pass over the sorted examples, and we use it for an interval that remains useful if the sample contains few errors or none, where the bootstrap fails. We compare confidence scores of four networks with $4\\,000$ to $12\\,000$ labels. For the same relative precision AURC needs more than three times as many labels as the error rate, and $11$ of $45$ paired comparisons of scores are not decided.", "inLanguage": "en", "datePublished": "2026-12-31", "url": "https://mltheory.dev/p/how-many-test-labels-does-the-risk-coverage-curve-need.html", "mainEntityOfPage": "https://mltheory.dev/p/how-many-test-labels-does-the-risk-coverage-curve-need.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/how-many-test-labels-does-the-risk-coverage-curve-need.pdf", "encodingFormat": "application/pdf"}, "keywords": ["selective classification", "risk-coverage curve", "AURC", "AUGRC", "confidence intervals", "error bars", "jackknife", "sample size", "uncertainty estimation", "confidence scores", "AUTOC"], "identifier": "https://doi.org/10.5281/zenodo.25856367", "sameAs": ["https://doi.org/10.5281/zenodo.25856367", "https://github.com/andotheror/aurc-confidence-intervals"]}</script>
+<meta name="citation_keywords" content="selective classification;risk-coverage curve;AURC;AUGRC;confidence intervals;error bars;jackknife;sample size;uncertainty estimation;confidence scores;AUTOC">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>How Many Test Labels Does the Risk-Coverage Curve Need?</h1>
+<p class="meta">December 31, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Selective classifiers and confidence scores are compared by the area under the risk-coverage curve (AURC), often without error bars. The metric averages the error rate over all coverages, and the error rates at low coverage are computed from a few examples. So it is not clear how precise it is. We give bounds that hold for every distribution and every number $n$ of labels. The bias is at most $\frac1n$, and the variance is at most $\frac{0.61}n$ up to a term of order $\frac{\ln^2n}{n^2}$, which removes a logarithm from the known rate. We also find the exact constant of the worst case, which is $0.5422$. For an accuracy it is $\frac14$. The proofs use an identity for the weighted counts of errors and correct examples, which turns the worst case into a variational problem in one dimension. The same bound gives confidence intervals with a guarantee for every $n$. For the generalized version AUGRC the constant is $\frac{27}{256}$. The jackknife has a closed form that costs one pass over the sorted examples, and we use it for an interval that remains useful if the sample contains few errors or none, where the bootstrap fails. We compare confidence scores of four networks with $4\,000$ to $12\,000$ labels. For the same relative precision AURC needs more than three times as many labels as the error rate, and $11$ of $45$ paired comparisons of scores are not decided.</p>
+
+<p class="kw">Keywords: selective classification, risk-coverage curve, AURC, AUGRC, confidence intervals, error bars, jackknife, sample size, uncertainty estimation, confidence scores, AUTOC</p>
+<p class="meta"><a href="https://mltheory.dev/p/how-many-test-labels-does-the-risk-coverage-curve-need.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25856367">doi:10.5281/zenodo.25856367</a> &middot; <a href="https://github.com/andotheror/aurc-confidence-intervals">GitHub repository</a></p>
+</body></html>
