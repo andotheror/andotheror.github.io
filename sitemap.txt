@@ -2,6 +2,7 @@ https://mltheory.dev/
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html
 https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.html
 https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.html
+https://mltheory.dev/p/averaging-shuffled-stochastic-extragradient-monotone-variational-inequalities.html
 https://mltheory.dev/p/private-hypothesis-selection-rounds.html
 https://mltheory.dev/p/robust-mean-symmetric-norms.html
 https://mltheory.dev/p/the-logarithmic-price-of-bandit-feedback-binary-policies-and-agnostic-apple-tasting.html
@@ -118,7 +119,6 @@ https://mltheory.dev/p/active-learning-repeated-labels.html
 https://mltheory.dev/p/adaptive-apple-tasting.html
 https://mltheory.dev/p/optimal-early-termination-vector-search-stored-norm-query-order.html
 https://mltheory.dev/p/the-exponential-kl-boundary-in-robust-pac-learning.html
-https://mltheory.dev/p/averaging-shuffled-stochastic-extragradient-monotone-variational-inequalities.html
 https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.html
 https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.html
 https://mltheory.dev/p/smoothed-convex-gradient-learning.html
@@ -318,6 +318,7 @@ https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf
 https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.pdf
 https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.pdf
+https://mltheory.dev/p/averaging-shuffled-stochastic-extragradient-monotone-variational-inequalities.pdf
 https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf
 https://mltheory.dev/p/robust-mean-symmetric-norms.pdf
 https://mltheory.dev/p/the-logarithmic-price-of-bandit-feedback-binary-policies-and-agnostic-apple-tasting.pdf
@@ -434,7 +435,6 @@ https://mltheory.dev/p/active-learning-repeated-labels.pdf
 https://mltheory.dev/p/adaptive-apple-tasting.pdf
 https://mltheory.dev/p/optimal-early-termination-vector-search-stored-norm-query-order.pdf
 https://mltheory.dev/p/the-exponential-kl-boundary-in-robust-pac-learning.pdf
-https://mltheory.dev/p/averaging-shuffled-stochastic-extragradient-monotone-variational-inequalities.pdf
 https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.pdf
 https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.pdf
 https://mltheory.dev/p/smoothed-convex-gradient-learning.pdf

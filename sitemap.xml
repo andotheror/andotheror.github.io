@@ -4,6 +4,7 @@
   <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/averaging-shuffled-stochastic-extragradient-monotone-variational-inequalities.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-hypothesis-selection-rounds.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/robust-mean-symmetric-norms.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-logarithmic-price-of-bandit-feedback-binary-policies-and-agnostic-apple-tasting.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -120,7 +121,6 @@
   <url><loc>https://mltheory.dev/p/adaptive-apple-tasting.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-early-termination-vector-search-stored-norm-query-order.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-exponential-kl-boundary-in-robust-pac-learning.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mltheory.dev/p/averaging-shuffled-stochastic-extragradient-monotone-variational-inequalities.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/smoothed-convex-gradient-learning.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -320,6 +320,7 @@
   <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.pdf</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/averaging-shuffled-stochastic-extragradient-monotone-variational-inequalities.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/robust-mean-symmetric-norms.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-logarithmic-price-of-bandit-feedback-binary-policies-and-agnostic-apple-tasting.pdf</loc><lastmod>2026-12-31</lastmod></url>
@@ -436,7 +437,6 @@
   <url><loc>https://mltheory.dev/p/adaptive-apple-tasting.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-early-termination-vector-search-stored-norm-query-order.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-exponential-kl-boundary-in-robust-pac-learning.pdf</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mltheory.dev/p/averaging-shuffled-stochastic-extragradient-monotone-variational-inequalities.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/scaffold-client-sampling-one-client-breaks-acceleration-server-step.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/coin-flips-matter-in-games-averaging-replaces-them.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mltheory.dev/p/smoothed-convex-gradient-learning.pdf</loc><lastmod>2026-12-29</lastmod></url>
