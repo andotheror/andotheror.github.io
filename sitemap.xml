@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mltheory.dev/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -322,6 +323,7 @@
   <url><loc>https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.pdf</loc><lastmod>2027-01-01</lastmod></url>

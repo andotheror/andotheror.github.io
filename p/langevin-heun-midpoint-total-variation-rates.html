@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cooling Down Midpoint Langevin Samplers: From Wasserstein to Total Variation Rates</title>
+<meta name="citation_title" content="Cooling Down Midpoint Langevin Samplers: From Wasserstein to Total Variation Rates">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/01">
+<meta name="citation_online_date" content="2027/01/01">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.html">
+<meta name="description" content="Do the fast Wasserstein rates of Heun and midpoint Langevin samplers also hold in total variation?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25867412">
+<link rel="canonical" href="https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.html">
+<meta name="DC.title" content="Cooling Down Midpoint Langevin Samplers: From Wasserstein to Total Variation Rates">
+<meta name="DC.date" content="2027-01-01">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cooling Down Midpoint Langevin Samplers: From Wasserstein to Total Variation Rates">
+<meta property="og:url" content="https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.html">
+<meta property="og:description" content="Do the fast Wasserstein rates of Heun and midpoint Langevin samplers also hold in total variation?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25867412">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Cooling Down Midpoint Langevin Samplers: From Wasserstein to Total Variation Rates", "name": "Cooling Down Midpoint Langevin Samplers: From Wasserstein to Total Variation Rates", "abstract": "Discretizations of Langevin dynamics with two gradients per step sample faster than the Euler method. For strongly log-concave densities in dimension $d$ with a bounded Hessian, it was shown recently that the Heun method needs of the order $d^{1/3}\\varepsilon^{-2/3}$ steps and an underdamped midpoint method $d^{1/4}\\varepsilon^{-1/2}$ steps for error $\\varepsilon$ in Wasserstein distance, while the Euler method needs $d^{1/2}\\varepsilon^{-1}$. We ask whether this advantage survives in total variation, which controls the probabilities of events. For the Heun method with a constant step size the answer is no. For each small step size there is a well-conditioned target for which the error in total variation is at least of order $\\sqrt d$ times the step size. So a guarantee for the whole class needs $d^{1/2}\\varepsilon^{-1}$ steps, as for the Euler method. The remedy is simple. We let the step size decrease geometrically in a short final phase. This cool-down increases the number of steps only by a constant factor, and the error in total variation then has the Wasserstein rate $d^{1/3}\\varepsilon^{-2/3}$. The underdamped midpoint method with a cool-down also has its Wasserstein rate $d^{1/4}\\varepsilon^{-1/2}$ in total variation, with the same power of the condition number. The cool-down can be applied to the output of any other sampler, and it turns accuracy in Wasserstein distance into accuracy in total variation. The proofs are short. They combine known one-step errors in Wasserstein distance with a telescoping sum and with the smoothing effect of the remaining steps. In a numerical computation of the laws the cool-down reduces the error of the Heun method by factors between 2.6 and 70.", "inLanguage": "en", "datePublished": "2027-01-01", "url": "https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.html", "mainEntityOfPage": "https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.pdf", "encodingFormat": "application/pdf"}, "keywords": ["Langevin Monte Carlo", "log-concave sampling", "total variation distance", "Heun method", "exponential midpoint method", "underdamped Langevin dynamics", "decreasing step size", "Wasserstein distance", "mixing time", "discretization error"], "identifier": "https://doi.org/10.5281/zenodo.25867412", "sameAs": ["https://doi.org/10.5281/zenodo.25867412", "https://github.com/andotheror/langevin-midpoint-heun-total-variation"]}</script>
+<meta name="citation_keywords" content="Langevin Monte Carlo;log-concave sampling;total variation distance;Heun method;exponential midpoint method;underdamped Langevin dynamics;decreasing step size;Wasserstein distance;mixing time;discretization error">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Cooling Down Midpoint Langevin Samplers: From Wasserstein to Total Variation Rates</h1>
+<p class="meta">January 1, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Discretizations of Langevin dynamics with two gradients per step sample faster than the Euler method. For strongly log-concave densities in dimension $d$ with a bounded Hessian, it was shown recently that the Heun method needs of the order $d^{1/3}\varepsilon^{-2/3}$ steps and an underdamped midpoint method $d^{1/4}\varepsilon^{-1/2}$ steps for error $\varepsilon$ in Wasserstein distance, while the Euler method needs $d^{1/2}\varepsilon^{-1}$. We ask whether this advantage survives in total variation, which controls the probabilities of events. For the Heun method with a constant step size the answer is no. For each small step size there is a well-conditioned target for which the error in total variation is at least of order $\sqrt d$ times the step size. So a guarantee for the whole class needs $d^{1/2}\varepsilon^{-1}$ steps, as for the Euler method. The remedy is simple. We let the step size decrease geometrically in a short final phase. This cool-down increases the number of steps only by a constant factor, and the error in total variation then has the Wasserstein rate $d^{1/3}\varepsilon^{-2/3}$. The underdamped midpoint method with a cool-down also has its Wasserstein rate $d^{1/4}\varepsilon^{-1/2}$ in total variation, with the same power of the condition number. The cool-down can be applied to the output of any other sampler, and it turns accuracy in Wasserstein distance into accuracy in total variation. The proofs are short. They combine known one-step errors in Wasserstein distance with a telescoping sum and with the smoothing effect of the remaining steps. In a numerical computation of the laws the cool-down reduces the error of the Heun method by factors between 2.6 and 70.</p>
+
+<p class="kw">Keywords: Langevin Monte Carlo, log-concave sampling, total variation distance, Heun method, exponential midpoint method, underdamped Langevin dynamics, decreasing step size, Wasserstein distance, mixing time, discretization error</p>
+<p class="meta"><a href="https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25867412">doi:10.5281/zenodo.25867412</a> &middot; <a href="https://github.com/andotheror/langevin-midpoint-heun-total-variation">GitHub repository</a></p>
+</body></html>
