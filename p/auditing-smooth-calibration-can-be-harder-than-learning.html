@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auditing Smooth Calibration Can Be Harder than Learning</title>
+<meta name="citation_title" content="Auditing Smooth Calibration Can Be Harder than Learning">
+<meta name="citation_publication_date" content="2026/12/31">
+<meta name="citation_online_date" content="2026/12/31">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/auditing-smooth-calibration-can-be-harder-than-learning.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/auditing-smooth-calibration-can-be-harder-than-learning.html">
+<meta name="description" content="How many labeled samples does it take to measure or test the smooth calibration error of a given multiclass predictor?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25854330">
+<link rel="canonical" href="https://mltheory.dev/p/auditing-smooth-calibration-can-be-harder-than-learning.html">
+<meta name="DC.title" content="Auditing Smooth Calibration Can Be Harder than Learning">
+<meta name="DC.date" content="2026-12-31">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Auditing Smooth Calibration Can Be Harder than Learning">
+<meta property="og:url" content="https://mltheory.dev/p/auditing-smooth-calibration-can-be-harder-than-learning.html">
+<meta property="og:description" content="How many labeled samples does it take to measure or test the smooth calibration error of a given multiclass predictor?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25854330">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Auditing Smooth Calibration Can Be Harder than Learning", "name": "Auditing Smooth Calibration Can Be Harder than Learning", "abstract": "The smooth calibration error of a predictor is its largest correlation between a Lipschitz function of the prediction and the residual. For two classes it can be estimated from about $\\varepsilon^{-2}$ labeled samples, which is one reason for its popularity. We determine the number of samples for any fixed number $K$ of classes, up to logarithmic factors. To estimate the error of a given predictor within $\\varepsilon$ one needs $\\varepsilon^{-\\max\\{2,K-1\\}}$ samples, and the same exponent is necessary for an approximation within any constant factor. To distinguish a perfectly calibrated predictor from one with error at least $\\varepsilon$ one needs $\\varepsilon^{-\\max\\{2,2(K-1)/3\\}}$, and $\\varepsilon^{-\\max\\{2,(K-1)/2\\}}$ if the distribution of the predictions is known. The exponents for testing are those of testing equality in earth mover's distance. It is known that $\\varepsilon^{-\\max\\{2,(K+1)/2\\}}$ samples suffice to learn a predictor with smooth calibration error at most $\\varepsilon$ on every group of a large family. So for $K\\ge4$ measuring the error of one predictor on one population takes more samples than learning a good predictor for all groups, and for $K\\ge8$ even the test for perfect calibration does. The effect is stronger for Hölder continuous tests with exponent $s\u003c1$. As $s\\to0$ the exponent for learning remains bounded and the exponents for estimating and testing tend to infinity. There is a simple remedy. If the predictor rounds its output at random to a coarse grid such that the mean is preserved, then its error increases by at most a constant factor and a small additive term, and the error of the rounded predictor can be estimated with as many samples as learning takes.", "inLanguage": "en", "datePublished": "2026-12-31", "url": "https://mltheory.dev/p/auditing-smooth-calibration-can-be-harder-than-learning.html", "mainEntityOfPage": "https://mltheory.dev/p/auditing-smooth-calibration-can-be-harder-than-learning.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/auditing-smooth-calibration-can-be-harder-than-learning.pdf", "encodingFormat": "application/pdf"}, "keywords": ["smooth calibration error", "calibration testing", "calibration error estimation", "multiclass calibration", "sample complexity", "auditing", "minimax rates", "earth mover's distance", "multicalibration", "randomized rounding", "moment matching"], "identifier": "https://doi.org/10.5281/zenodo.25854330", "sameAs": ["https://doi.org/10.5281/zenodo.25854330", "https://github.com/andotheror/auditing-smooth-calibration-error"]}</script>
+<meta name="citation_keywords" content="smooth calibration error;calibration testing;calibration error estimation;multiclass calibration;sample complexity;auditing;minimax rates;earth mover&#x27;s distance;multicalibration;randomized rounding;moment matching">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Auditing Smooth Calibration Can Be Harder than Learning</h1>
+<p class="meta">December 31, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">The smooth calibration error of a predictor is its largest correlation between a Lipschitz function of the prediction and the residual. For two classes it can be estimated from about $\varepsilon^{-2}$ labeled samples, which is one reason for its popularity. We determine the number of samples for any fixed number $K$ of classes, up to logarithmic factors. To estimate the error of a given predictor within $\varepsilon$ one needs $\varepsilon^{-\max\{2,K-1\}}$ samples, and the same exponent is necessary for an approximation within any constant factor. To distinguish a perfectly calibrated predictor from one with error at least $\varepsilon$ one needs $\varepsilon^{-\max\{2,2(K-1)/3\}}$, and $\varepsilon^{-\max\{2,(K-1)/2\}}$ if the distribution of the predictions is known. The exponents for testing are those of testing equality in earth mover&#x27;s distance. It is known that $\varepsilon^{-\max\{2,(K+1)/2\}}$ samples suffice to learn a predictor with smooth calibration error at most $\varepsilon$ on every group of a large family. So for $K\ge4$ measuring the error of one predictor on one population takes more samples than learning a good predictor for all groups, and for $K\ge8$ even the test for perfect calibration does. The effect is stronger for Hölder continuous tests with exponent $s&lt;1$. As $s\to0$ the exponent for learning remains bounded and the exponents for estimating and testing tend to infinity. There is a simple remedy. If the predictor rounds its output at random to a coarse grid such that the mean is preserved, then its error increases by at most a constant factor and a small additive term, and the error of the rounded predictor can be estimated with as many samples as learning takes.</p>
+
+<p class="kw">Keywords: smooth calibration error, calibration testing, calibration error estimation, multiclass calibration, sample complexity, auditing, minimax rates, earth mover&#x27;s distance, multicalibration, randomized rounding, moment matching</p>
+<p class="meta"><a href="https://mltheory.dev/p/auditing-smooth-calibration-can-be-harder-than-learning.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25854330">doi:10.5281/zenodo.25854330</a> &middot; <a href="https://github.com/andotheror/auditing-smooth-calibration-error">GitHub repository</a></p>
+</body></html>

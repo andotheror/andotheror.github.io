@@ -40,6 +40,7 @@ https://mltheory.dev/p/when-random-repetitions-beat-every-fixed-schedule-for-tes
 https://mltheory.dev/p/one-bit-private-mean-estimation.html
 https://mltheory.dev/p/two-dimensions-govern-agnostic-multiclass-transduction.html
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.html
+https://mltheory.dev/p/auditing-smooth-calibration-can-be-harder-than-learning.html
 https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.html
 https://mltheory.dev/p/testing-conditional-models.html
 https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.html
@@ -351,6 +352,7 @@ https://mltheory.dev/p/when-random-repetitions-beat-every-fixed-schedule-for-tes
 https://mltheory.dev/p/one-bit-private-mean-estimation.pdf
 https://mltheory.dev/p/two-dimensions-govern-agnostic-multiclass-transduction.pdf
 https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.pdf
+https://mltheory.dev/p/auditing-smooth-calibration-can-be-harder-than-learning.pdf
 https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.pdf
 https://mltheory.dev/p/testing-conditional-models.pdf
 https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.pdf

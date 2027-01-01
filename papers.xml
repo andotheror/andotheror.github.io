@@ -42,6 +42,7 @@
   <url><loc>https://mltheory.dev/p/one-bit-private-mean-estimation.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/two-dimensions-govern-agnostic-multiclass-transduction.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/auditing-smooth-calibration-can-be-harder-than-learning.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/testing-conditional-models.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -353,6 +354,7 @@
   <url><loc>https://mltheory.dev/p/one-bit-private-mean-estimation.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/two-dimensions-govern-agnostic-multiclass-transduction.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-confidence-cost-of-pairwise-distribution-learning.pdf</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/auditing-smooth-calibration-can-be-harder-than-learning.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/testing-conditional-models.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.pdf</loc><lastmod>2026-12-31</lastmod></url>
