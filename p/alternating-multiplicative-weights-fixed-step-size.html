@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alternating Multiplicative Weights: Bounded Regret for Small Fixed Steps, Unbounded for Large Ones</title>
+<meta name="citation_title" content="Alternating Multiplicative Weights: Bounded Regret for Small Fixed Steps, Unbounded for Large Ones">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/01">
+<meta name="citation_online_date" content="2027/01/01">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.html">
+<meta name="description" content="Does alternating multiplicative weights (alternating mirror descent with entropy) have bounded regret in zero-sum games with a fixed step size?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25862797">
+<link rel="canonical" href="https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.html">
+<meta name="DC.title" content="Alternating Multiplicative Weights: Bounded Regret for Small Fixed Steps, Unbounded for Large Ones">
+<meta name="DC.date" content="2027-01-01">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Alternating Multiplicative Weights: Bounded Regret for Small Fixed Steps, Unbounded for Large Ones">
+<meta property="og:url" content="https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.html">
+<meta property="og:description" content="Does alternating multiplicative weights (alternating mirror descent with entropy) have bounded regret in zero-sum games with a fixed step size?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25862797">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Alternating Multiplicative Weights: Bounded Regret for Small Fixed Steps, Unbounded for Large Ones", "name": "Alternating Multiplicative Weights: Bounded Regret for Small Fixed Steps, Unbounded for Large Ones", "abstract": "In zero-sum games it helps if the two players update one after the other. With multiplicative weights and a fixed step size $\\eta$ simultaneous play drifts away from every interior equilibrium, while alternating play cycles around it. The known bounds on the total regret of alternating play still grow with the number of rounds $T$ and need a step size that depends on $T$. Does the regret stay bounded forever with a fixed step? We show that the answer depends on the step size. The total regret of both players times $\\eta$ is equal to an energy, up to $\\log(nm)$ for an $n\\times m$ game. In every $2\\times2$ game with a mixed equilibrium the energy exceeds its initial value by at most any given amount for all times, if $\\eta$ is small. In matching pennies with payoffs $\\pm1$ we find the dynamics at high energy explicitly. It is a version of the standard map from the theory of chaos, with a perturbation of order $e^{-\\pi^2/\\eta}$. Hence all orbits are bounded for small $\\eta$. For every $\\eta\\ge3.5$ some orbits have regret of order $\\sqrt T$, and no orbit has more. The proof for $3.5\\le\\eta\u003c4.5$ uses error bounds on a computer. For $\\eta=15$ the uniform start has this regret too, if some actions are repeated. So a conjecture of Wibisono, Tao and Piliouras that the iterates stay bounded for small steps holds in this example, and its condition on the step is necessary. In simulations the transition of matching pennies is at about $3.4$, and random games with up to $20$ actions and payoffs in $[-1,1]$ lose stability at a step size between $2$ and $4$. At $\\eta=2$ the median regret is slightly lower than that of optimistic multiplicative weights with its best step size.", "inLanguage": "en", "datePublished": "2027-01-01", "url": "https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.html", "mainEntityOfPage": "https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.pdf", "encodingFormat": "application/pdf"}, "keywords": ["multiplicative weights update", "alternating mirror descent", "zero-sum games", "regret", "learning in games", "Hedge algorithm", "symplectic Euler method", "KAM theory", "standard map", "chaos"], "identifier": "https://doi.org/10.5281/zenodo.25862797", "sameAs": ["https://doi.org/10.5281/zenodo.25862797", "https://github.com/andotheror/alternating-multiplicative-weights-fixed-step"]}</script>
+<meta name="citation_keywords" content="multiplicative weights update;alternating mirror descent;zero-sum games;regret;learning in games;Hedge algorithm;symplectic Euler method;KAM theory;standard map;chaos">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Alternating Multiplicative Weights: Bounded Regret for Small Fixed Steps, Unbounded for Large Ones</h1>
+<p class="meta">January 1, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">In zero-sum games it helps if the two players update one after the other. With multiplicative weights and a fixed step size $\eta$ simultaneous play drifts away from every interior equilibrium, while alternating play cycles around it. The known bounds on the total regret of alternating play still grow with the number of rounds $T$ and need a step size that depends on $T$. Does the regret stay bounded forever with a fixed step? We show that the answer depends on the step size. The total regret of both players times $\eta$ is equal to an energy, up to $\log(nm)$ for an $n\times m$ game. In every $2\times2$ game with a mixed equilibrium the energy exceeds its initial value by at most any given amount for all times, if $\eta$ is small. In matching pennies with payoffs $\pm1$ we find the dynamics at high energy explicitly. It is a version of the standard map from the theory of chaos, with a perturbation of order $e^{-\pi^2/\eta}$. Hence all orbits are bounded for small $\eta$. For every $\eta\ge3.5$ some orbits have regret of order $\sqrt T$, and no orbit has more. The proof for $3.5\le\eta&lt;4.5$ uses error bounds on a computer. For $\eta=15$ the uniform start has this regret too, if some actions are repeated. So a conjecture of Wibisono, Tao and Piliouras that the iterates stay bounded for small steps holds in this example, and its condition on the step is necessary. In simulations the transition of matching pennies is at about $3.4$, and random games with up to $20$ actions and payoffs in $[-1,1]$ lose stability at a step size between $2$ and $4$. At $\eta=2$ the median regret is slightly lower than that of optimistic multiplicative weights with its best step size.</p>
+
+<p class="kw">Keywords: multiplicative weights update, alternating mirror descent, zero-sum games, regret, learning in games, Hedge algorithm, symplectic Euler method, KAM theory, standard map, chaos</p>
+<p class="meta"><a href="https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25862797">doi:10.5281/zenodo.25862797</a> &middot; <a href="https://github.com/andotheror/alternating-multiplicative-weights-fixed-step">GitHub repository</a></p>
+</body></html>

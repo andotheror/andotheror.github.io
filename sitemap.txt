@@ -1,5 +1,6 @@
 https://mltheory.dev/
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html
+https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.html
 https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.html
 https://mltheory.dev/p/private-hypothesis-selection-rounds.html
 https://mltheory.dev/p/robust-mean-symmetric-norms.html
@@ -315,6 +316,7 @@ https://mltheory.dev/p/sharp-root-anti-concentration-for-online-algorithm-config
 https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html
 https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf
+https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.pdf
 https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.pdf
 https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf
 https://mltheory.dev/p/robust-mean-symmetric-norms.pdf
