@@ -40,7 +40,7 @@ code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
 <p class="meta">December 25, 2026</p>
 <h2>Abstract</h2>
 <p class="abs">How many distinct experts must a learner use to attain optimal regret in full-information online prediction? Against oblivious losses, an efficient strategy uses O(log N log(2T)) subscriptions for N experts over T rounds while attaining expected regret of order at most √(L* log N) + log N, where L* is the best expert’s total loss. A second strategy gives a high-probability guarantee with a hard subscription budget that adapts to the best loss. Reducing the failure probability to δ adds only O(log(1/δ)) to that budget. A reserve pays for unsuccessful sparse sampling phases. When N equals T, matching lower bounds show why a logarithmic number of subscriptions alone cannot suffice.</p>
-
+<p>Research question: In <a href="https://arxiv.org/abs/2612.28113">online learning with limited subscriptions</a>, how many distinct experts must a learner follow to achieve optimal regret? The learner observes every expert’s loss but pays a subscription cost only upon first using an expert. We establish optimal expected small-loss regret with a polylogarithmic subscription budget.</p>
 <p class="kw">Keywords: online learning, prediction with expert advice, subscription budget, first-order regret, high probability bounds</p>
 <p class="meta"><a href="https://mltheory.dev/p/efficient-optimal-regret-with-few-expert-subscriptions.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25674693">doi:10.5281/zenodo.25674693</a> &middot; <a href="https://github.com/andotheror/few-expert-subscriptions">GitHub repository</a></p>
 </body></html>
