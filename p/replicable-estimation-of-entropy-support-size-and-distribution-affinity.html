@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Replicable Estimation of Entropy, Support Size and Distribution Affinity</title>
+<meta name="citation_title" content="Replicable Estimation of Entropy, Support Size and Distribution Affinity">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/01">
+<meta name="citation_online_date" content="2027/01/01">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.html">
+<meta name="description" content="How does exact replicability change the minimax sample complexity of entropy and support size estimation?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25865111">
+<link rel="canonical" href="https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.html">
+<meta name="DC.title" content="Replicable Estimation of Entropy, Support Size and Distribution Affinity">
+<meta name="DC.date" content="2027-01-01">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Replicable Estimation of Entropy, Support Size and Distribution Affinity">
+<meta property="og:url" content="https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.html">
+<meta property="og:description" content="How does exact replicability change the minimax sample complexity of entropy and support size estimation?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25865111">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Replicable Estimation of Entropy, Support Size and Distribution Affinity", "name": "Replicable Estimation of Entropy, Support Size and Distribution Affinity", "abstract": "Estimating Shannon entropy from a large alphabet requires controlling approximation error from rare symbols and stochastic error from frequent symbols. We ask how these two costs change when estimates produced on independent data with a common seed must coincide exactly. For a k-symbol distribution, additive error ε, constant confidence and disagreement probability ρ, we obtain up to constants k/(ε log(e+kρ²)) + log²(k)/(ε²ρ²). Even the approximation term can change by an unbounded factor. The estimator reduces its polynomial degree as agreement becomes more stringent. The converse constructs a continuous path of moment-matched priors. An erasure comparison transfers agreement under a common latent distribution to agreement when the latent distributions themselves are independently drawn. For support size with minimum positive mass 1/k we find a different transition. At fixed small fractional error the cost grows from order k/log k at constant disagreement to order k at ρ = 1/√k and then increases only logarithmically in the inverse disagreement. We also give sharp rates for estimating the affinity of two unknown distributions, including squared Hellinger distance, and for power sums of orders between one and three halves even on countably infinite alphabets.", "inLanguage": "en", "datePublished": "2027-01-01", "url": "https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.html", "mainEntityOfPage": "https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.pdf", "encodingFormat": "application/pdf"}, "keywords": ["replicability", "entropy estimation", "support size estimation", "Hellinger distance", "power sums"], "identifier": "https://doi.org/10.5281/zenodo.25865111", "sameAs": ["https://doi.org/10.5281/zenodo.25865111", "https://github.com/andotheror/replicable-entropy-estimation"]}</script>
+<meta name="citation_keywords" content="replicability;entropy estimation;support size estimation;Hellinger distance;power sums">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Replicable Estimation of Entropy, Support Size and Distribution Affinity</h1>
+<p class="meta">January 1, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Estimating Shannon entropy from a large alphabet requires controlling approximation error from rare symbols and stochastic error from frequent symbols. We ask how these two costs change when estimates produced on independent data with a common seed must coincide exactly. For a k-symbol distribution, additive error ε, constant confidence and disagreement probability ρ, we obtain up to constants k/(ε log(e+kρ²)) + log²(k)/(ε²ρ²). Even the approximation term can change by an unbounded factor. The estimator reduces its polynomial degree as agreement becomes more stringent. The converse constructs a continuous path of moment-matched priors. An erasure comparison transfers agreement under a common latent distribution to agreement when the latent distributions themselves are independently drawn. For support size with minimum positive mass 1/k we find a different transition. At fixed small fractional error the cost grows from order k/log k at constant disagreement to order k at ρ = 1/√k and then increases only logarithmically in the inverse disagreement. We also give sharp rates for estimating the affinity of two unknown distributions, including squared Hellinger distance, and for power sums of orders between one and three halves even on countably infinite alphabets.</p>
+
+<p class="kw">Keywords: replicability, entropy estimation, support size estimation, Hellinger distance, power sums</p>
+<p class="meta"><a href="https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25865111">doi:10.5281/zenodo.25865111</a> &middot; <a href="https://github.com/andotheror/replicable-entropy-estimation">GitHub repository</a></p>
+</body></html>

@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Price of a Common Cutoff for Replicable Heavy Hitters</title>
+<meta name="citation_title" content="The Price of a Common Cutoff for Replicable Heavy Hitters">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/01">
+<meta name="citation_online_date" content="2027/01/01">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.html">
+<meta name="description" content="How much does a single population cutoff cost in replicable heavy-hitter identification?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25865108">
+<link rel="canonical" href="https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.html">
+<meta name="DC.title" content="The Price of a Common Cutoff for Replicable Heavy Hitters">
+<meta name="DC.date" content="2027-01-01">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Price of a Common Cutoff for Replicable Heavy Hitters">
+<meta property="og:url" content="https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.html">
+<meta property="og:description" content="How much does a single population cutoff cost in replicable heavy-hitter identification?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25865108">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "The Price of a Common Cutoff for Replicable Heavy Hitters", "name": "The Price of a Common Cutoff for Replicable Heavy Hitters", "abstract": "A heavy-hitters list must include items of probability at least v and exclude those of probability at most v−ε. Does it matter how a replicable algorithm treats the items in between? We show that insisting on a list obtainable by a single population cutoff increases the sample complexity by a factor of order 1/v, even when the cutoff can depend on the data and need never be disclosed. More generally, allow an omitted item to exceed a listed item in probability by at most τ. At constant confidence, the optimal number of samples for two teams using shared randomness to agree on the entire list with probability 1−ρ is of order 1/(ρ²ε max{τ,vε}) for 0 ≤ τ ≤ ε and 0 \u003c ε ≤ v/2 in the small-threshold regime. At failure probability δ, the sharp additional term up to constants is v log(1/δ)/max{τ,vε}². A separate sharp characterization shows how a cap on the number of reported items can increase sample complexity even for unordered lists. For the converse, each proposed list identifies many disjoint pairs of items on which small perturbations can invalidate the list.", "inLanguage": "en", "datePublished": "2027-01-01", "url": "https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.html", "mainEntityOfPage": "https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.pdf", "encodingFormat": "application/pdf"}, "keywords": ["replicability", "heavy hitters", "correlated sampling", "distribution learning", "sample complexity"], "identifier": "https://doi.org/10.5281/zenodo.25865108", "sameAs": ["https://doi.org/10.5281/zenodo.25865108", "https://github.com/andotheror/replicable-heavy-hitters"]}</script>
+<meta name="citation_keywords" content="replicability;heavy hitters;correlated sampling;distribution learning;sample complexity">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>The Price of a Common Cutoff for Replicable Heavy Hitters</h1>
+<p class="meta">January 1, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">A heavy-hitters list must include items of probability at least v and exclude those of probability at most v−ε. Does it matter how a replicable algorithm treats the items in between? We show that insisting on a list obtainable by a single population cutoff increases the sample complexity by a factor of order 1/v, even when the cutoff can depend on the data and need never be disclosed. More generally, allow an omitted item to exceed a listed item in probability by at most τ. At constant confidence, the optimal number of samples for two teams using shared randomness to agree on the entire list with probability 1−ρ is of order 1/(ρ²ε max{τ,vε}) for 0 ≤ τ ≤ ε and 0 &lt; ε ≤ v/2 in the small-threshold regime. At failure probability δ, the sharp additional term up to constants is v log(1/δ)/max{τ,vε}². A separate sharp characterization shows how a cap on the number of reported items can increase sample complexity even for unordered lists. For the converse, each proposed list identifies many disjoint pairs of items on which small perturbations can invalidate the list.</p>
+
+<p class="kw">Keywords: replicability, heavy hitters, correlated sampling, distribution learning, sample complexity</p>
+<p class="meta"><a href="https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25865108">doi:10.5281/zenodo.25865108</a> &middot; <a href="https://github.com/andotheror/replicable-heavy-hitters">GitHub repository</a></p>
+</body></html>

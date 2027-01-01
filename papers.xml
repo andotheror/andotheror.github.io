@@ -2,8 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mltheory.dev/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-sample-cost-of-replicable-hockey-stick-divergence-estimation.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/averaging-shuffled-stochastic-extragradient-monotone-variational-inequalities.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-hypothesis-selection-rounds.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/robust-mean-symmetric-norms.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -64,7 +70,6 @@
   <url><loc>https://mltheory.dev/p/jackknife-plus-joint-laws.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/what-step-size-schedules-can-and-cannot-do-for-random-reshuffling.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -221,7 +226,6 @@
   <url><loc>https://mltheory.dev/p/effective-rank-does-not-control-replicable-covariance-estimation.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/estimating-the-optimal-value-over-products-of-euclidean-balls.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-optimal-allocation-of-error-in-replicable-linear-decisions.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-rates-for-replicable-distribution-estimation.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-covering-only-the-optimal-policy-in-offline-learning.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/nonadaptive-list-replicability-for-coin-bias-estimation.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -318,8 +322,14 @@
   <url><loc>https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.pdf</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.pdf</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.pdf</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.pdf</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-sample-cost-of-replicable-hockey-stick-divergence-estimation.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.pdf</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/averaging-shuffled-stochastic-extragradient-monotone-variational-inequalities.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/robust-mean-symmetric-norms.pdf</loc><lastmod>2026-12-31</lastmod></url>
@@ -380,7 +390,6 @@
   <url><loc>https://mltheory.dev/p/jackknife-plus-joint-laws.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/what-step-size-schedules-can-and-cannot-do-for-random-reshuffling.pdf</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.pdf</loc><lastmod>2026-12-30</lastmod></url>
@@ -537,7 +546,6 @@
   <url><loc>https://mltheory.dev/p/effective-rank-does-not-control-replicable-covariance-estimation.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/estimating-the-optimal-value-over-products-of-euclidean-balls.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-optimal-allocation-of-error-in-replicable-linear-decisions.pdf</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-rates-for-replicable-distribution-estimation.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-covering-only-the-optimal-policy-in-offline-learning.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/nonadaptive-list-replicability-for-coin-bias-estimation.pdf</loc><lastmod>2026-12-27</lastmod></url>
