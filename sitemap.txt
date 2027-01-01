@@ -7,6 +7,7 @@ https://mltheory.dev/p/annealed-langevin-monte-carlo-without-isoperimetry-faster
 https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.html
 https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.html
 https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.html
+https://mltheory.dev/p/online-smooth-multicalibration-optimal-rates.html
 https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.html
 https://mltheory.dev/p/the-sample-cost-of-replicable-hockey-stick-divergence-estimation.html
 https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.html
@@ -330,6 +331,7 @@ https://mltheory.dev/p/annealed-langevin-monte-carlo-without-isoperimetry-faster
 https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.pdf
 https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.pdf
 https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.pdf
+https://mltheory.dev/p/online-smooth-multicalibration-optimal-rates.pdf
 https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.pdf
 https://mltheory.dev/p/the-sample-cost-of-replicable-hockey-stick-divergence-estimation.pdf
 https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.pdf
