@@ -15,6 +15,7 @@
   <url><loc>https://mltheory.dev/p/variance-reduced-langevin-monte-carlo-total-variation.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-sample-cost-of-replicable-hockey-stick-divergence-estimation.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/proximal-random-reshuffling-without-splitting-error.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/asynchronous-langevin-sampling-arbitrary-delays.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/averaging-shuffled-stochastic-extragradient-monotone-variational-inequalities.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -340,6 +341,7 @@
   <url><loc>https://mltheory.dev/p/variance-reduced-langevin-monte-carlo-total-variation.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-sample-cost-of-replicable-hockey-stick-divergence-estimation.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.pdf</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/proximal-random-reshuffling-without-splitting-error.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/asynchronous-langevin-sampling-arbitrary-delays.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/averaging-shuffled-stochastic-extragradient-monotone-variational-inequalities.pdf</loc><lastmod>2027-01-01</lastmod></url>
