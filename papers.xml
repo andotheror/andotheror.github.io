@@ -4,6 +4,7 @@
   <url><loc>https://mltheory.dev/p/private-hypothesis-selection-rounds.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/robust-mean-symmetric-norms.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-logarithmic-price-of-bandit-feedback-binary-policies-and-agnostic-apple-tasting.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-sample-complexity-of-multicalibration-beyond-average-error.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/interaction-locally-private-testing.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-kolmogorov-smirnov-testing.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/prefixes-private-linear-query-release.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -239,7 +240,6 @@
   <url><loc>https://mltheory.dev/p/what-early-stopping-saves-when-few-coordinates-change.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-regret-for-polynomial-and-squared-exponential-bandits.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/efficient-optimal-regret-with-few-expert-subscriptions.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://mltheory.dev/p/the-sample-complexity-of-multicalibration-beyond-average-error.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/multiclass-omniprediction-unknown-context.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/adversarial-bandit-pareto-best-fraction.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-best-arm-transportation-bound.html</loc><lastmod>2026-12-27</lastmod></url>
@@ -316,6 +316,7 @@
   <url><loc>https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/robust-mean-symmetric-norms.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-logarithmic-price-of-bandit-feedback-binary-policies-and-agnostic-apple-tasting.pdf</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-sample-complexity-of-multicalibration-beyond-average-error.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/interaction-locally-private-testing.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-kolmogorov-smirnov-testing.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/prefixes-private-linear-query-release.pdf</loc><lastmod>2026-12-31</lastmod></url>
@@ -551,7 +552,6 @@
   <url><loc>https://mltheory.dev/p/what-early-stopping-saves-when-few-coordinates-change.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-regret-for-polynomial-and-squared-exponential-bandits.pdf</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://mltheory.dev/p/efficient-optimal-regret-with-few-expert-subscriptions.pdf</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://mltheory.dev/p/the-sample-complexity-of-multicalibration-beyond-average-error.pdf</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://mltheory.dev/p/multiclass-omniprediction-unknown-context.pdf</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://mltheory.dev/p/adversarial-bandit-pareto-best-fraction.pdf</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-best-arm-transportation-bound.pdf</loc><lastmod>2026-12-26</lastmod></url>
