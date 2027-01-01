@@ -1,4 +1,5 @@
 https://mltheory.dev/
+https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html
 https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.html
 https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.html
@@ -69,7 +70,6 @@ https://mltheory.dev/p/batch-active-learning-unspecified-confidence.html
 https://mltheory.dev/p/jackknife-plus-joint-laws.html
 https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.html
 https://mltheory.dev/p/what-step-size-schedules-can-and-cannot-do-for-random-reshuffling.html
-https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html
 https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html
 https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.html
 https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.html
@@ -320,6 +320,7 @@ https://mltheory.dev/p/dice-is-quadratic-jaccard-is-exponential-convex-calibrati
 https://mltheory.dev/p/sharp-root-anti-concentration-for-online-algorithm-configuration.html
 https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html
 https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html
+https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf
 https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.pdf
 https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.pdf
@@ -390,7 +391,6 @@ https://mltheory.dev/p/batch-active-learning-unspecified-confidence.pdf
 https://mltheory.dev/p/jackknife-plus-joint-laws.pdf
 https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.pdf
 https://mltheory.dev/p/what-step-size-schedules-can-and-cannot-do-for-random-reshuffling.pdf
-https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf
 https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf
 https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.pdf
 https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.pdf
