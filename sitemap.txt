@@ -10,6 +10,7 @@ https://mltheory.dev/p/when-does-multicalibration-need-randomized-predictions-sa
 https://mltheory.dev/p/one-bit-private-means-all-norms.html
 https://mltheory.dev/p/locally-private-rl-actions-as-signals.html
 https://mltheory.dev/p/multiple-optimal-arms-rank-offset.html
+https://mltheory.dev/p/the-price-of-independence-in-private-sampling.html
 https://mltheory.dev/p/langevin-sampling-with-infinite-variance-gradient-noise-needs-no-clipping.html
 https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.html
 https://mltheory.dev/p/sample-amplification-at-the-interpolation-threshold-in-gaussian-regression.html
@@ -242,7 +243,6 @@ https://mltheory.dev/p/efficient-optimal-regret-with-few-expert-subscriptions.ht
 https://mltheory.dev/p/multiclass-omniprediction-unknown-context.html
 https://mltheory.dev/p/adversarial-bandit-pareto-best-fraction.html
 https://mltheory.dev/p/private-best-arm-transportation-bound.html
-https://mltheory.dev/p/the-price-of-independence-in-private-sampling.html
 https://mltheory.dev/p/spectral-gaussian-data-selection.html
 https://mltheory.dev/p/the-exact-privacy-cost-of-adaptive-queries-to-a-secret-model.html
 https://mltheory.dev/p/same-seed-same-sample-replicable-sampling-is-cheaper-than-learning.html
@@ -323,6 +323,7 @@ https://mltheory.dev/p/when-does-multicalibration-need-randomized-predictions-sa
 https://mltheory.dev/p/one-bit-private-means-all-norms.pdf
 https://mltheory.dev/p/locally-private-rl-actions-as-signals.pdf
 https://mltheory.dev/p/multiple-optimal-arms-rank-offset.pdf
+https://mltheory.dev/p/the-price-of-independence-in-private-sampling.pdf
 https://mltheory.dev/p/langevin-sampling-with-infinite-variance-gradient-noise-needs-no-clipping.pdf
 https://mltheory.dev/p/price-of-fidelity-online-recalibration-packing-number.pdf
 https://mltheory.dev/p/sample-amplification-at-the-interpolation-threshold-in-gaussian-regression.pdf
@@ -555,7 +556,6 @@ https://mltheory.dev/p/efficient-optimal-regret-with-few-expert-subscriptions.pd
 https://mltheory.dev/p/multiclass-omniprediction-unknown-context.pdf
 https://mltheory.dev/p/adversarial-bandit-pareto-best-fraction.pdf
 https://mltheory.dev/p/private-best-arm-transportation-bound.pdf
-https://mltheory.dev/p/the-price-of-independence-in-private-sampling.pdf
 https://mltheory.dev/p/spectral-gaussian-data-selection.pdf
 https://mltheory.dev/p/the-exact-privacy-cost-of-adaptive-queries-to-a-secret-model.pdf
 https://mltheory.dev/p/same-seed-same-sample-replicable-sampling-is-cheaper-than-learning.pdf
