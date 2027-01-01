@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Seed for All Clients: Communication in Federated Langevin Sampling</title>
+<meta name="citation_title" content="One Seed for All Clients: Communication in Federated Langevin Sampling">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2026/12/31">
+<meta name="citation_online_date" content="2026/12/31">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/one-seed-for-all-clients-federated-langevin-sampling.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/one-seed-for-all-clients-federated-langevin-sampling.html">
+<meta name="description" content="How many communication rounds does federated Langevin sampling (distributed MCMC for Bayesian federated learning) need when the clients make many local steps?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25858020">
+<link rel="canonical" href="https://mltheory.dev/p/one-seed-for-all-clients-federated-langevin-sampling.html">
+<meta name="DC.title" content="One Seed for All Clients: Communication in Federated Langevin Sampling">
+<meta name="DC.date" content="2026-12-31">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="One Seed for All Clients: Communication in Federated Langevin Sampling">
+<meta property="og:url" content="https://mltheory.dev/p/one-seed-for-all-clients-federated-langevin-sampling.html">
+<meta property="og:description" content="How many communication rounds does federated Langevin sampling (distributed MCMC for Bayesian federated learning) need when the clients make many local steps?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25858020">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "One Seed for All Clients: Communication in Federated Langevin Sampling", "name": "One Seed for All Clients: Communication in Federated Langevin Sampling", "abstract": "Federated Langevin algorithms sample from a posterior distribution whose data are divided among $M$ clients. Each client makes several noisy gradient steps between two communications, and then a server averages the results. How long can a round be? We show that the answer depends on how the clients generate their noise. With independent noise and many local steps, a number of rounds proportional to $M$ does not guarantee a correct limit, even if all clients have the same data. With a shared random seed and control variates, a round of length $h$ only has to resolve the differences of the client functions. If the gradients of these differences are $\\delta$-Lipschitz, then for Gaussian targets the relative error of the covariance is at most $27(h\\delta)^2$ for every $h\\le\\frac1{2\\delta}$. The smoothness constant and the condition number $\\kappa$ do not enter, and the order is exact. So accuracy $\\varepsilon$ needs about $1+\\frac\\delta{\\mu\\sqrt\\varepsilon}$ rounds up to a logarithm for strong convexity $\\mu$. For all smooth strongly log-concave targets the Wasserstein distance to centralized Langevin Monte Carlo is of order $h^{3/2}$, and of order $h^2$ if the Hessians are Lipschitz. Known bounds for this method are of order $h$. The client functions need not be convex, and for similar clients the number of rounds can be much smaller than $\\kappa$. In Bayesian logistic regression with ten clients the shared seed reaches the same coupling distance to centralized Langevin Monte Carlo as independent noise with about twelve times fewer rounds.", "inLanguage": "en", "datePublished": "2026-12-31", "url": "https://mltheory.dev/p/one-seed-for-all-clients-federated-langevin-sampling.html", "mainEntityOfPage": "https://mltheory.dev/p/one-seed-for-all-clients-federated-langevin-sampling.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/one-seed-for-all-clients-federated-langevin-sampling.pdf", "encodingFormat": "application/pdf"}, "keywords": ["federated learning", "Langevin Monte Carlo", "unadjusted Langevin algorithm", "Bayesian federated learning", "communication complexity", "local steps", "control variates", "client heterogeneity", "distributed MCMC", "shared randomness"], "identifier": "https://doi.org/10.5281/zenodo.25858020", "sameAs": ["https://doi.org/10.5281/zenodo.25858020", "https://github.com/andotheror/federated-langevin-shared-seed"]}</script>
+<meta name="citation_keywords" content="federated learning;Langevin Monte Carlo;unadjusted Langevin algorithm;Bayesian federated learning;communication complexity;local steps;control variates;client heterogeneity;distributed MCMC;shared randomness">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>One Seed for All Clients: Communication in Federated Langevin Sampling</h1>
+<p class="meta">December 31, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">Federated Langevin algorithms sample from a posterior distribution whose data are divided among $M$ clients. Each client makes several noisy gradient steps between two communications, and then a server averages the results. How long can a round be? We show that the answer depends on how the clients generate their noise. With independent noise and many local steps, a number of rounds proportional to $M$ does not guarantee a correct limit, even if all clients have the same data. With a shared random seed and control variates, a round of length $h$ only has to resolve the differences of the client functions. If the gradients of these differences are $\delta$-Lipschitz, then for Gaussian targets the relative error of the covariance is at most $27(h\delta)^2$ for every $h\le\frac1{2\delta}$. The smoothness constant and the condition number $\kappa$ do not enter, and the order is exact. So accuracy $\varepsilon$ needs about $1+\frac\delta{\mu\sqrt\varepsilon}$ rounds up to a logarithm for strong convexity $\mu$. For all smooth strongly log-concave targets the Wasserstein distance to centralized Langevin Monte Carlo is of order $h^{3/2}$, and of order $h^2$ if the Hessians are Lipschitz. Known bounds for this method are of order $h$. The client functions need not be convex, and for similar clients the number of rounds can be much smaller than $\kappa$. In Bayesian logistic regression with ten clients the shared seed reaches the same coupling distance to centralized Langevin Monte Carlo as independent noise with about twelve times fewer rounds.</p>
+
+<p class="kw">Keywords: federated learning, Langevin Monte Carlo, unadjusted Langevin algorithm, Bayesian federated learning, communication complexity, local steps, control variates, client heterogeneity, distributed MCMC, shared randomness</p>
+<p class="meta"><a href="https://mltheory.dev/p/one-seed-for-all-clients-federated-langevin-sampling.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25858020">doi:10.5281/zenodo.25858020</a> &middot; <a href="https://github.com/andotheror/federated-langevin-shared-seed">GitHub repository</a></p>
+</body></html>

@@ -46,6 +46,7 @@ https://mltheory.dev/p/auditing-smooth-calibration-can-be-harder-than-learning.h
 https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.html
 https://mltheory.dev/p/testing-conditional-models.html
 https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.html
+https://mltheory.dev/p/one-seed-for-all-clients-federated-langevin-sampling.html
 https://mltheory.dev/p/the-exact-temperature-of-exponential-weight-aggregation.html
 https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.html
 https://mltheory.dev/p/one-positive-reference.html
@@ -359,6 +360,7 @@ https://mltheory.dev/p/auditing-smooth-calibration-can-be-harder-than-learning.p
 https://mltheory.dev/p/matching-monotonicity-gaussian-orthants.pdf
 https://mltheory.dev/p/testing-conditional-models.pdf
 https://mltheory.dev/p/comparing-two-models-by-average-precision-how-many-positives-does-a-shared-test-set-need.pdf
+https://mltheory.dev/p/one-seed-for-all-clients-federated-langevin-sampling.pdf
 https://mltheory.dev/p/the-exact-temperature-of-exponential-weight-aggregation.pdf
 https://mltheory.dev/p/how-accurate-must-the-gradient-be-in-the-metropolis-adjusted-langevin-algorithm.pdf
 https://mltheory.dev/p/one-positive-reference.pdf
