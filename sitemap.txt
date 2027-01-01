@@ -4,9 +4,9 @@ https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html
 https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.html
 https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.html
 https://mltheory.dev/p/annealed-langevin-monte-carlo-without-isoperimetry-faster-rates.html
+https://mltheory.dev/p/gaussian-variational-inference-is-accurate-for-every-marginal.html
 https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.html
 https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.html
-https://mltheory.dev/p/gaussian-variational-inference-is-accurate-for-every-marginal.html
 https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.html
 https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.html
 https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.html
@@ -333,9 +333,9 @@ https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf
 https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.pdf
 https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.pdf
 https://mltheory.dev/p/annealed-langevin-monte-carlo-without-isoperimetry-faster-rates.pdf
+https://mltheory.dev/p/gaussian-variational-inference-is-accurate-for-every-marginal.pdf
 https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.pdf
 https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.pdf
-https://mltheory.dev/p/gaussian-variational-inference-is-accurate-for-every-marginal.pdf
 https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.pdf
 https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.pdf
 https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.pdf
