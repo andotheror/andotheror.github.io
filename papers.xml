@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mltheory.dev/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-hypothesis-selection-rounds.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/robust-mean-symmetric-norms.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -60,7 +61,6 @@
   <url><loc>https://mltheory.dev/p/batch-active-learning-unspecified-confidence.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/jackknife-plus-joint-laws.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/what-step-size-schedules-can-and-cannot-do-for-random-reshuffling.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -316,6 +316,7 @@
   <url><loc>https://mltheory.dev/p/sharp-root-anti-concentration-for-online-algorithm-configuration.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/private-hypothesis-selection-rounds.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/robust-mean-symmetric-norms.pdf</loc><lastmod>2026-12-31</lastmod></url>
@@ -375,7 +376,6 @@
   <url><loc>https://mltheory.dev/p/batch-active-learning-unspecified-confidence.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/jackknife-plus-joint-laws.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.pdf</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/what-step-size-schedules-can-and-cannot-do-for-random-reshuffling.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf</loc><lastmod>2026-12-30</lastmod></url>
