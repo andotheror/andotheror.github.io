@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>High-Dimensional Posterior Marginals Are Gaussian Around the Mean, Not Around the Mode</title>
+<meta name="citation_title" content="High-Dimensional Posterior Marginals Are Gaussian Around the Mean, Not Around the Mode">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/01">
+<meta name="citation_online_date" content="2027/01/01">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/high-dimensional-posterior-marginals-are-gaussian-around-the-mean.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/high-dimensional-posterior-marginals-are-gaussian-around-the-mean.html">
+<meta name="description" content="When is the Laplace approximation accurate for single parameters of a high-dimensional Bayesian posterior?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25878457">
+<link rel="canonical" href="https://mltheory.dev/p/high-dimensional-posterior-marginals-are-gaussian-around-the-mean.html">
+<meta name="DC.title" content="High-Dimensional Posterior Marginals Are Gaussian Around the Mean, Not Around the Mode">
+<meta name="DC.date" content="2027-01-01">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="High-Dimensional Posterior Marginals Are Gaussian Around the Mean, Not Around the Mode">
+<meta property="og:url" content="https://mltheory.dev/p/high-dimensional-posterior-marginals-are-gaussian-around-the-mean.html">
+<meta property="og:description" content="When is the Laplace approximation accurate for single parameters of a high-dimensional Bayesian posterior?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25878457">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "High-Dimensional Posterior Marginals Are Gaussian Around the Mean, Not Around the Mode", "name": "High-Dimensional Posterior Marginals Are Gaussian Around the Mean, Not Around the Mode", "abstract": "The Laplace approximation replaces a posterior distribution in $\\mathbb R^d$ by the Gaussian law at its mode. With $n$ observations its total variation error is of order $d/\\sqrt n$, so it is reliable only for $d\\ll\\sqrt n$. Most uses of a posterior concern single parameters or predictions. We show that for these the Gaussian shape survives in much higher dimension, and that only the center is wrong. Let the posterior be log-concave, and let $M$ bound the third derivative of its potential in the units of its curvature. This is typically of order $1/\\sqrt n$. If $M\\sqrt d$ is at most a small constant, then every one-dimensional marginal is within $CM$ in total variation of the Gaussian law with the same mean and variance. The bound does not contain $d$. In the same setting the marginal error of the Laplace approximation can be of order $Md$, since the posterior mean is shifted away from the mode. The joint law can have an error of order $Md$ even relative to the Gaussian law with its own mean and covariance. For logistic regression with Gaussian design the marginal error is $C/\\sqrt n$ up to $d=n^{2/3}$. If the potential is strongly convex with a bounded third derivative everywhere, no restriction on $d$ is needed, and the constant is explicit. The Langevin semigroup gives a Stein kernel for each marginal, and its fluctuations are controlled by a bound on second derivatives that has no dimension in it. An explicit shift of the mode, computed from third derivatives, reduces the marginal error of the Laplace approximation from $d/\\sqrt n$ to $1/\\sqrt n+d^{3/2}/n$ in the typical case. In simulations of logistic regression with $n=1000$ the error around the posterior mean is $0.008$ for $d=128$ and $0.007$ for $d=4$, while that of the Laplace approximation grows from $0.04$ to $0.86$.", "inLanguage": "en", "datePublished": "2027-01-01", "url": "https://mltheory.dev/p/high-dimensional-posterior-marginals-are-gaussian-around-the-mean.html", "mainEntityOfPage": "https://mltheory.dev/p/high-dimensional-posterior-marginals-are-gaussian-around-the-mean.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/high-dimensional-posterior-marginals-are-gaussian-around-the-mean.pdf", "encodingFormat": "application/pdf"}, "keywords": ["Laplace approximation", "Bernstein-von Mises theorem", "Bayesian inference", "posterior marginals", "credible intervals", "high-dimensional statistics", "logistic regression", "log-concave distributions", "Stein's method", "Stein kernel", "total variation", "normal approximation", "posterior mean", "MAP estimate"], "identifier": "https://doi.org/10.5281/zenodo.25878457", "sameAs": ["https://doi.org/10.5281/zenodo.25878457", "https://github.com/andotheror/high-dimensional-posterior-marginals-laplace"]}</script>
+<meta name="citation_keywords" content="Laplace approximation;Bernstein-von Mises theorem;Bayesian inference;posterior marginals;credible intervals;high-dimensional statistics;logistic regression;log-concave distributions;Stein&#x27;s method;Stein kernel;total variation;normal approximation;posterior mean;MAP estimate">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>High-Dimensional Posterior Marginals Are Gaussian Around the Mean, Not Around the Mode</h1>
+<p class="meta">January 1, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">The Laplace approximation replaces a posterior distribution in $\mathbb R^d$ by the Gaussian law at its mode. With $n$ observations its total variation error is of order $d/\sqrt n$, so it is reliable only for $d\ll\sqrt n$. Most uses of a posterior concern single parameters or predictions. We show that for these the Gaussian shape survives in much higher dimension, and that only the center is wrong. Let the posterior be log-concave, and let $M$ bound the third derivative of its potential in the units of its curvature. This is typically of order $1/\sqrt n$. If $M\sqrt d$ is at most a small constant, then every one-dimensional marginal is within $CM$ in total variation of the Gaussian law with the same mean and variance. The bound does not contain $d$. In the same setting the marginal error of the Laplace approximation can be of order $Md$, since the posterior mean is shifted away from the mode. The joint law can have an error of order $Md$ even relative to the Gaussian law with its own mean and covariance. For logistic regression with Gaussian design the marginal error is $C/\sqrt n$ up to $d=n^{2/3}$. If the potential is strongly convex with a bounded third derivative everywhere, no restriction on $d$ is needed, and the constant is explicit. The Langevin semigroup gives a Stein kernel for each marginal, and its fluctuations are controlled by a bound on second derivatives that has no dimension in it. An explicit shift of the mode, computed from third derivatives, reduces the marginal error of the Laplace approximation from $d/\sqrt n$ to $1/\sqrt n+d^{3/2}/n$ in the typical case. In simulations of logistic regression with $n=1000$ the error around the posterior mean is $0.008$ for $d=128$ and $0.007$ for $d=4$, while that of the Laplace approximation grows from $0.04$ to $0.86$.</p>
+
+<p class="kw">Keywords: Laplace approximation, Bernstein-von Mises theorem, Bayesian inference, posterior marginals, credible intervals, high-dimensional statistics, logistic regression, log-concave distributions, Stein&#x27;s method, Stein kernel, total variation, normal approximation, posterior mean, MAP estimate</p>
+<p class="meta"><a href="https://mltheory.dev/p/high-dimensional-posterior-marginals-are-gaussian-around-the-mean.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25878457">doi:10.5281/zenodo.25878457</a> &middot; <a href="https://github.com/andotheror/high-dimensional-posterior-marginals-laplace">GitHub repository</a></p>
+</body></html>
