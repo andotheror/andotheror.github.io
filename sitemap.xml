@@ -8,6 +8,7 @@
   <url><loc>https://mltheory.dev/p/annealed-langevin-monte-carlo-without-isoperimetry-faster-rates.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/online-smooth-multicalibration-optimal-rates.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -33,7 +34,6 @@
   <url><loc>https://mltheory.dev/p/reporting-order-uniformity-testing.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-universal-price-of-best-arm-identification.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-finite-sample-guarantees.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/second-order-total-variation-bias-with-one-gradient-per-step-the-leimkuhler-matthews-method.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -332,6 +332,7 @@
   <url><loc>https://mltheory.dev/p/annealed-langevin-monte-carlo-without-isoperimetry-faster-rates.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.pdf</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/online-smooth-multicalibration-optimal-rates.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.pdf</loc><lastmod>2027-01-01</lastmod></url>
@@ -357,7 +358,6 @@
   <url><loc>https://mltheory.dev/p/reporting-order-uniformity-testing.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-universal-price-of-best-arm-identification.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/adaptive-inverse-coherence-for-sparse-recovery.pdf</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/choosing-a-proper-loss-after-seeing-the-forecasts.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/how-many-positives-does-average-precision-need-sharp-finite-sample-guarantees.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/second-order-total-variation-bias-with-one-gradient-per-step-the-leimkuhler-matthews-method.pdf</loc><lastmod>2026-12-31</lastmod></url>
