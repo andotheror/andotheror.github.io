@@ -11,6 +11,7 @@
   <url><loc>https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/elbo-is-a-better-estimate-of-the-evidence-than-laplace.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/online-smooth-multicalibration-optimal-rates.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/high-dimensional-posterior-marginals-are-gaussian-around-the-mean.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -340,6 +341,7 @@
   <url><loc>https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.pdf</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/elbo-is-a-better-estimate-of-the-evidence-than-laplace.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-price-of-a-common-cutoff-for-replicable-heavy-hitters.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/online-smooth-multicalibration-optimal-rates.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/high-dimensional-posterior-marginals-are-gaussian-around-the-mean.pdf</loc><lastmod>2027-01-01</lastmod></url>
