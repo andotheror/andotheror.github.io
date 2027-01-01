@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Asynchronous Langevin Sampling with Arbitrary Delays: Error Bounds That Depend Only on the Number of Workers</title>
+<meta name="citation_title" content="Asynchronous Langevin Sampling with Arbitrary Delays: Error Bounds That Depend Only on the Number of Workers">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/01">
+<meta name="citation_online_date" content="2027/01/01">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/asynchronous-langevin-sampling-arbitrary-delays.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/asynchronous-langevin-sampling-arbitrary-delays.html">
+<meta name="description" content="How much accuracy does asynchronous stochastic gradient Langevin dynamics lose when slow workers return very old gradients?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25870697">
+<link rel="canonical" href="https://mltheory.dev/p/asynchronous-langevin-sampling-arbitrary-delays.html">
+<meta name="DC.title" content="Asynchronous Langevin Sampling with Arbitrary Delays: Error Bounds That Depend Only on the Number of Workers">
+<meta name="DC.date" content="2027-01-01">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Asynchronous Langevin Sampling with Arbitrary Delays: Error Bounds That Depend Only on the Number of Workers">
+<meta property="og:url" content="https://mltheory.dev/p/asynchronous-langevin-sampling-arbitrary-delays.html">
+<meta property="og:description" content="How much accuracy does asynchronous stochastic gradient Langevin dynamics lose when slow workers return very old gradients?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25870697">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Asynchronous Langevin Sampling with Arbitrary Delays: Error Bounds That Depend Only on the Number of Workers", "name": "Asynchronous Langevin Sampling with Arbitrary Delays: Error Bounds That Depend Only on the Number of Workers", "abstract": "In asynchronous stochastic gradient Langevin dynamics $P$ workers compute gradients in parallel, and each gradient is applied when it is ready, although the state has changed in the meantime. Known guarantees contain the maximum delay, which is determined by the slowest worker. We prove bounds that contain only the number of workers and hold for arbitrary delays. Let the potential have a $\\beta$-Lipschitz gradient and let the target satisfy a log-Sobolev inequality with condition number $\\kappa$ on $\\mathbb R^d$. Convexity is not assumed. With gradient noise of variance $s^2$, total variation error $\\varepsilon$ is reached from a Gaussian start after about $\\kappa^2s^2/(\\beta\\varepsilon^2)+P\\kappa^{3/2}\\sqrt d/\\varepsilon$ gradients, if the last step is chosen at random. The step size does not depend on the delays. So up to $\\sqrt\\kappa\\,s^2/(\\beta\\varepsilon\\sqrt d)$ workers give a linear speedup without any synchronization. The reason is that the errors of stale gradients nearly cancel. Along a reversible diffusion they are sums of forward and backward martingales, and the weight of a noise increment is at most proportional to the number of gradients in flight at that time, which is $P$. For a Gaussian target we show that the linear dependence of the bias on $P$ is necessary. Exact calculations agree with the theory. With strong gradient noise and one worker that is $50$ times slower than the others, $64$ workers are $53$ times faster than one normal worker. Synchronized rounds gain almost nothing, and they are $29$ times faster if the slow worker is excluded. An experiment with Bayesian logistic regression shows the same behavior.", "inLanguage": "en", "datePublished": "2027-01-01", "url": "https://mltheory.dev/p/asynchronous-langevin-sampling-arbitrary-delays.html", "mainEntityOfPage": "https://mltheory.dev/p/asynchronous-langevin-sampling-arbitrary-delays.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/asynchronous-langevin-sampling-arbitrary-delays.pdf", "encodingFormat": "application/pdf"}, "keywords": ["asynchronous stochastic gradient Langevin dynamics", "SGLD", "stale gradients", "delayed gradients", "parallel MCMC", "distributed Bayesian learning", "stragglers", "log-Sobolev inequality", "non-log-concave sampling", "linear speedup"], "identifier": "https://doi.org/10.5281/zenodo.25870697", "sameAs": ["https://doi.org/10.5281/zenodo.25870697", "https://github.com/andotheror/asynchronous-langevin-arbitrary-delays"]}</script>
+<meta name="citation_keywords" content="asynchronous stochastic gradient Langevin dynamics;SGLD;stale gradients;delayed gradients;parallel MCMC;distributed Bayesian learning;stragglers;log-Sobolev inequality;non-log-concave sampling;linear speedup">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Asynchronous Langevin Sampling with Arbitrary Delays: Error Bounds That Depend Only on the Number of Workers</h1>
+<p class="meta">January 1, 2026</p>
+<h2>Abstract</h2>
+<p class="abs">In asynchronous stochastic gradient Langevin dynamics $P$ workers compute gradients in parallel, and each gradient is applied when it is ready, although the state has changed in the meantime. Known guarantees contain the maximum delay, which is determined by the slowest worker. We prove bounds that contain only the number of workers and hold for arbitrary delays. Let the potential have a $\beta$-Lipschitz gradient and let the target satisfy a log-Sobolev inequality with condition number $\kappa$ on $\mathbb R^d$. Convexity is not assumed. With gradient noise of variance $s^2$, total variation error $\varepsilon$ is reached from a Gaussian start after about $\kappa^2s^2/(\beta\varepsilon^2)+P\kappa^{3/2}\sqrt d/\varepsilon$ gradients, if the last step is chosen at random. The step size does not depend on the delays. So up to $\sqrt\kappa\,s^2/(\beta\varepsilon\sqrt d)$ workers give a linear speedup without any synchronization. The reason is that the errors of stale gradients nearly cancel. Along a reversible diffusion they are sums of forward and backward martingales, and the weight of a noise increment is at most proportional to the number of gradients in flight at that time, which is $P$. For a Gaussian target we show that the linear dependence of the bias on $P$ is necessary. Exact calculations agree with the theory. With strong gradient noise and one worker that is $50$ times slower than the others, $64$ workers are $53$ times faster than one normal worker. Synchronized rounds gain almost nothing, and they are $29$ times faster if the slow worker is excluded. An experiment with Bayesian logistic regression shows the same behavior.</p>
+
+<p class="kw">Keywords: asynchronous stochastic gradient Langevin dynamics, SGLD, stale gradients, delayed gradients, parallel MCMC, distributed Bayesian learning, stragglers, log-Sobolev inequality, non-log-concave sampling, linear speedup</p>
+<p class="meta"><a href="https://mltheory.dev/p/asynchronous-langevin-sampling-arbitrary-delays.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25870697">doi:10.5281/zenodo.25870697</a> &middot; <a href="https://github.com/andotheror/asynchronous-langevin-arbitrary-delays">GitHub repository</a></p>
+</body></html>
