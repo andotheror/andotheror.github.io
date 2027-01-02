@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mltheory.dev/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mltheory.dev/p/calibrated-bayesian-credible-intervals-logistic-regression.html</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.html</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.html</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -88,13 +89,13 @@
   <url><loc>https://mltheory.dev/p/jackknife-plus-joint-laws.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/what-step-size-schedules-can-and-cannot-do-for-random-reshuffling.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/three-batch-median-selection.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/shrinking-the-constraint-set-removes-the-boundary-bias-of-projected-langevin-monte-carlo.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-temperature-of-low-precision-langevin-dynamics.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -338,6 +339,7 @@
   <url><loc>https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/calibrated-bayesian-credible-intervals-logistic-regression.pdf</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.pdf</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.pdf</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf</loc><lastmod>2027-01-01</lastmod></url>
@@ -424,13 +426,13 @@
   <url><loc>https://mltheory.dev/p/jackknife-plus-joint-laws.pdf</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/what-step-size-schedules-can-and-cannot-do-for-random-reshuffling.pdf</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/three-batch-median-selection.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/shrinking-the-constraint-set-removes-the-boundary-bias-of-projected-langevin-monte-carlo.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.pdf</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.pdf</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-temperature-of-low-precision-langevin-dynamics.pdf</loc><lastmod>2026-12-30</lastmod></url>

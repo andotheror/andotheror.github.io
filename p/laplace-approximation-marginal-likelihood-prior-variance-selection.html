@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laplace Evidence Selects the Right Prior Variance Even When Its Value Is Wrong</title>
+<meta name="citation_title" content="Laplace Evidence Selects the Right Prior Variance Even When Its Value Is Wrong">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/02">
+<meta name="citation_online_date" content="2027/01/02">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.html">
+<meta name="description" content="Can the Laplace approximation of the marginal likelihood select hyperparameters when its value is wrong?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25894836">
+<link rel="canonical" href="https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.html">
+<meta name="DC.title" content="Laplace Evidence Selects the Right Prior Variance Even When Its Value Is Wrong">
+<meta name="DC.date" content="2027-01-02">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Laplace Evidence Selects the Right Prior Variance Even When Its Value Is Wrong">
+<meta property="og:url" content="https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.html">
+<meta property="og:description" content="Can the Laplace approximation of the marginal likelihood select hyperparameters when its value is wrong?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25894836">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Laplace Evidence Selects the Right Prior Variance Even When Its Value Is Wrong", "name": "Laplace Evidence Selects the Right Prior Variance Even When Its Value Is Wrong", "abstract": "The Laplace approximation of the marginal likelihood is a standard tool to select hyperparameters such as prior variances. For logistic regression with $d$ parameters and $n$ observations its error is of order $d^2/n$, so for $d\\gg\\sqrt n$ the value is wrong by many nats. We show that the selected prior variances are nevertheless accurate. For data from the model with Gaussian covariates and a fixed number of groups of coefficients, the global maximizers of the exact and the approximate evidence differ by a relative amount of order $d^2/n^2$ only, which is far less than the statistical uncertainty. The reason is that the gradient of the Laplace evidence contains a correction for the skewness of the posterior, although the value does not. This requires the exact gradient. Popular updates, from the evidence framework of MacKay and penalized quasi-likelihood to software for neural networks, keep the Hessian fixed when the prior changes. We prove that this shortcut shrinks too much. For every covariance of the covariates it multiplies the prior precision of each group by the same factor $1+\\chi d/n$, with an explicit constant $\\chi$ that depends only on the signal strength. One additional term, which needs no new matrix decomposition, removes this error. The difference matters for inference. If the coefficients come from the prior, the usual confidence intervals for the true prior variances are asymptotically valid with the exact gradient for all $d$ up to order $n^{2/3}$. With a fixed Hessian their coverage is asymptotically correct only for $d\\ll n^{2/3}$. In simulations with $n=1000$ and $d=128$, 95% intervals cover in 94% to 97% of the data sets with the exact gradient and in 72% to 84% with a fixed Hessian.", "inLanguage": "en", "datePublished": "2027-01-02", "url": "https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.html", "mainEntityOfPage": "https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.pdf", "encodingFormat": "application/pdf"}, "keywords": ["Laplace approximation", "marginal likelihood", "empirical Bayes", "hyperparameter selection", "prior variance", "Bayesian logistic regression", "high-dimensional statistics", "evidence framework", "penalized quasi-likelihood", "generalized linear mixed models", "variance components", "ridge penalty", "regularization parameter", "type II maximum likelihood", "confidence intervals"], "identifier": "https://doi.org/10.5281/zenodo.25894836", "sameAs": ["https://doi.org/10.5281/zenodo.25894836", "https://github.com/andotheror/laplace-approximation-marginal-likelihood-prior-variance"]}</script>
+<meta name="citation_keywords" content="Laplace approximation;marginal likelihood;empirical Bayes;hyperparameter selection;prior variance;Bayesian logistic regression;high-dimensional statistics;evidence framework;penalized quasi-likelihood;generalized linear mixed models;variance components;ridge penalty;regularization parameter;type II maximum likelihood;confidence intervals">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Laplace Evidence Selects the Right Prior Variance Even When Its Value Is Wrong</h1>
+<p class="meta">January 2, 2027</p>
+<h2>Abstract</h2>
+<p class="abs">The Laplace approximation of the marginal likelihood is a standard tool to select hyperparameters such as prior variances. For logistic regression with $d$ parameters and $n$ observations its error is of order $d^2/n$, so for $d\gg\sqrt n$ the value is wrong by many nats. We show that the selected prior variances are nevertheless accurate. For data from the model with Gaussian covariates and a fixed number of groups of coefficients, the global maximizers of the exact and the approximate evidence differ by a relative amount of order $d^2/n^2$ only, which is far less than the statistical uncertainty. The reason is that the gradient of the Laplace evidence contains a correction for the skewness of the posterior, although the value does not. This requires the exact gradient. Popular updates, from the evidence framework of MacKay and penalized quasi-likelihood to software for neural networks, keep the Hessian fixed when the prior changes. We prove that this shortcut shrinks too much. For every covariance of the covariates it multiplies the prior precision of each group by the same factor $1+\chi d/n$, with an explicit constant $\chi$ that depends only on the signal strength. One additional term, which needs no new matrix decomposition, removes this error. The difference matters for inference. If the coefficients come from the prior, the usual confidence intervals for the true prior variances are asymptotically valid with the exact gradient for all $d$ up to order $n^{2/3}$. With a fixed Hessian their coverage is asymptotically correct only for $d\ll n^{2/3}$. In simulations with $n=1000$ and $d=128$, 95% intervals cover in 94% to 97% of the data sets with the exact gradient and in 72% to 84% with a fixed Hessian.</p>
+
+<p class="kw">Keywords: Laplace approximation, marginal likelihood, empirical Bayes, hyperparameter selection, prior variance, Bayesian logistic regression, high-dimensional statistics, evidence framework, penalized quasi-likelihood, generalized linear mixed models, variance components, ridge penalty, regularization parameter, type II maximum likelihood, confidence intervals</p>
+<p class="meta"><a href="https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25894836">doi:10.5281/zenodo.25894836</a> &middot; <a href="https://github.com/andotheror/laplace-approximation-marginal-likelihood-prior-variance">GitHub repository</a></p>
+</body></html>

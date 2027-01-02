@@ -1,5 +1,6 @@
 https://mltheory.dev/
 https://mltheory.dev/p/calibrated-bayesian-credible-intervals-logistic-regression.html
+https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.html
 https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.html
 https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html
@@ -86,13 +87,13 @@ https://mltheory.dev/p/batch-active-learning-unspecified-confidence.html
 https://mltheory.dev/p/jackknife-plus-joint-laws.html
 https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.html
 https://mltheory.dev/p/what-step-size-schedules-can-and-cannot-do-for-random-reshuffling.html
-https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html
 https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.html
 https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.html
 https://mltheory.dev/p/three-batch-median-selection.html
 https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.html
 https://mltheory.dev/p/shrinking-the-constraint-set-removes-the-boundary-bias-of-projected-langevin-monte-carlo.html
 https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.html
+https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.html
 https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.html
 https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.html
 https://mltheory.dev/p/the-temperature-of-low-precision-langevin-dynamics.html
@@ -336,6 +337,7 @@ https://mltheory.dev/p/sharp-root-anti-concentration-for-online-algorithm-config
 https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html
 https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html
 https://mltheory.dev/p/calibrated-bayesian-credible-intervals-logistic-regression.pdf
+https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.pdf
 https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.pdf
 https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf
@@ -422,13 +424,13 @@ https://mltheory.dev/p/batch-active-learning-unspecified-confidence.pdf
 https://mltheory.dev/p/jackknife-plus-joint-laws.pdf
 https://mltheory.dev/p/langevin-monte-carlo-mixes-in-total-variation-at-the-wasserstein-rate.pdf
 https://mltheory.dev/p/what-step-size-schedules-can-and-cannot-do-for-random-reshuffling.pdf
-https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf
 https://mltheory.dev/p/the-leading-constant-for-high-dimensional-online-calibration-on-lp-balls.pdf
 https://mltheory.dev/p/optimal-replicable-hypothesis-selection-with-early-stopping.pdf
 https://mltheory.dev/p/three-batch-median-selection.pdf
 https://mltheory.dev/p/sharp-small-distortion-limits-for-locally-private-mean-estimation.pdf
 https://mltheory.dev/p/shrinking-the-constraint-set-removes-the-boundary-bias-of-projected-langevin-monte-carlo.pdf
 https://mltheory.dev/p/lipschitz-hessians-make-random-reshuffling-faster-nonconvex.pdf
+https://mltheory.dev/p/curvature-coupling-makes-langevin-bias-condition-number-sharp.pdf
 https://mltheory.dev/p/identical-pairwise-geometry-different-offline-bandit-risks.pdf
 https://mltheory.dev/p/reject-do-not-project-langevin-monte-carlo-on-constrained-sets.pdf
 https://mltheory.dev/p/the-temperature-of-low-precision-langevin-dynamics.pdf
