@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Augmentation Mixes at the Rate of EM: Sharp Convergence for Logistic and Probit Regression</title>
+<meta name="citation_title" content="Data Augmentation Mixes at the Rate of EM: Sharp Convergence for Logistic and Probit Regression">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/01">
+<meta name="citation_online_date" content="2027/01/01">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/data-augmentation-mixes-at-the-rate-of-em.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/data-augmentation-mixes-at-the-rate-of-em.html">
+<meta name="description" content="How many steps do the Polya-Gamma Gibbs sampler for Bayesian logistic regression and the Albert-Chib sampler for probit regression need?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25886962">
+<link rel="canonical" href="https://mltheory.dev/p/data-augmentation-mixes-at-the-rate-of-em.html">
+<meta name="DC.title" content="Data Augmentation Mixes at the Rate of EM: Sharp Convergence for Logistic and Probit Regression">
+<meta name="DC.date" content="2027-01-01">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Data Augmentation Mixes at the Rate of EM: Sharp Convergence for Logistic and Probit Regression">
+<meta property="og:url" content="https://mltheory.dev/p/data-augmentation-mixes-at-the-rate-of-em.html">
+<meta property="og:description" content="How many steps do the Polya-Gamma Gibbs sampler for Bayesian logistic regression and the Albert-Chib sampler for probit regression need?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25886962">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Data Augmentation Mixes at the Rate of EM: Sharp Convergence for Logistic and Probit Regression", "name": "Data Augmentation Mixes at the Rate of EM: Sharp Convergence for Logistic and Probit Regression", "abstract": "The P\\'olya-Gamma Gibbs sampler and the sampler of Albert and Chib are standard algorithms for Bayesian logistic and probit regression. Known bounds for the number of steps hold for the worst-case labels and grow linearly with the number $n$ of observations. It was left open whether typical data are easier. We show that they are, and we find the exact contraction factor. Let $1-\\frac1r$ be the local convergence rate of the EM algorithm at the posterior mode, which is the largest fraction of missing information. For Gaussian design, data from the model and $d\\ll n^{3/4}$ parameters the distance to the posterior decreases from a warm start like $(1-\\frac{1-o(1)}r)^t$, and for some warm starts not faster than $(1-\\frac{1+o(1)}r)^t$. The number $r$ is an eigenvalue that is known before sampling and does not grow with $n$ and $d$. For up to $cn$ parameters the contraction factor is still bounded away from one. The proof is based on a short inequality for all data augmentation algorithms with a log-concave posterior. Their spectral gap is at least one minus the largest fraction of missing information over all parameter values, with equality for Gaussian models. It also shows that both samplers use the best latent variables among all schemes with one variable for each observation and a Gaussian conditional law of the parameter, in the sense of the least missing information. Further consequences are explicit spectral gaps for all labels, and the sharp bound $\\frac{4\\kappa}{(1+\\kappa)^2}$ for two-block Gibbs samplers and log-concave laws with the condition number $\\kappa$. In experiments with simulated data the observed rate agrees with $\\frac1r$ within a few percent, except for extremely imbalanced data.", "inLanguage": "en", "datePublished": "2027-01-01", "url": "https://mltheory.dev/p/data-augmentation-mixes-at-the-rate-of-em.html", "mainEntityOfPage": "https://mltheory.dev/p/data-augmentation-mixes-at-the-rate-of-em.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/data-augmentation-mixes-at-the-rate-of-em.pdf", "encodingFormat": "application/pdf"}, "keywords": ["data augmentation", "Gibbs sampler", "Polya-Gamma", "Bayesian logistic regression", "probit regression", "Albert-Chib sampler", "EM algorithm", "fraction of missing information", "spectral gap", "mixing time", "convergence rate", "log-concave posterior", "Brascamp-Lieb inequality", "MCMC"], "identifier": "https://doi.org/10.5281/zenodo.25886962", "sameAs": ["https://doi.org/10.5281/zenodo.25886962", "https://github.com/andotheror/data-augmentation-em-convergence-rate"]}</script>
+<meta name="citation_keywords" content="data augmentation;Gibbs sampler;Polya-Gamma;Bayesian logistic regression;probit regression;Albert-Chib sampler;EM algorithm;fraction of missing information;spectral gap;mixing time;convergence rate;log-concave posterior;Brascamp-Lieb inequality;MCMC">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Data Augmentation Mixes at the Rate of EM: Sharp Convergence for Logistic and Probit Regression</h1>
+<p class="meta">January 1, 2027</p>
+<h2>Abstract</h2>
+<p class="abs">The P\&#x27;olya-Gamma Gibbs sampler and the sampler of Albert and Chib are standard algorithms for Bayesian logistic and probit regression. Known bounds for the number of steps hold for the worst-case labels and grow linearly with the number $n$ of observations. It was left open whether typical data are easier. We show that they are, and we find the exact contraction factor. Let $1-\frac1r$ be the local convergence rate of the EM algorithm at the posterior mode, which is the largest fraction of missing information. For Gaussian design, data from the model and $d\ll n^{3/4}$ parameters the distance to the posterior decreases from a warm start like $(1-\frac{1-o(1)}r)^t$, and for some warm starts not faster than $(1-\frac{1+o(1)}r)^t$. The number $r$ is an eigenvalue that is known before sampling and does not grow with $n$ and $d$. For up to $cn$ parameters the contraction factor is still bounded away from one. The proof is based on a short inequality for all data augmentation algorithms with a log-concave posterior. Their spectral gap is at least one minus the largest fraction of missing information over all parameter values, with equality for Gaussian models. It also shows that both samplers use the best latent variables among all schemes with one variable for each observation and a Gaussian conditional law of the parameter, in the sense of the least missing information. Further consequences are explicit spectral gaps for all labels, and the sharp bound $\frac{4\kappa}{(1+\kappa)^2}$ for two-block Gibbs samplers and log-concave laws with the condition number $\kappa$. In experiments with simulated data the observed rate agrees with $\frac1r$ within a few percent, except for extremely imbalanced data.</p>
+
+<p class="kw">Keywords: data augmentation, Gibbs sampler, Polya-Gamma, Bayesian logistic regression, probit regression, Albert-Chib sampler, EM algorithm, fraction of missing information, spectral gap, mixing time, convergence rate, log-concave posterior, Brascamp-Lieb inequality, MCMC</p>
+<p class="meta"><a href="https://mltheory.dev/p/data-augmentation-mixes-at-the-rate-of-em.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25886962">doi:10.5281/zenodo.25886962</a> &middot; <a href="https://github.com/andotheror/data-augmentation-em-convergence-rate">GitHub repository</a></p>
+</body></html>
