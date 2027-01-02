@@ -17,6 +17,7 @@ https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.html
 https://mltheory.dev/p/variance-reduced-langevin-monte-carlo-total-variation.html
 https://mltheory.dev/p/the-sample-cost-of-replicable-hockey-stick-divergence-estimation.html
 https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.html
+https://mltheory.dev/p/dimension-scaling-of-split-hamiltonian-monte-carlo.html
 https://mltheory.dev/p/proximal-random-reshuffling-without-splitting-error.html
 https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.html
 https://mltheory.dev/p/asynchronous-langevin-sampling-arbitrary-delays.html
@@ -347,6 +348,7 @@ https://mltheory.dev/p/alternating-multiplicative-weights-fixed-step-size.pdf
 https://mltheory.dev/p/variance-reduced-langevin-monte-carlo-total-variation.pdf
 https://mltheory.dev/p/the-sample-cost-of-replicable-hockey-stick-divergence-estimation.pdf
 https://mltheory.dev/p/momentum-saves-communication-in-federated-sampling.pdf
+https://mltheory.dev/p/dimension-scaling-of-split-hamiltonian-monte-carlo.pdf
 https://mltheory.dev/p/proximal-random-reshuffling-without-splitting-error.pdf
 https://mltheory.dev/p/exact-recovery-tensorizes-likelihood-free-testing.pdf
 https://mltheory.dev/p/asynchronous-langevin-sampling-arbitrary-delays.pdf

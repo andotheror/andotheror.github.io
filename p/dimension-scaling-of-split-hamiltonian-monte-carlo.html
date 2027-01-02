@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Near-Gaussian Posteriors Are Cheap to Sample: Dimension Scaling of Split Hamiltonian Monte Carlo</title>
+<meta name="citation_title" content="Near-Gaussian Posteriors Are Cheap to Sample: Dimension Scaling of Split Hamiltonian Monte Carlo">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/01">
+<meta name="citation_online_date" content="2027/01/01">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/dimension-scaling-of-split-hamiltonian-monte-carlo.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/dimension-scaling-of-split-hamiltonian-monte-carlo.html">
+<meta name="description" content="How many gradients does Hamiltonian Monte Carlo (HMC) need if the posterior is close to a Gaussian law?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25885646">
+<link rel="canonical" href="https://mltheory.dev/p/dimension-scaling-of-split-hamiltonian-monte-carlo.html">
+<meta name="DC.title" content="Near-Gaussian Posteriors Are Cheap to Sample: Dimension Scaling of Split Hamiltonian Monte Carlo">
+<meta name="DC.date" content="2027-01-01">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Near-Gaussian Posteriors Are Cheap to Sample: Dimension Scaling of Split Hamiltonian Monte Carlo">
+<meta property="og:url" content="https://mltheory.dev/p/dimension-scaling-of-split-hamiltonian-monte-carlo.html">
+<meta property="og:description" content="How many gradients does Hamiltonian Monte Carlo (HMC) need if the posterior is close to a Gaussian law?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25885646">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Near-Gaussian Posteriors Are Cheap to Sample: Dimension Scaling of Split Hamiltonian Monte Carlo", "name": "Near-Gaussian Posteriors Are Cheap to Sample: Dimension Scaling of Split Hamiltonian Monte Carlo", "abstract": "Hamiltonian Monte Carlo (HMC) with the leapfrog integrator needs of order $d^{1/4}$ gradients per sample in dimension $d$, even if the target is a standard Gaussian law. Split HMC uses a Gaussian reference, for example the Laplace approximation of a posterior. It solves the Gaussian part of the dynamics by an exact rotation and uses gradients only for the remainder $W$. It is known to be efficient in experiments, but we are not aware of an analysis of its dependence on the dimension. We show that the dimension is replaced by a measure $\\mathcal B^2$ of the distance from the Gaussian law, which consists of squared Frobenius norms of the derivatives of $W$. A trajectory with step size $h$ has an error in total variation, and a rejection probability, of at most a constant times $h^2\\mathcal B$. So order $\\sqrt\\mathcal B$ gradients per sample are enough, up to logarithms and the dependence on the accuracy. The leading term of the energy error has an explicit variance. It is equivalent to the part of $\\mathcal B^2$ with the first two derivatives, which is therefore necessary. For Bayesian logistic regression with $n$ observations and Gaussian design $\\sqrt\\mathcal B$ is at most of order $(d^3/n^2)^{1/4}$ if the reference has the right center, and $(d^2/n)^{1/4}$ if it is centered at the mode, as long as $d\\le cn^{3/4}$ and up to logarithms. So up to logarithms the number of gradients per sample is bounded for $d\\lesssim n^{2/3}$. The proof writes the integrator as the flow of a time-dependent Hamiltonian, so that all errors can be evaluated under the exact target. In experiments with $d\\approx\\frac14n^{2/3}$, a single gradient evaluation per trajectory has an acceptance rate close to $0.9$ for $n$ from $1000$ to $16000$, and the explicit formula predicts the energy error for small steps.", "inLanguage": "en", "datePublished": "2027-01-01", "url": "https://mltheory.dev/p/dimension-scaling-of-split-hamiltonian-monte-carlo.html", "mainEntityOfPage": "https://mltheory.dev/p/dimension-scaling-of-split-hamiltonian-monte-carlo.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/dimension-scaling-of-split-hamiltonian-monte-carlo.pdf", "encodingFormat": "application/pdf"}, "keywords": ["Hamiltonian Monte Carlo", "HMC", "split HMC", "splitting integrator", "preconditioning", "Laplace approximation", "Gaussian reference", "Bayesian logistic regression", "gradient complexity", "mixing time", "dimension dependence", "acceptance rate", "unadjusted HMC", "high-dimensional sampling", "MCMC"], "identifier": "https://doi.org/10.5281/zenodo.25885646", "sameAs": ["https://doi.org/10.5281/zenodo.25885646", "https://github.com/andotheror/split-hmc-dimension-scaling"]}</script>
+<meta name="citation_keywords" content="Hamiltonian Monte Carlo;HMC;split HMC;splitting integrator;preconditioning;Laplace approximation;Gaussian reference;Bayesian logistic regression;gradient complexity;mixing time;dimension dependence;acceptance rate;unadjusted HMC;high-dimensional sampling;MCMC">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Near-Gaussian Posteriors Are Cheap to Sample: Dimension Scaling of Split Hamiltonian Monte Carlo</h1>
+<p class="meta">January 1, 2027</p>
+<h2>Abstract</h2>
+<p class="abs">Hamiltonian Monte Carlo (HMC) with the leapfrog integrator needs of order $d^{1/4}$ gradients per sample in dimension $d$, even if the target is a standard Gaussian law. Split HMC uses a Gaussian reference, for example the Laplace approximation of a posterior. It solves the Gaussian part of the dynamics by an exact rotation and uses gradients only for the remainder $W$. It is known to be efficient in experiments, but we are not aware of an analysis of its dependence on the dimension. We show that the dimension is replaced by a measure $\mathcal B^2$ of the distance from the Gaussian law, which consists of squared Frobenius norms of the derivatives of $W$. A trajectory with step size $h$ has an error in total variation, and a rejection probability, of at most a constant times $h^2\mathcal B$. So order $\sqrt\mathcal B$ gradients per sample are enough, up to logarithms and the dependence on the accuracy. The leading term of the energy error has an explicit variance. It is equivalent to the part of $\mathcal B^2$ with the first two derivatives, which is therefore necessary. For Bayesian logistic regression with $n$ observations and Gaussian design $\sqrt\mathcal B$ is at most of order $(d^3/n^2)^{1/4}$ if the reference has the right center, and $(d^2/n)^{1/4}$ if it is centered at the mode, as long as $d\le cn^{3/4}$ and up to logarithms. So up to logarithms the number of gradients per sample is bounded for $d\lesssim n^{2/3}$. The proof writes the integrator as the flow of a time-dependent Hamiltonian, so that all errors can be evaluated under the exact target. In experiments with $d\approx\frac14n^{2/3}$, a single gradient evaluation per trajectory has an acceptance rate close to $0.9$ for $n$ from $1000$ to $16000$, and the explicit formula predicts the energy error for small steps.</p>
+
+<p class="kw">Keywords: Hamiltonian Monte Carlo, HMC, split HMC, splitting integrator, preconditioning, Laplace approximation, Gaussian reference, Bayesian logistic regression, gradient complexity, mixing time, dimension dependence, acceptance rate, unadjusted HMC, high-dimensional sampling, MCMC</p>
+<p class="meta"><a href="https://mltheory.dev/p/dimension-scaling-of-split-hamiltonian-monte-carlo.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25885646">doi:10.5281/zenodo.25885646</a> &middot; <a href="https://github.com/andotheror/split-hmc-dimension-scaling">GitHub repository</a></p>
+</body></html>
