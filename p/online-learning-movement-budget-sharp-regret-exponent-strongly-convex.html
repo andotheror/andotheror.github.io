@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Online Learning with a Movement Budget: The Sharp Regret Exponent for Strongly Convex Losses</title>
+<meta name="citation_title" content="Online Learning with a Movement Budget: The Sharp Regret Exponent for Strongly Convex Losses">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/02">
+<meta name="citation_online_date" content="2027/01/02">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/online-learning-movement-budget-sharp-regret-exponent-strongly-convex.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/online-learning-movement-budget-sharp-regret-exponent-strongly-convex.html">
+<meta name="description" content="How much regret does an online learner suffer if its decisions may move only a total distance S?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25896387">
+<link rel="canonical" href="https://mltheory.dev/p/online-learning-movement-budget-sharp-regret-exponent-strongly-convex.html">
+<meta name="DC.title" content="Online Learning with a Movement Budget: The Sharp Regret Exponent for Strongly Convex Losses">
+<meta name="DC.date" content="2027-01-02">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Online Learning with a Movement Budget: The Sharp Regret Exponent for Strongly Convex Losses">
+<meta property="og:url" content="https://mltheory.dev/p/online-learning-movement-budget-sharp-regret-exponent-strongly-convex.html">
+<meta property="og:description" content="How much regret does an online learner suffer if its decisions may move only a total distance S?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25896387">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Online Learning with a Movement Budget: The Sharp Regret Exponent for Strongly Convex Losses", "name": "Online Learning with a Movement Budget: The Sharp Regret Exponent for Strongly Convex Losses", "abstract": "An online learner often pays for every change of its decision. We study online convex optimization with a hard budget $S$ on the total distance that the decisions move in $T$ rounds. For strongly convex losses an upper bound of the form $Te^{-\\alpha S}$ plus lower-order terms was known. We find the best exponent $\\alpha$. Let the losses be $\\frac\\lambda2|x|^2$ plus a convex $B$-Lipschitz function, as in ridge-regularized regression and classification. The optimal regret is $Te^{-\\lambda S/B}$ up to a factor of order $1+\\lambda S/B$, plus terms logarithmic in $T$. This holds in every dimension. For all $\\lambda$-strongly convex $G$-Lipschitz losses on a ball of radius $R$ the sharp exponent is $\\lambda S/(G-\\lambda R)$ if $G\\le2\\lambda R$. Online gradient descent with step size $1/(\\lambda(t+c))$ and the right offset $c$ attains it. In particular, logarithmic regret requires and permits movement $(1+o(1))\\frac B\\lambda\\log T$. The upper bound uses an energy identity. It also yields a rule that adapts the offset to the budget that is left and never exceeds the budget. The lower bound uses an explicit potential function whose one-step inequality is exact up to summable errors. In simulations with $T=10^5$ and the guaranteed budget $S=8\\frac B\\lambda$, the earlier choice of the offset has regret 6763 against our adversary, the new one 18, and the adaptive one 5.5, in units of $\\frac{B^2}\\lambda$.", "inLanguage": "en", "datePublished": "2027-01-02", "url": "https://mltheory.dev/p/online-learning-movement-budget-sharp-regret-exponent-strongly-convex.html", "mainEntityOfPage": "https://mltheory.dev/p/online-learning-movement-budget-sharp-regret-exponent-strongly-convex.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/online-learning-movement-budget-sharp-regret-exponent-strongly-convex.pdf", "encodingFormat": "application/pdf"}, "keywords": ["online convex optimization", "switching cost", "movement cost", "switching constraint", "movement budget", "strongly convex losses", "regret lower bound", "online gradient descent", "smoothed online learning", "ridge regularization", "minimax regret", "step size"], "identifier": "https://doi.org/10.5281/zenodo.25896387", "sameAs": ["https://doi.org/10.5281/zenodo.25896387", "https://github.com/andotheror/online-learning-movement-budget-regret"]}</script>
+<meta name="citation_keywords" content="online convex optimization;switching cost;movement cost;switching constraint;movement budget;strongly convex losses;regret lower bound;online gradient descent;smoothed online learning;ridge regularization;minimax regret;step size">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Online Learning with a Movement Budget: The Sharp Regret Exponent for Strongly Convex Losses</h1>
+<p class="meta">January 2, 2027</p>
+<h2>Abstract</h2>
+<p class="abs">An online learner often pays for every change of its decision. We study online convex optimization with a hard budget $S$ on the total distance that the decisions move in $T$ rounds. For strongly convex losses an upper bound of the form $Te^{-\alpha S}$ plus lower-order terms was known. We find the best exponent $\alpha$. Let the losses be $\frac\lambda2|x|^2$ plus a convex $B$-Lipschitz function, as in ridge-regularized regression and classification. The optimal regret is $Te^{-\lambda S/B}$ up to a factor of order $1+\lambda S/B$, plus terms logarithmic in $T$. This holds in every dimension. For all $\lambda$-strongly convex $G$-Lipschitz losses on a ball of radius $R$ the sharp exponent is $\lambda S/(G-\lambda R)$ if $G\le2\lambda R$. Online gradient descent with step size $1/(\lambda(t+c))$ and the right offset $c$ attains it. In particular, logarithmic regret requires and permits movement $(1+o(1))\frac B\lambda\log T$. The upper bound uses an energy identity. It also yields a rule that adapts the offset to the budget that is left and never exceeds the budget. The lower bound uses an explicit potential function whose one-step inequality is exact up to summable errors. In simulations with $T=10^5$ and the guaranteed budget $S=8\frac B\lambda$, the earlier choice of the offset has regret 6763 against our adversary, the new one 18, and the adaptive one 5.5, in units of $\frac{B^2}\lambda$.</p>
+
+<p class="kw">Keywords: online convex optimization, switching cost, movement cost, switching constraint, movement budget, strongly convex losses, regret lower bound, online gradient descent, smoothed online learning, ridge regularization, minimax regret, step size</p>
+<p class="meta"><a href="https://mltheory.dev/p/online-learning-movement-budget-sharp-regret-exponent-strongly-convex.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25896387">doi:10.5281/zenodo.25896387</a> &middot; <a href="https://github.com/andotheror/online-learning-movement-budget-regret">GitHub repository</a></p>
+</body></html>
