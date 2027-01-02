@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Langevin Monte Carlo Gives Warm Starts in √d Steps</title>
+<meta name="citation_title" content="Langevin Monte Carlo Gives Warm Starts in √d Steps">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/01">
+<meta name="citation_online_date" content="2027/01/01">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/langevin-monte-carlo-warm-start-mala.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/langevin-monte-carlo-warm-start-mala.html">
+<meta name="description" content="Can the unadjusted Langevin algorithm give a warm start for MALA, and in how many steps?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25888513">
+<link rel="canonical" href="https://mltheory.dev/p/langevin-monte-carlo-warm-start-mala.html">
+<meta name="DC.title" content="Langevin Monte Carlo Gives Warm Starts in √d Steps">
+<meta name="DC.date" content="2027-01-01">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Langevin Monte Carlo Gives Warm Starts in √d Steps">
+<meta property="og:url" content="https://mltheory.dev/p/langevin-monte-carlo-warm-start-mala.html">
+<meta property="og:description" content="Can the unadjusted Langevin algorithm give a warm start for MALA, and in how many steps?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25888513">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Langevin Monte Carlo Gives Warm Starts in √d Steps", "name": "Langevin Monte Carlo Gives Warm Starts in √d Steps", "abstract": "The Metropolis-adjusted Langevin algorithm (MALA) needs about $\\sqrt d$ steps in dimension $d$, but only from a warm start, which is a law with bounded Rényi divergence from the target. The simplest way to produce one is to run the same algorithm without the accept-reject step, which is Langevin Monte Carlo (LMC). The known analysis gives order $d$ steps for this, and it was therefore considered necessary to use the underdamped algorithm instead. We prove that LMC is sufficient. If the gradient of the potential is $\\beta$-Lipschitz and the target satisfies a log-Sobolev inequality with constant $\\alpha$, then LMC reaches Rényi divergence $\\delta\\le1$ of any fixed order after $\\tO(\\kappa^{3/2}\\sqrt{d/\\delta})$ steps, where $\\kappa=\\beta/\\alpha$. Convexity is not needed, and the start can be a Gaussian law at the minimizer of the potential. The reason is that the Rényi divergence between LMC with step size $h$ and the diffusion at a fixed time is of order $h^2d$ up to logarithms, and not $hd$. For strongly log-concave targets, LMC followed by MALA reaches total variation error $\\varepsilon$ with $\\tO(\\kappa^{3/2}\\sqrt d\\,)$ gradients, with a polylogarithmic dependence on $\\frac1\\varepsilon$. With a proximal outer loop, LMC and MALA also reach the known rate of $\\tO(\\kappa\\sqrt d\\,)$ gradients for log-Sobolev targets. We also show that LMC needs $c\\,\\kappa\\sqrt d\\log d$ steps for some Gaussian targets. Numerical quadrature for product targets up to $d=10^5$ and simulations with up to 4000 dimensions illustrate the theory.", "inLanguage": "en", "datePublished": "2027-01-01", "url": "https://mltheory.dev/p/langevin-monte-carlo-warm-start-mala.html", "mainEntityOfPage": "https://mltheory.dev/p/langevin-monte-carlo-warm-start-mala.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/langevin-monte-carlo-warm-start-mala.pdf", "encodingFormat": "application/pdf"}, "keywords": ["Langevin Monte Carlo", "unadjusted Langevin algorithm", "ULA", "MALA", "Metropolis-adjusted Langevin algorithm", "warm start", "burn-in", "Rényi divergence", "chi-squared divergence", "log-concave sampling", "log-Sobolev inequality", "mixing time", "proximal sampler", "discretization bias", "MCMC"], "identifier": "https://doi.org/10.5281/zenodo.25888513", "sameAs": ["https://doi.org/10.5281/zenodo.25888513", "https://github.com/andotheror/langevin-monte-carlo-warm-start-mala"]}</script>
+<meta name="citation_keywords" content="Langevin Monte Carlo;unadjusted Langevin algorithm;ULA;MALA;Metropolis-adjusted Langevin algorithm;warm start;burn-in;Rényi divergence;chi-squared divergence;log-concave sampling;log-Sobolev inequality;mixing time;proximal sampler;discretization bias;MCMC">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Langevin Monte Carlo Gives Warm Starts in √d Steps</h1>
+<p class="meta">January 1, 2027</p>
+<h2>Abstract</h2>
+<p class="abs">The Metropolis-adjusted Langevin algorithm (MALA) needs about $\sqrt d$ steps in dimension $d$, but only from a warm start, which is a law with bounded Rényi divergence from the target. The simplest way to produce one is to run the same algorithm without the accept-reject step, which is Langevin Monte Carlo (LMC). The known analysis gives order $d$ steps for this, and it was therefore considered necessary to use the underdamped algorithm instead. We prove that LMC is sufficient. If the gradient of the potential is $\beta$-Lipschitz and the target satisfies a log-Sobolev inequality with constant $\alpha$, then LMC reaches Rényi divergence $\delta\le1$ of any fixed order after $\tO(\kappa^{3/2}\sqrt{d/\delta})$ steps, where $\kappa=\beta/\alpha$. Convexity is not needed, and the start can be a Gaussian law at the minimizer of the potential. The reason is that the Rényi divergence between LMC with step size $h$ and the diffusion at a fixed time is of order $h^2d$ up to logarithms, and not $hd$. For strongly log-concave targets, LMC followed by MALA reaches total variation error $\varepsilon$ with $\tO(\kappa^{3/2}\sqrt d\,)$ gradients, with a polylogarithmic dependence on $\frac1\varepsilon$. With a proximal outer loop, LMC and MALA also reach the known rate of $\tO(\kappa\sqrt d\,)$ gradients for log-Sobolev targets. We also show that LMC needs $c\,\kappa\sqrt d\log d$ steps for some Gaussian targets. Numerical quadrature for product targets up to $d=10^5$ and simulations with up to 4000 dimensions illustrate the theory.</p>
+
+<p class="kw">Keywords: Langevin Monte Carlo, unadjusted Langevin algorithm, ULA, MALA, Metropolis-adjusted Langevin algorithm, warm start, burn-in, Rényi divergence, chi-squared divergence, log-concave sampling, log-Sobolev inequality, mixing time, proximal sampler, discretization bias, MCMC</p>
+<p class="meta"><a href="https://mltheory.dev/p/langevin-monte-carlo-warm-start-mala.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25888513">doi:10.5281/zenodo.25888513</a> &middot; <a href="https://github.com/andotheror/langevin-monte-carlo-warm-start-mala">GitHub repository</a></p>
+</body></html>

@@ -8,6 +8,7 @@ https://mltheory.dev/p/gaussian-variational-inference-is-accurate-for-every-marg
 https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.html
 https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.html
 https://mltheory.dev/p/data-augmentation-mixes-at-the-rate-of-em.html
+https://mltheory.dev/p/langevin-monte-carlo-warm-start-mala.html
 https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.html
 https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.html
 https://mltheory.dev/p/elbo-is-a-better-estimate-of-the-evidence-than-laplace.html
@@ -340,6 +341,7 @@ https://mltheory.dev/p/gaussian-variational-inference-is-accurate-for-every-marg
 https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.pdf
 https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.pdf
 https://mltheory.dev/p/data-augmentation-mixes-at-the-rate-of-em.pdf
+https://mltheory.dev/p/langevin-monte-carlo-warm-start-mala.pdf
 https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.pdf
 https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.pdf
 https://mltheory.dev/p/elbo-is-a-better-estimate-of-the-evidence-than-laplace.pdf
