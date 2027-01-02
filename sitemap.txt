@@ -1,4 +1,5 @@
 https://mltheory.dev/
+https://mltheory.dev/p/calibrated-bayesian-credible-intervals-logistic-regression.html
 https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.html
 https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html
@@ -334,6 +335,7 @@ https://mltheory.dev/p/dice-is-quadratic-jaccard-is-exponential-convex-calibrati
 https://mltheory.dev/p/sharp-root-anti-concentration-for-online-algorithm-configuration.html
 https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html
 https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html
+https://mltheory.dev/p/calibrated-bayesian-credible-intervals-logistic-regression.pdf
 https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.pdf
 https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf
 https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf
