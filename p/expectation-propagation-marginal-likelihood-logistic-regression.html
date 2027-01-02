@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expectation Propagation Estimates the Bayesian Evidence Accurately in High-Dimensional Logistic Regression</title>
+<meta name="citation_title" content="Expectation Propagation Estimates the Bayesian Evidence Accurately in High-Dimensional Logistic Regression">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/01">
+<meta name="citation_online_date" content="2027/01/01">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/expectation-propagation-marginal-likelihood-logistic-regression.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/expectation-propagation-marginal-likelihood-logistic-regression.html">
+<meta name="description" content="How accurate is the marginal likelihood estimate of expectation propagation when the number of parameters grows?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25891240">
+<link rel="canonical" href="https://mltheory.dev/p/expectation-propagation-marginal-likelihood-logistic-regression.html">
+<meta name="DC.title" content="Expectation Propagation Estimates the Bayesian Evidence Accurately in High-Dimensional Logistic Regression">
+<meta name="DC.date" content="2027-01-01">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Expectation Propagation Estimates the Bayesian Evidence Accurately in High-Dimensional Logistic Regression">
+<meta property="og:url" content="https://mltheory.dev/p/expectation-propagation-marginal-likelihood-logistic-regression.html">
+<meta property="og:description" content="How accurate is the marginal likelihood estimate of expectation propagation when the number of parameters grows?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25891240">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Expectation Propagation Estimates the Bayesian Evidence Accurately in High-Dimensional Logistic Regression", "name": "Expectation Propagation Estimates the Bayesian Evidence Accurately in High-Dimensional Logistic Regression", "abstract": "Expectation propagation (EP) is known for its accuracy in Bayesian logistic regression, but there is no theory that explains it when the number of parameters $d$ grows with the number of observations $n$. We study the estimate of the log marginal likelihood, also called the evidence. For logistic regression with Gaussian design the error of the Laplace approximation is of order $d^2/n$, and the gap of the evidence lower bound (ELBO) of a full-covariance Gaussian is of order $d/n+d^3/n^2$. We prove that the error of EP is at most of order $d/n+d^4/n^3$ up to a logarithm. So EP is accurate for $d\\ll n^{3/4}$, while the known guarantees end at $d\\ll n^{2/3}$ for the ELBO and at $d\\ll\\sqrt n$ for the Laplace approximation. The reason is a cancellation. The leading error of the ELBO is a sum over all pairs of observations, in which the $n$ pairs of an observation with itself dominate in high dimension. EP treats each observation exactly and only keeps the pairs of different observations, which mostly cancel. This pair sum is a known formal correction of EP. We prove that the error of EP is equal to the pair sum up to the order $d^2/n^2+d^4/n^3$ and a logarithm. In simulations with $n=1000$ and $d=256$ the errors of the log evidence are $27$ for the Laplace approximation, $4.1$ for the ELBO and $0.10$ for EP, and the pair sum predicts $0.09$. One iteration of EP has the same order of cost as a Newton step.", "inLanguage": "en", "datePublished": "2027-01-01", "url": "https://mltheory.dev/p/expectation-propagation-marginal-likelihood-logistic-regression.html", "mainEntityOfPage": "https://mltheory.dev/p/expectation-propagation-marginal-likelihood-logistic-regression.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/expectation-propagation-marginal-likelihood-logistic-regression.pdf", "encodingFormat": "application/pdf"}, "keywords": ["expectation propagation", "EP", "marginal likelihood", "Bayesian evidence", "model evidence", "Bayes factor", "Bayesian model selection", "Bayesian logistic regression", "Laplace approximation", "variational inference", "ELBO", "approximate inference", "high-dimensional statistics", "error bounds", "TAP approximation"], "identifier": "https://doi.org/10.5281/zenodo.25891240", "sameAs": ["https://doi.org/10.5281/zenodo.25891240", "https://github.com/andotheror/expectation-propagation-marginal-likelihood"]}</script>
+<meta name="citation_keywords" content="expectation propagation;EP;marginal likelihood;Bayesian evidence;model evidence;Bayes factor;Bayesian model selection;Bayesian logistic regression;Laplace approximation;variational inference;ELBO;approximate inference;high-dimensional statistics;error bounds;TAP approximation">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Expectation Propagation Estimates the Bayesian Evidence Accurately in High-Dimensional Logistic Regression</h1>
+<p class="meta">January 1, 2027</p>
+<h2>Abstract</h2>
+<p class="abs">Expectation propagation (EP) is known for its accuracy in Bayesian logistic regression, but there is no theory that explains it when the number of parameters $d$ grows with the number of observations $n$. We study the estimate of the log marginal likelihood, also called the evidence. For logistic regression with Gaussian design the error of the Laplace approximation is of order $d^2/n$, and the gap of the evidence lower bound (ELBO) of a full-covariance Gaussian is of order $d/n+d^3/n^2$. We prove that the error of EP is at most of order $d/n+d^4/n^3$ up to a logarithm. So EP is accurate for $d\ll n^{3/4}$, while the known guarantees end at $d\ll n^{2/3}$ for the ELBO and at $d\ll\sqrt n$ for the Laplace approximation. The reason is a cancellation. The leading error of the ELBO is a sum over all pairs of observations, in which the $n$ pairs of an observation with itself dominate in high dimension. EP treats each observation exactly and only keeps the pairs of different observations, which mostly cancel. This pair sum is a known formal correction of EP. We prove that the error of EP is equal to the pair sum up to the order $d^2/n^2+d^4/n^3$ and a logarithm. In simulations with $n=1000$ and $d=256$ the errors of the log evidence are $27$ for the Laplace approximation, $4.1$ for the ELBO and $0.10$ for EP, and the pair sum predicts $0.09$. One iteration of EP has the same order of cost as a Newton step.</p>
+
+<p class="kw">Keywords: expectation propagation, EP, marginal likelihood, Bayesian evidence, model evidence, Bayes factor, Bayesian model selection, Bayesian logistic regression, Laplace approximation, variational inference, ELBO, approximate inference, high-dimensional statistics, error bounds, TAP approximation</p>
+<p class="meta"><a href="https://mltheory.dev/p/expectation-propagation-marginal-likelihood-logistic-regression.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25891240">doi:10.5281/zenodo.25891240</a> &middot; <a href="https://github.com/andotheror/expectation-propagation-marginal-likelihood">GitHub repository</a></p>
+</body></html>
