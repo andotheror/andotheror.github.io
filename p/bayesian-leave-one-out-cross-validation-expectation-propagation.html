@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accurate Bayesian Leave-One-Out Cross-Validation from a Single Expectation Propagation Fit</title>
+<meta name="citation_title" content="Accurate Bayesian Leave-One-Out Cross-Validation from a Single Expectation Propagation Fit">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/02">
+<meta name="citation_online_date" content="2027/01/02">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.html">
+<meta name="description" content="How accurate is Bayesian leave-one-out cross-validation from a single expectation propagation fit?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25892550">
+<link rel="canonical" href="https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.html">
+<meta name="DC.title" content="Accurate Bayesian Leave-One-Out Cross-Validation from a Single Expectation Propagation Fit">
+<meta name="DC.date" content="2027-01-02">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Accurate Bayesian Leave-One-Out Cross-Validation from a Single Expectation Propagation Fit">
+<meta property="og:url" content="https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.html">
+<meta property="og:description" content="How accurate is Bayesian leave-one-out cross-validation from a single expectation propagation fit?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25892550">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Accurate Bayesian Leave-One-Out Cross-Validation from a Single Expectation Propagation Fit", "name": "Accurate Bayesian Leave-One-Out Cross-Validation from a Single Expectation Propagation Fit", "abstract": "Leave-one-out cross-validation (LOO-CV) compares Bayesian models by the log predictive density of each observation given all others. Expectation propagation (EP) gives an estimate of it from a single fit, without refitting and without posterior samples. This estimate is known to be very accurate in experiments, but there was no error bound. We prove one for models with log-concave likelihoods, in which the number of parameters $d$ may grow with the number of observations $n$. The errors of the $n$ terms nearly cancel in the sum, because the EP fixed point is stationary and matches the variance of each observation. For logistic regression with Gaussian design the error of the whole sum is at most of order $d/n+d^2/n^{3/2}+d^{7/2}/n^{5/2}$ up to a logarithm. It tends to zero for $d\\ll n^{2/3}$ up to a logarithm. The same estimates from the Laplace approximation and from Gaussian variational inference are too optimistic by at least a constant times $d^2/n$ and $d^3/n^2$, and we give both leading terms. So for a nonzero signal and $\\sqrt n\\log n\\ll d\\ll n^{2/3}$ EP is provably more accurate than both. In simulations with $n=1000$ and $d=256$ the total error is $122$ nats for the Laplace approximation, $77$ for WAIC with samples of the exact posterior, $38$ for variational inference and $1.5$ for EP.", "inLanguage": "en", "datePublished": "2027-01-02", "url": "https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.html", "mainEntityOfPage": "https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.pdf", "encodingFormat": "application/pdf"}, "keywords": ["leave-one-out cross-validation", "LOO-CV", "Bayesian cross-validation", "expectation propagation", "EP", "expected log predictive density", "elpd", "WAIC", "PSIS-LOO", "Pareto smoothed importance sampling", "Bayesian model comparison", "Bayesian logistic regression", "Laplace approximation", "variational inference", "approximate inference", "high-dimensional statistics", "error bounds"], "identifier": "https://doi.org/10.5281/zenodo.25892550", "sameAs": ["https://doi.org/10.5281/zenodo.25892550", "https://github.com/andotheror/expectation-propagation-leave-one-out"]}</script>
+<meta name="citation_keywords" content="leave-one-out cross-validation;LOO-CV;Bayesian cross-validation;expectation propagation;EP;expected log predictive density;elpd;WAIC;PSIS-LOO;Pareto smoothed importance sampling;Bayesian model comparison;Bayesian logistic regression;Laplace approximation;variational inference;approximate inference;high-dimensional statistics;error bounds">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Accurate Bayesian Leave-One-Out Cross-Validation from a Single Expectation Propagation Fit</h1>
+<p class="meta">January 2, 2027</p>
+<h2>Abstract</h2>
+<p class="abs">Leave-one-out cross-validation (LOO-CV) compares Bayesian models by the log predictive density of each observation given all others. Expectation propagation (EP) gives an estimate of it from a single fit, without refitting and without posterior samples. This estimate is known to be very accurate in experiments, but there was no error bound. We prove one for models with log-concave likelihoods, in which the number of parameters $d$ may grow with the number of observations $n$. The errors of the $n$ terms nearly cancel in the sum, because the EP fixed point is stationary and matches the variance of each observation. For logistic regression with Gaussian design the error of the whole sum is at most of order $d/n+d^2/n^{3/2}+d^{7/2}/n^{5/2}$ up to a logarithm. It tends to zero for $d\ll n^{2/3}$ up to a logarithm. The same estimates from the Laplace approximation and from Gaussian variational inference are too optimistic by at least a constant times $d^2/n$ and $d^3/n^2$, and we give both leading terms. So for a nonzero signal and $\sqrt n\log n\ll d\ll n^{2/3}$ EP is provably more accurate than both. In simulations with $n=1000$ and $d=256$ the total error is $122$ nats for the Laplace approximation, $77$ for WAIC with samples of the exact posterior, $38$ for variational inference and $1.5$ for EP.</p>
+
+<p class="kw">Keywords: leave-one-out cross-validation, LOO-CV, Bayesian cross-validation, expectation propagation, EP, expected log predictive density, elpd, WAIC, PSIS-LOO, Pareto smoothed importance sampling, Bayesian model comparison, Bayesian logistic regression, Laplace approximation, variational inference, approximate inference, high-dimensional statistics, error bounds</p>
+<p class="meta"><a href="https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25892550">doi:10.5281/zenodo.25892550</a> &middot; <a href="https://github.com/andotheror/expectation-propagation-leave-one-out">GitHub repository</a></p>
+</body></html>
