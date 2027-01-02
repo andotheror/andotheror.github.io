@@ -1,6 +1,10 @@
 https://mltheory.dev/
+https://mltheory.dev/p/directional-confidence-stochastic-convex-optimization.html
 https://mltheory.dev/p/online-learning-movement-budget-sharp-regret-exponent-strongly-convex.html
+https://mltheory.dev/p/marginal-confidence-mean-estimation.html
+https://mltheory.dev/p/fixed-query-covariance-estimation.html
 https://mltheory.dev/p/calibrated-bayesian-credible-intervals-logistic-regression.html
+https://mltheory.dev/p/private-mean-fixed-query.html
 https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.html
 https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.html
 https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html
@@ -337,8 +341,12 @@ https://mltheory.dev/p/dice-is-quadratic-jaccard-is-exponential-convex-calibrati
 https://mltheory.dev/p/sharp-root-anti-concentration-for-online-algorithm-configuration.html
 https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html
 https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html
+https://mltheory.dev/p/directional-confidence-stochastic-convex-optimization.pdf
 https://mltheory.dev/p/online-learning-movement-budget-sharp-regret-exponent-strongly-convex.pdf
+https://mltheory.dev/p/marginal-confidence-mean-estimation.pdf
+https://mltheory.dev/p/fixed-query-covariance-estimation.pdf
 https://mltheory.dev/p/calibrated-bayesian-credible-intervals-logistic-regression.pdf
+https://mltheory.dev/p/private-mean-fixed-query.pdf
 https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.pdf
 https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.pdf
 https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf

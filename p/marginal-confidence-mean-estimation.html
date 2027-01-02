@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Mean Vector for an Unseen Direction: Sharp Marginal Confidence Bounds</title>
+<meta name="citation_title" content="One Mean Vector for an Unseen Direction: Sharp Marginal Confidence Bounds">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/02">
+<meta name="citation_online_date" content="2027/01/02">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/marginal-confidence-mean-estimation.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/marginal-confidence-mean-estimation.html">
+<meta name="description" content="How accurately can one robust mean vector answer a linear query whose direction is unknown during estimation?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25896907">
+<link rel="canonical" href="https://mltheory.dev/p/marginal-confidence-mean-estimation.html">
+<meta name="DC.title" content="One Mean Vector for an Unseen Direction: Sharp Marginal Confidence Bounds">
+<meta name="DC.date" content="2027-01-02">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="One Mean Vector for an Unseen Direction: Sharp Marginal Confidence Bounds">
+<meta property="og:url" content="https://mltheory.dev/p/marginal-confidence-mean-estimation.html">
+<meta property="og:description" content="How accurately can one robust mean vector answer a linear query whose direction is unknown during estimation?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25896907">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "One Mean Vector for an Unseen Direction: Sharp Marginal Confidence Bounds", "name": "One Mean Vector for an Unseen Direction: Sharp Marginal Confidence Bounds", "abstract": "A statistician releases one estimate of a vector mean. A user evaluates a linear functional whose direction was unavailable to the statistician and is independent of the sample. How accurate can this answer be under only an identity covariance bound? We determine the minimax radius up to universal constants from constant failure probability down to exponentially small failure probability. For instance, at failure probability 1/d the radius is of order d^(1/4)/√n when n ≥ √d, and of order √d/n below this threshold. At dimension at least n/δ, the sample mean's Chebyshev guarantee is optimal even though only one fixed projection is tested. A polynomial-time filter attains the upper bound. A single estimate serving all these confidence levels incurs an optimal worst-case inflation of order d^(1/6) when n ≥ d^(2/3). The converse uses a randomly rotated family with rare orthogonal atoms. Accuracy along a hidden signal forces the estimate to retain a large sum of coefficients, which can be detected by a fixed direction even if the estimator randomizes. Under b adversarial replacements a dimension-free guarantee exists exactly when the failure probability δ exceeds b/n. As δ decreases to this threshold the dimension-free radius diverges at rate (δ-b/n)^(-1/2).", "inLanguage": "en", "datePublished": "2027-01-02", "url": "https://mltheory.dev/p/marginal-confidence-mean-estimation.html", "mainEntityOfPage": "https://mltheory.dev/p/marginal-confidence-mean-estimation.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/marginal-confidence-mean-estimation.pdf", "encodingFormat": "application/pdf"}, "keywords": ["robust mean estimation", "directional confidence", "heavy tails", "minimax estimation", "spectral filtering", "adversarial contamination"], "identifier": "https://doi.org/10.5281/zenodo.25896907", "sameAs": ["https://doi.org/10.5281/zenodo.25896907", "https://github.com/andotheror/marginal-confidence-mean-estimation"]}</script>
+<meta name="citation_keywords" content="robust mean estimation;directional confidence;heavy tails;minimax estimation;spectral filtering;adversarial contamination">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>One Mean Vector for an Unseen Direction: Sharp Marginal Confidence Bounds</h1>
+<p class="meta">January 2, 2027</p>
+<h2>Abstract</h2>
+<p class="abs">A statistician releases one estimate of a vector mean. A user evaluates a linear functional whose direction was unavailable to the statistician and is independent of the sample. How accurate can this answer be under only an identity covariance bound? We determine the minimax radius up to universal constants from constant failure probability down to exponentially small failure probability. For instance, at failure probability 1/d the radius is of order d^(1/4)/√n when n ≥ √d, and of order √d/n below this threshold. At dimension at least n/δ, the sample mean&#x27;s Chebyshev guarantee is optimal even though only one fixed projection is tested. A polynomial-time filter attains the upper bound. A single estimate serving all these confidence levels incurs an optimal worst-case inflation of order d^(1/6) when n ≥ d^(2/3). The converse uses a randomly rotated family with rare orthogonal atoms. Accuracy along a hidden signal forces the estimate to retain a large sum of coefficients, which can be detected by a fixed direction even if the estimator randomizes. Under b adversarial replacements a dimension-free guarantee exists exactly when the failure probability δ exceeds b/n. As δ decreases to this threshold the dimension-free radius diverges at rate (δ-b/n)^(-1/2).</p>
+
+<p class="kw">Keywords: robust mean estimation, directional confidence, heavy tails, minimax estimation, spectral filtering, adversarial contamination</p>
+<p class="meta"><a href="https://mltheory.dev/p/marginal-confidence-mean-estimation.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25896907">doi:10.5281/zenodo.25896907</a> &middot; <a href="https://github.com/andotheror/marginal-confidence-mean-estimation">GitHub repository</a></p>
+</body></html>

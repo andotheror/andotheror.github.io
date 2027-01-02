@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Efficient Stochastic Convex Optimization with Sharp Directional Confidence Bounds</title>
+<meta name="citation_title" content="Efficient Stochastic Convex Optimization with Sharp Directional Confidence Bounds">
+<meta name="citation_author" content="Andotheror">
+<meta name="citation_publication_date" content="2027/01/02">
+<meta name="citation_online_date" content="2027/01/02">
+<meta name="citation_pdf_url" content="https://mltheory.dev/p/directional-confidence-stochastic-convex-optimization.pdf">
+<meta name="citation_abstract_html_url" content="https://mltheory.dev/p/directional-confidence-stochastic-convex-optimization.html">
+<meta name="description" content="Can a polynomial-time stochastic subgradient method attain the high-probability rate set by directional moments under heavy-tailed noise?">
+<meta name="google-site-verification" content="F07GWOu4XCZ8KMPOOja_85wNuJU5_EHLqZ9OSru82cw">
+<meta name="msvalidate.01" content="F8E5A26B733BA27C3C8A1E21A8777BD8">
+<meta name="citation_doi" content="10.5281/zenodo.25896908">
+<link rel="canonical" href="https://mltheory.dev/p/directional-confidence-stochastic-convex-optimization.html">
+<meta name="DC.title" content="Efficient Stochastic Convex Optimization with Sharp Directional Confidence Bounds">
+<meta name="DC.date" content="2027-01-02">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="application/pdf">
+<meta name="DC.language" content="en">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Efficient Stochastic Convex Optimization with Sharp Directional Confidence Bounds">
+<meta property="og:url" content="https://mltheory.dev/p/directional-confidence-stochastic-convex-optimization.html">
+<meta property="og:description" content="Can a polynomial-time stochastic subgradient method attain the high-probability rate set by directional moments under heavy-tailed noise?">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25896908">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Efficient Stochastic Convex Optimization with Sharp Directional Confidence Bounds", "name": "Efficient Stochastic Convex Optimization with Sharp Directional Confidence Bounds", "abstract": "A noisy subgradient can be large even when its projection on any fixed direction is usually small. Can an efficient algorithm pay for confidence at the smaller scale? We give a polynomial-time method for nonsmooth stochastic convex optimization under conditional p-th moment bounds L in norm and s in every direction, for 1 \u003c p ≤ 2. With T observations and failure probability δ, its clean statistical error per unit radius is of order L/√T+s((L²/s²+log(1/δ))/T)^(1-1/p). This matches the statistical rate previously attained with an exponentially large representation. We also determine an additional finite-budget term in high dimensions. For general convex objectives of Lipschitz constant G, its clean confidence contribution is G log(1/δ)/(T log(2+G/s)) for log(1/δ) ≤ cT. Paired queries attain this term, and a simplex with one hidden missing constraint gives the converse. We determine the minimax dependence on strong convexity in this regime as well. The update uses at most two symmetric eigendecompositions per observation. A bounded fit in the current matrix metric isolates a residual whose quadratic contribution can be charged to directional noise. A shifted log determinant controls the cost of changing the matrix. The same update handles strongly convex regularization by localization and allows online replacement of observations. A second copy used only in the proof yields a simultaneous guarantee for noisy online linear optimization against the best action in hindsight.", "inLanguage": "en", "datePublished": "2027-01-02", "url": "https://mltheory.dev/p/directional-confidence-stochastic-convex-optimization.html", "mainEntityOfPage": "https://mltheory.dev/p/directional-confidence-stochastic-convex-optimization.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://mltheory.dev/p/directional-confidence-stochastic-convex-optimization.pdf", "encodingFormat": "application/pdf"}, "keywords": ["stochastic convex optimization", "heavy tails", "high-probability bounds", "directional moments", "nonsmooth optimization", "online learning"], "identifier": "https://doi.org/10.5281/zenodo.25896908", "sameAs": ["https://doi.org/10.5281/zenodo.25896908", "https://github.com/andotheror/directional-confidence-stochastic-convex-optimization"]}</script>
+<meta name="citation_keywords" content="stochastic convex optimization;heavy tails;high-probability bounds;directional moments;nonsmooth optimization;online learning">
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>body{max-width:52em;margin:2.5em auto;padding:0 1.2em;
+font:16px/1.65 Georgia,'Times New Roman',serif;color:#1a1a1a;background:#fff}
+h1{font-size:1.7em;margin-bottom:.15em}h2{font-size:1.12em;margin:2em 0 .3em}
+a{color:#0b4fa0}.sub{color:#555;font-size:.95em;margin-top:0}
+.abs{color:#222;margin:.4em 0 .5em}.meta{font-size:.9em;color:#555}
+.kw{font-size:.88em;color:#444;font-style:italic}
+ul{padding-left:0;list-style:none}li{margin-bottom:1.9em}
+hr{border:0;border-top:1px solid #ddd;margin:2.2em 0}
+code{background:#f4f4f4;padding:.1em .3em}</style></head><body>
+<p class="meta"><a href="https://mltheory.dev/">&larr; All papers</a></p>
+<h1>Efficient Stochastic Convex Optimization with Sharp Directional Confidence Bounds</h1>
+<p class="meta">January 2, 2027</p>
+<h2>Abstract</h2>
+<p class="abs">A noisy subgradient can be large even when its projection on any fixed direction is usually small. Can an efficient algorithm pay for confidence at the smaller scale? We give a polynomial-time method for nonsmooth stochastic convex optimization under conditional p-th moment bounds L in norm and s in every direction, for 1 &lt; p ≤ 2. With T observations and failure probability δ, its clean statistical error per unit radius is of order L/√T+s((L²/s²+log(1/δ))/T)^(1-1/p). This matches the statistical rate previously attained with an exponentially large representation. We also determine an additional finite-budget term in high dimensions. For general convex objectives of Lipschitz constant G, its clean confidence contribution is G log(1/δ)/(T log(2+G/s)) for log(1/δ) ≤ cT. Paired queries attain this term, and a simplex with one hidden missing constraint gives the converse. We determine the minimax dependence on strong convexity in this regime as well. The update uses at most two symmetric eigendecompositions per observation. A bounded fit in the current matrix metric isolates a residual whose quadratic contribution can be charged to directional noise. A shifted log determinant controls the cost of changing the matrix. The same update handles strongly convex regularization by localization and allows online replacement of observations. A second copy used only in the proof yields a simultaneous guarantee for noisy online linear optimization against the best action in hindsight.</p>
+
+<p class="kw">Keywords: stochastic convex optimization, heavy tails, high-probability bounds, directional moments, nonsmooth optimization, online learning</p>
+<p class="meta"><a href="https://mltheory.dev/p/directional-confidence-stochastic-convex-optimization.pdf">Full text (PDF)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25896908">doi:10.5281/zenodo.25896908</a> &middot; <a href="https://github.com/andotheror/directional-confidence-stochastic-convex-optimization">GitHub repository</a></p>
+</body></html>
