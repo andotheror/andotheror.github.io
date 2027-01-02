@@ -6,10 +6,10 @@
   <url><loc>https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/annealed-langevin-monte-carlo-without-isoperimetry-faster-rates.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://mltheory.dev/p/gaussian-variational-inference-is-accurate-for-every-marginal.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/data-augmentation-mixes-at-the-rate-of-em.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/gaussian-variational-inference-is-accurate-for-every-marginal.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-warm-start-mala.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -339,10 +339,10 @@
   <url><loc>https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-heun-midpoint-total-variation-rates.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/annealed-langevin-monte-carlo-without-isoperimetry-faster-rates.pdf</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://mltheory.dev/p/gaussian-variational-inference-is-accurate-for-every-marginal.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/replicable-estimation-of-entropy-support-size-and-distribution-affinity.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/low-dimensional-marginals-of-langevin-monte-carlo.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/data-augmentation-mixes-at-the-rate-of-em.pdf</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mltheory.dev/p/gaussian-variational-inference-is-accurate-for-every-marginal.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-warm-start-mala.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/optimal-switching-budgets-for-uniformly-convex-online-learning.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/the-sample-complexity-of-smooth-multicalibration.pdf</loc><lastmod>2027-01-01</lastmod></url>
