@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mltheory.dev/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://mltheory.dev/p/online-learning-movement-budget-sharp-regret-exponent-strongly-convex.html</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mltheory.dev/p/calibrated-bayesian-credible-intervals-logistic-regression.html</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.html</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.html</loc><lastmod>2027-01-02</lastmod></url>
-  <url><loc>https://mltheory.dev/p/online-learning-movement-budget-sharp-regret-exponent-strongly-convex.html</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -339,10 +339,10 @@
   <url><loc>https://mltheory.dev/p/sharp-root-anti-concentration-for-online-algorithm-configuration.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mltheory.dev/p/select-do-not-vote-optimal-list-pac-learning-and-exact-transduction.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-pair-selection-for-mean-regression.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mltheory.dev/p/online-learning-movement-budget-sharp-regret-exponent-strongly-convex.pdf</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mltheory.dev/p/calibrated-bayesian-credible-intervals-logistic-regression.pdf</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mltheory.dev/p/laplace-approximation-marginal-likelihood-prior-variance-selection.pdf</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mltheory.dev/p/bayesian-leave-one-out-cross-validation-expectation-propagation.pdf</loc><lastmod>2027-01-02</lastmod></url>
-  <url><loc>https://mltheory.dev/p/online-learning-movement-budget-sharp-regret-exponent-strongly-convex.pdf</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mltheory.dev/p/langevin-monte-carlo-without-convexity-first-order-accuracy-from-smoothness-and-isoperimetry.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/horizon-free-alternating-regret-on-convex-bodies.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mltheory.dev/p/sharp-replicability-bounds-for-top-k-selection-and-principal-component-analysis.pdf</loc><lastmod>2027-01-01</lastmod></url>
